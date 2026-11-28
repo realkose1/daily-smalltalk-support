@@ -2,10 +2,11 @@
 
 Readers' "cover doesn't match the topic" reports from the app (last 180 days), one row per reported cover, newest first (max 50). Rewritten by scripts/generate.mjs on every run — don't edit by hand. Every file listed here is blocklisted: the generator never picks it again.
 
-Updated 2026-11-27T19:50:11.800Z. 17 reported cover(s).
+Updated 2026-11-28T19:50:16.041Z. 18 reported cover(s).
 
 | date | topic | file | reporters | notes |
 |---|---|---|---|---|
+| 2026-11-28 | 주말 가족 식사엔 어떤 메뉴가 제일 반응 좋아요? | [Traditional Cooking in a Home Kitchen.jpg](https://commons.wikimedia.org/wiki/File:Traditional_Cooking_in_a_Home_Kitchen.jpg) | 1 | — |
 | 2026-11-22 | 부산 북항 상어 부캉이 가 공공브랜드대상을 받았대요 | [Korea-Busan-Busan Tower-01.jpg](https://commons.wikimedia.org/wiki/File:Korea-Busan-Busan_Tower-01.jpg) | 1 | — |
 | 2026-11-21 | 테슬라 FSD 국내 도입에 제동이 걸렸대요 | [Gigafactory Texas Building 1 June 2022.jpg](https://commons.wikimedia.org/wiki/File:Gigafactory_Texas_Building_1_June_2022.jpg) | 1 | — |
 | 2026-11-21 | GTA6가 첫날 매출 38억 달러를 냈대요 | [Girls playing video games in Japan.jpg](https://commons.wikimedia.org/wiki/File:Girls_playing_video_games_in_Japan.jpg) | 1 | — |

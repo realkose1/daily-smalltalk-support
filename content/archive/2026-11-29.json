@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-29",
+  "dateLabel": "11월 29일 일요일",
+  "generatedAt": "2026-11-28T19:50:16.041Z",
+  "topics": [
+    {
+      "id": "snow-movie-1129",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "폭설",
+      "color": "#1F3A5F",
+      "title": "영화 '폭설'이 10일 연속 1위를 했대요",
+      "desc": "김윤석·구교환 주연으로 누적 관객은 62만 명을 넘었어요.",
+      "reason": "일요일이라 주말 극장 나들이를 고민하는 분이 많아요.",
+      "questions": [
+        "요즘 극장에서 본 영화 중에 기억에 남는 게 있어요?",
+        "영화는 극장파세요, OTT파세요?",
+        "주말에 영화 보고 나면 뭐 먹으러 가세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "영화 '폭설'이 10일 연속 1위래요. 보셨어요?",
+          "follow": "개봉 2주차에 1위로 올라섰다더라고요.",
+          "caution": "스포일러는 조심하세요."
+        },
+        "friend": {
+          "opener": "야, '폭설' 10일째 1위래. 봤어?",
+          "follow": "김윤석이랑 구교환 나온다던데 같이 볼래?",
+          "caution": "결말 얘기는 보고 나서 해."
+        },
+        "date": {
+          "opener": "요즘 영화 '폭설'이 1위라던데 혹시 보셨어요?",
+          "follow": "평소에 어떤 장르 영화 좋아하세요?",
+          "caution": "취향을 평가하듯 말하지 마세요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/xiBYIFWBrLD7Z7jWrt0e7YLLmfC.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1244809"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "fc-seoul-1129",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "FC서울",
+      "color": "#B3261E",
+      "title": "FC서울이 대전을 4-1로 꺾고 우승 파티를 열었대요",
+      "desc": "손정범이 데뷔 첫 멀티골을 넣었어요.",
+      "reason": "겨울 문턱에 K리그 시즌을 마무리하는 시기예요.",
+      "questions": [
+        "축구 직관 가 보신 적 있어요?",
+        "응원하는 팀이 있으면 어디예요?",
+        "우승 순간을 현장에서 본다면 어떨 것 같아요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "FC서울이 대전을 4-1로 이겼대요. 보셨어요?",
+          "follow": "막내 손정범이 멀티골을 넣었다더라고요.",
+          "caution": "응원팀이 갈릴 수 있으니 가볍게 말하세요."
+        },
+        "friend": {
+          "opener": "FC서울 우승 파티에서 4-1로 이겼대!",
+          "follow": "손정범이 두 골 넣었다던데 봤어?",
+          "caution": "상대팀 팬을 놀리지 마."
+        },
+        "date": {
+          "opener": "축구 좋아하세요? FC서울이 4-1로 이겼대요.",
+          "follow": "직관 가 보신 적 있어요?",
+          "caution": "전술 얘기로 길게 가지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Pregame%2C_University_of_Arizona_Wildcats_vs._University_of_Nevada_Wolf_Pack%2C_Mackay_Stadium%2C_Reno%2C_Nevada_%2821361935942%29.jpg/1280px-Pregame%2C_University_of_Arizona_Wildcats_vs._University_of_Nevada_Wolf_Pack%2C_Mackay_Stadium%2C_Reno%2C_Nevada_%2821361935942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Ken Lund from Reno, Nevada, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pregame,_University_of_Arizona_Wildcats_vs._University_of_Nevada_Wolf_Pack,_Mackay_Stadium,_Reno,_Nevada_(21361935942).jpg"
+      }
+    },
+    {
+      "id": "stocks-1129",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "코스피",
+      "color": "#0B6E4F",
+      "title": "코스피가 지난 금요일에 4.3% 올랐다던데, 주식 하세요?",
+      "desc": "종가는 4,916이고 삼성전자는 4.6% 올랐어요.",
+      "reason": "금요일 마감 뒤 처음 장이 열리는 월요일을 앞뒀어요.",
+      "questions": [
+        "요즘 주식 얘기 주변에서 많이 들리세요?",
+        "SK하이닉스가 5.4% 올랐다던데 들으셨어요?",
+        "투자를 시작하게 된 계기가 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "지난 금요일에 코스피가 4.3% 올랐다던데 보셨어요?",
+          "follow": "SK하이닉스도 5.4% 올랐대요.",
+          "caution": "종목 추천은 하지 마세요."
+        },
+        "friend": {
+          "opener": "코스피 금요일에 4.3% 올랐더라, 봤어?",
+          "follow": "삼성전자도 4.6% 올랐대.",
+          "caution": "수익 자랑은 접어둬."
+        },
+        "date": {
+          "opener": "요즘 주식 얘기가 많던데 관심 있으세요?",
+          "follow": "재테크는 어떻게 하세요?",
+          "caution": "수익률이나 자산을 캐묻지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Currency_in_USD.jpg/1280px-Currency_in_USD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "cold-wave-1129",
+      "cat": "날씨",
+      "subtopic": "추위",
+      "label": "한파",
+      "color": "#2B5C8A",
+      "title": "전국 14곳에 한파주의보가 내려졌대요",
+      "desc": "충북 괴산·단양은 내일 아침 영하권까지 떨어진다고 해요.",
+      "reason": "일요일 저녁부터 밤사이 기온이 뚝 떨어지는 시기예요.",
+      "questions": [
+        "첫추위 올 때 제일 먼저 꺼내는 겨울템이 뭐예요?",
+        "추운 아침엔 출근길 어떻게 버티세요?",
+        "이런 날 집에서 꼭 챙겨 먹는 따뜻한 게 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "밤부터 한파주의보라던데 내일 출근길 단단히 입어야겠어요.",
+          "follow": "강원 춘천이랑 태백도 주의보가 떴대요.",
+          "caution": "날씨 얘기만 길게 끌지 마세요."
+        },
+        "friend": {
+          "opener": "밤부터 한파라던데 내일 뭐 입고 나갈 거야?",
+          "follow": "나는 목도리부터 찾아야겠어.",
+          "caution": "약속 취소 얘기로 번지지 않게 해."
+        },
+        "date": {
+          "opener": "밤부터 많이 추워진다는데 겨울 좋아하세요?",
+          "follow": "추운 날엔 어디서 몸 녹이는 걸 좋아하세요?",
+          "caution": "추위 불평만 늘어놓지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg/1280px-Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg"
+      }
+    },
+    {
+      "id": "morning-1129",
+      "cat": "일상",
+      "subtopic": "아침루틴",
+      "label": "월요일",
+      "color": "#4A4E69",
+      "title": "추운 월요일 아침엔 이불 밖으로 나오는 순서가 있나요?",
+      "desc": "내일 아침 충북은 영하권이라고 해요.",
+      "reason": "일요일 밤은 월요일 준비를 슬슬 시작하는 때예요.",
+      "questions": [
+        "아침에 제일 먼저 하는 일이 뭐예요?",
+        "추운 날 출근 준비는 어떻게 하세요?",
+        "월요일을 버티는 나만의 방법이 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "내일 아침 춥다던데 출근길 어떻게 가세요?",
+          "follow": "아침 첫 일과가 뭐예요?",
+          "caution": "월요병 불평은 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "내일 아침 추운데 일어날 수 있겠어?",
+          "follow": "아침에 제일 먼저 뭐 해?",
+          "caution": "늦잠 얘기로 놀리지 마."
+        },
+        "date": {
+          "opener": "아침형이세요, 저녁형이세요?",
+          "follow": "아침에 꼭 하는 게 있어요?",
+          "caution": "생활 습관 평가는 하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Blue%2C_pink%2C_white%2C_purple_crochet_blanket_2.jpg/1280px-Blue%2C_pink%2C_white%2C_purple_crochet_blanket_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "weekend-trip-1129",
+      "cat": "여행",
+      "subtopic": "당일치기",
+      "label": "나들이",
+      "color": "#7A4E2D",
+      "title": "일요일 저녁 전에 어디 짧게 다녀오고 싶으세요?",
+      "desc": "원/달러 환율은 1,334원으로 어제 0.7% 내렸어요.",
+      "reason": "밤부터 한파가 와서 오늘이 마지막 나들이 기회예요.",
+      "questions": [
+        "겨울에 가면 좋은 근교 장소 있어요?",
+        "추운 날엔 어떤 데서 시간 보내세요?",
+        "환율 내려간 김에 해외여행 가고 싶은 데 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "주말에 어디 다녀오셨어요?",
+          "follow": "겨울에 가기 좋은 데 추천해 주세요.",
+          "caution": "사생활은 깊이 묻지 마세요."
+        },
+        "friend": {
+          "opener": "오늘 어디 갔다 왔어? 밤엔 추워진대.",
+          "follow": "다음 주말엔 같이 가볼까?",
+          "caution": "약속 강요는 금물."
+        },
+        "date": {
+          "opener": "요즘 가보고 싶은 곳 있으세요?",
+          "follow": "겨울엔 어떤 풍경이 좋아요?",
+          "caution": "일정을 앞서 정하지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bayerisch_Eisenstein-%C5%BDelezn%C3%A1_Ruda-Al%C5%BEb%C4%9Bt%C3%ADn_train_station.jpg/1280px-Bayerisch_Eisenstein-%C5%BDelezn%C3%A1_Ruda-Al%C5%BEb%C4%9Bt%C3%ADn_train_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayerisch_Eisenstein-%C5%BDelezn%C3%A1_Ruda-Al%C5%BEb%C4%9Bt%C3%ADn_train_station.jpg"
+      }
+    },
+    {
+      "id": "gold-1129",
+      "cat": "쇼핑",
+      "subtopic": "세일·할인",
+      "label": "금값",
+      "color": "#B8860B",
+      "title": "홍윤화가 금 10돈 팔찌를 최고점에 샀다고 했대요",
+      "desc": "1돈에 93만 원대에 샀는데 지금은 65만 원대래요.",
+      "reason": "연말 선물 고민을 시작하는 11월 말이에요.",
+      "questions": [
+        "선물로 금 액세서리 받으면 어때요?",
+        "연말에 사고 싶은 게 있어요?",
+        "물건은 가격 내릴 때까지 기다리는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "홍윤화 씨가 금 팔찌 얘기를 했더라고요.",
+          "follow": "93만 원대에 샀는데 지금 65만 원대래요.",
+          "caution": "투자 조언은 하지 마세요."
+        },
+        "friend": {
+          "opener": "홍윤화가 금 팔찌 얘기 했는데 봤어?",
+          "follow": "1돈에 65만 원대래.",
+          "caution": "가격 추측은 삼가자."
+        },
+        "date": {
+          "opener": "선물 살 때 어떤 걸 고르세요?",
+          "follow": "연말에 사고 싶은 게 있으세요?",
+          "caution": "가격을 따지지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Silver_and_gold_bracelet_on_lemon_by_ASQ.jpg/1280px-Silver_and_gold_bracelet_on_lemon_by_ASQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "W.carter",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_and_gold_bracelet_on_lemon_by_ASQ.jpg"
+      }
+    },
+    {
+      "id": "kimjang-1129",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "김장",
+      "color": "#C0392B",
+      "title": "김장 김치에 뭘 싸 먹을 때 제일 맛있어요?",
+      "desc": "갓 버무린 김치는 하루 이틀 지나면 맛이 달라진다고 해요.",
+      "reason": "11월 말, 김장을 마무리하는 집이 많은 때예요.",
+      "questions": [
+        "갓 담근 김치엔 뭐가 제일 잘 어울려요?",
+        "김장은 직접 하세요, 사 드세요?",
+        "김치로 만드는 요리 중 최애는 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "김장철이잖아요. 올해 김치 담그셨어요?",
+          "follow": "갓 담근 김치엔 뭘 곁들이세요?",
+          "caution": "집안 사정을 캐묻지 마세요."
+        },
+        "friend": {
+          "opener": "김장했어? 난 갓김치에 밥 먹고 싶다.",
+          "follow": "갓 담근 김치에 뭐 싸 먹는 게 최고야?",
+          "caution": "먹는 방식 논쟁은 가볍게."
+        },
+        "date": {
+          "opener": "김치 좋아하세요? 요즘 김장철이잖아요.",
+          "follow": "좋아하는 김치 요리 있으세요?",
+          "caution": "냄새 얘기는 피하세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Kimchi-making_memories_%288762995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+  ]
+}
