@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-03",
+  "dateLabel": "12월 3일 목요일",
+  "generatedAt": "2026-12-02T19:50:13.913Z",
+  "topics": [
+    {
+      "id": "t1",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "우주AI",
+      "color": "#1B2A49",
+      "title": "엔비디아가 우주에 띄울 AI 서버를 공개했대요",
+      "desc": "스페이스X와 협력해 내년 발사를 계획한대요.",
+      "reason": "연말이라 올해의 기술 얘기가 자주 오가는 때예요.",
+      "questions": [
+        "우주에 AI 서버를 띄운다는 게 어떻게 들리세요?",
+        "요즘 AI 서비스 중에 실제로 쓰는 게 있으세요?",
+        "우주 관련 소식 중에 기억에 남는 거 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "엔비디아가 우주용 AI 서버를 공개했대요. 내년에 발사한다던데 보셨어요?",
+          "follow": "스페이스X랑 같이 만든다는데, 요즘 AI 도구 업무에 쓰세요?",
+          "caution": "특정 회사 주가나 투자 전망으로 번지지 않게 해요."
+        },
+        "friend": {
+          "opener": "야 엔비디아가 우주에 띄울 AI 서버 공개했대. 신기하지 않아?",
+          "follow": "스페이스X랑 협력한다던데, 우주 서버면 뭐가 달라질까?",
+          "caution": "어려운 기술 용어를 늘어놓지 않기."
+        },
+        "date": {
+          "opener": "엔비디아가 우주에 띄울 AI 서버를 공개했대요. 뉴스 보셨어요?",
+          "follow": "우주 관련해서 어릴 때 좋아했던 거 있으세요?",
+          "caution": "주식이나 투자 얘기로 넘어가지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+      }
+    },
+    {
+      "id": "t3",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "노시환",
+      "color": "#0B3D2E",
+      "title": "노시환이 메이저리그 진출이 무산돼 잔류한대요",
+      "desc": "29홈런을 쳤고 삼진은 147개였대요.",
+      "reason": "프로야구는 겨울 스토브리그가 한창인 12월이에요.",
+      "questions": [
+        "야구는 시즌 끝나고도 챙겨 보세요?",
+        "메이저리그 진출 소식 중에 기억나는 선수 있으세요?",
+        "내년 시즌에 기대되는 팀이 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "노시환이 메이저리그 진출이 무산돼서 잔류한대요. 보셨어요?",
+          "follow": "MLB는 직장폐쇄에 들어갔다던데, 야구 좋아하세요?",
+          "caution": "응원팀 얘기로 언쟁하지 않기."
+        },
+        "friend": {
+          "opener": "노시환 MLB 진출 무산됐대. 직장폐쇄도 들어갔다던데 봤어?",
+          "follow": "내년 시즌엔 어느 팀이 잘할 것 같아?",
+          "caution": "선수 평가나 비난은 하지 않기."
+        },
+        "date": {
+          "opener": "노시환 선수가 메이저리그 진출이 무산됐대요. 야구 보세요?",
+          "follow": "직관 가 보신 적 있으세요?",
+          "caution": "야구를 모르면 규칙을 따지지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Baseball_swing.jpg/1280px-Baseball_swing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Baseball_Stirke.jpg/1280px-Baseball_Stirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Fcb981",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baseball_Stirke.jpg"
+      }
+    },
+    {
+      "id": "t8",
+      "cat": "커리어",
+      "subtopic": "자기계발",
+      "label": "마무리",
+      "color": "#4A3F8F",
+      "title": "올해 한 달 남았는데, 마무리하고 싶은 일 있으세요?",
+      "desc": "올해는 12월 31일까지 28일 남았어요.",
+      "reason": "달력이 12월로 넘어간 지 사흘째예요.",
+      "questions": [
+        "올해 안에 끝내고 싶은 공부나 목표가 있어요?",
+        "올해 가장 잘한 일은 뭐예요?",
+        "내년에 새로 배워 보고 싶은 게 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "벌써 12월이네요. 올해 마무리하고 싶은 일 있으세요?",
+          "follow": "내년엔 어떤 걸 배워 보고 싶으세요?",
+          "caution": "평가나 성과 비교로 흐르지 않기."
+        },
+        "friend": {
+          "opener": "벌써 12월이야. 올해 끝내고 싶은 거 있어?",
+          "follow": "내년에 배우고 싶은 건 뭐야?",
+          "caution": "성과를 비교하지 않기."
+        },
+        "date": {
+          "opener": "벌써 12월이네요. 올해 해보고 싶었던 거 있으세요?",
+          "follow": "요즘 새로 배우는 취미 있으세요?",
+          "caution": "직업이나 연봉을 캐묻지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/December_25_-_calendar_sheet.jpg/1280px-December_25_-_calendar_sheet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "t2",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "이창동",
+      "color": "#5B3A29",
+      "title": "미국 에미상 배우가 이창동 감독에 러브콜을 보냈대요",
+      "desc": "유창한 한국어로 \"제발요\"라고 했대요.",
+      "reason": "연말에 올해의 영화를 꼽아 보는 때예요.",
+      "questions": [
+        "이창동 감독 영화 중에 인상 깊게 본 작품 있으세요?",
+        "외국 배우가 한국어로 말하는 거 들으면 어떠세요?",
+        "최근 극장에서 본 영화 중에 추천할 만한 건요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "미국 에미상 받은 배우가 이창동 감독한테 러브콜 보냈대요. 한국어로요.",
+          "follow": "이창동 감독 영화 중에 어떤 거 보셨어요?",
+          "caution": "영화 취향을 평가하지 않기."
+        },
+        "friend": {
+          "opener": "에미상 받은 배우가 한국어로 이창동 감독한테 제발요 했대. 봤어?",
+          "follow": "이창동 영화 중에 뭐가 제일 좋았어?",
+          "caution": "스포일러는 조심하기."
+        },
+        "date": {
+          "opener": "에미상 받은 미국 배우가 이창동 감독한테 러브콜 보냈대요. 들어보셨어요?",
+          "follow": "요즘 극장에서 본 영화 중에 기억나는 거 있으세요?",
+          "caution": "영화 취향을 단정 짓지 않기."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lee_Chang-dong-2538.jpg/1280px-Lee_Chang-dong-2538.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Harald Krichel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lee_Chang-dong-2538.jpg"
+      }
+    },
+    {
+      "id": "t7",
+      "cat": "여행",
+      "subtopic": "국내여행",
+      "label": "겨울여행",
+      "color": "#2E6F6B",
+      "title": "연말에 1박으로 떠난다면 어디로 가고 싶으세요?",
+      "desc": "12월 25일까지 3주 남짓 남았어요.",
+      "reason": "목요일이라 주말 계획을 세울 때예요.",
+      "questions": [
+        "겨울에 가 보고 싶은 바다나 산이 있어요?",
+        "1박 여행에서 제일 중요한 건 뭐예요?",
+        "올해 다녀온 곳 중에 또 가고 싶은 데는요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "연말에 1박으로 어디 다녀오실 계획 있으세요?",
+          "follow": "겨울에 가 보면 좋았던 곳 있으세요?",
+          "caution": "휴가 일정을 캐묻지 않기."
+        },
+        "friend": {
+          "opener": "연말에 1박으로 어디 갈래? 겨울 바다 어때?",
+          "follow": "숙소는 어떤 데가 좋아?",
+          "caution": "일정과 예산을 혼자 정하지 않기."
+        },
+        "date": {
+          "opener": "겨울에 가 보고 싶은 여행지 있으세요?",
+          "follow": "여행 가면 맛집 위주로 다니세요, 풍경 위주로 다니세요?",
+          "caution": "같이 가자는 식으로 몰아가지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/KTX_in_Seoul.jpg/1280px-KTX_in_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg/1280px-%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Sohyeon Bak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg"
+      }
+    },
+    {
+      "id": "t5",
+      "cat": "날씨",
+      "subtopic": "비·장마",
+      "label": "이슬비",
+      "color": "#3F5E7A",
+      "title": "눈 대신 이슬비가 오는 12월, 이런 날 뭐 들으세요?",
+      "desc": "서울 아침 3°에서 낮 10°까지 오르고 강수확률은 100%예요.",
+      "reason": "12월 초인데 최저 3°로 포근한 편이에요.",
+      "questions": [
+        "비 오는 날 출근길에 어떤 노래 들으세요?",
+        "겨울비 오는 날 제일 기억에 남는 순간이 있어요?",
+        "비 오는 날엔 어디서 시간 보내는 걸 좋아하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "12월인데 눈 대신 비가 오네요. 출근길 어땠어요?",
+          "follow": "이런 날 출근길엔 뭐 들으세요?",
+          "caution": "날씨 불평만 길게 하지 않기."
+        },
+        "friend": {
+          "opener": "12월인데 눈 말고 비가 오네. 이런 날 뭐 해?",
+          "follow": "비 오는 날 듣는 노래 있어?",
+          "caution": "약속 취소를 강요하지 않기."
+        },
+        "date": {
+          "opener": "요즘 12월인데 비가 오네요. 이런 날 좋아하세요?",
+          "follow": "비 오는 날 가고 싶은 카페 있으세요?",
+          "caution": "우울한 분위기로 끌지 않기."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg/1280px-Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Sergiy Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg"
+      }
+    },
+    {
+      "id": "t4",
+      "cat": "경제",
+      "subtopic": "물가",
+      "label": "물가",
+      "color": "#7A4B12",
+      "title": "11월 물가가 2.7% 올랐대요, 장바구니는 어떠세요?",
+      "desc": "3개월 연속 오름폭이 줄었대요.",
+      "reason": "연말 모임과 선물 지출이 느는 달이에요.",
+      "questions": [
+        "요즘 장 볼 때 가장 부담되는 품목이 뭐예요?",
+        "물가 아끼려고 바꾼 습관 있으세요?",
+        "연말 선물 예산은 어느 정도 생각하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "11월 소비자물가가 2.7% 올랐대요. 3개월 연속 둔화라는데 체감되세요?",
+          "follow": "점심값은 요즘 어떠세요?",
+          "caution": "월급이나 연봉 얘기로 번지지 않게 해요."
+        },
+        "friend": {
+          "opener": "11월 물가 2.7% 올랐대. 장 볼 때 체감돼?",
+          "follow": "요즘 제일 비싸다고 느낀 게 뭐야?",
+          "caution": "돈 자랑이나 훈계는 피하기."
+        },
+        "date": {
+          "opener": "11월 물가가 2.7% 올랐대요. 장 보러 자주 가세요?",
+          "follow": "요즘 즐겨 해 먹는 요리 있으세요?",
+          "caution": "소득이나 자산을 캐묻지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Korean_pancakes_and_pan-fried_foods_at_Gwangjang_Market.jpg/1280px-Korean_pancakes_and_pan-fried_foods_at_Gwangjang_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Korea-Ilsan-Market-seafood-condiments.jpg/1280px-Korea-Ilsan-Market-seafood-condiments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "by JustABoy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea-Ilsan-Market-seafood-condiments.jpg"
+      }
+    },
+    {
+      "id": "t6",
+      "cat": "음식",
+      "subtopic": "집밥·요리",
+      "label": "국물",
+      "color": "#9C3D2E",
+      "title": "이슬비 오는 저녁엔 뜨끈한 국물 뭐가 당기세요?",
+      "desc": "현재 서울은 8°C에 비가 내리고 있어요.",
+      "reason": "목요일 저녁 메뉴를 고민할 시간이에요.",
+      "questions": [
+        "비 오는 날 생각나는 국물 요리는 뭐예요?",
+        "집에서 끓이는 나만의 국물 레시피가 있어요?",
+        "국물 요리에 꼭 곁들이는 반찬이 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 비 와서 그런지 뜨끈한 국물이 당기네요. 점심 뭐 드세요?",
+          "follow": "국물 요리 중에 제일 좋아하는 건 뭐예요?",
+          "caution": "메뉴 선택을 강요하지 않기."
+        },
+        "friend": {
+          "opener": "비 오니까 국물 땡긴다. 오늘 저녁 뭐 먹을래?",
+          "follow": "집에서 끓여 먹는 거 있어?",
+          "caution": "음식 취향을 놀리지 않기."
+        },
+        "date": {
+          "opener": "비 오는 날엔 국물 요리가 생각나요. 좋아하는 메뉴 있으세요?",
+          "follow": "직접 끓여 보신 요리도 있으세요?",
+          "caution": "음식 가릴 거라고 단정하지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/House_Special_Tofu_%26_Mushroom_-_The_Big_Bowl_2023-10-25.jpg/1280px-House_Special_Tofu_%26_Mushroom_-_The_Big_Bowl_2023-10-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Korean_stew-Kimchi_jjigae-02.jpg/1280px-Korean_stew-Kimchi_jjigae-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Alpha",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_stew-Kimchi_jjigae-02.jpg"
+      }
+    }
+  ]
+}

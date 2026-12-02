@@ -1,304 +1,318 @@
 {
-  "date": "2026-12-02",
-  "dateLabel": "12월 2일 수요일",
-  "generatedAt": "2026-12-01T19:50:14.391Z",
+  "date": "2026-12-03",
+  "dateLabel": "12월 3일 목요일",
+  "generatedAt": "2026-12-02T19:50:13.913Z",
   "topics": [
     {
-      "id": "moreno-contract",
-      "cat": "취미",
-      "subtopic": "스포츠",
-      "label": "감독",
-      "color": "#0D47A1",
-      "title": "축구협회가 모레노 감독 계약 연장을 논의한대요",
-      "desc": "6경기 3승이었고, 두 차례 평가를 마쳤대요.",
-      "reason": "연말이라 올해 마무리하는 얘기가 많이 나오는 때예요.",
+      "id": "t1",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "우주AI",
+      "color": "#1B2A49",
+      "title": "엔비디아가 우주에 띄울 AI 서버를 공개했대요",
+      "desc": "스페이스X와 협력해 내년 발사를 계획한대요.",
+      "reason": "연말이라 올해의 기술 얘기가 자주 오가는 때예요.",
       "questions": [
-        "대표팀 경기 챙겨 보세요?",
-        "내년 아시안컵 기대하세요?",
-        "기억에 남는 대표팀 경기 있어요?"
+        "우주에 AI 서버를 띄운다는 게 어떻게 들리세요?",
+        "요즘 AI 서비스 중에 실제로 쓰는 게 있으세요?",
+        "우주 관련 소식 중에 기억에 남는 거 있으세요?"
       ],
       "tips": {
         "work": {
-          "opener": "모레노 감독 계약 연장 여부를 곧 정한대요. 들으셨어요?",
-          "follow": "6경기 3승이라는데 어떻게 보세요?",
-          "caution": "감독 개인 평가는 피하세요."
+          "opener": "엔비디아가 우주용 AI 서버를 공개했대요. 내년에 발사한다던데 보셨어요?",
+          "follow": "스페이스X랑 같이 만든다는데, 요즘 AI 도구 업무에 쓰세요?",
+          "caution": "특정 회사 주가나 투자 전망으로 번지지 않게 해요."
         },
         "friend": {
-          "opener": "모레노 감독 계약 연장한대? 들었어?",
-          "follow": "내년 12월 아시안컵까지 간다던데.",
-          "caution": "의견 갈리면 싸움 나니 조심."
+          "opener": "야 엔비디아가 우주에 띄울 AI 서버 공개했대. 신기하지 않아?",
+          "follow": "스페이스X랑 협력한다던데, 우주 서버면 뭐가 달라질까?",
+          "caution": "어려운 기술 용어를 늘어놓지 않기."
         },
         "date": {
-          "opener": "축구 챙겨 보세요? 대표팀 감독 계약 얘기가 나왔더라고요.",
-          "follow": "가장 재밌게 본 경기가 뭐예요?",
-          "caution": "너무 길게 분석하지 마세요."
+          "opener": "엔비디아가 우주에 띄울 AI 서버를 공개했대요. 뉴스 보셨어요?",
+          "follow": "우주 관련해서 어릴 때 좋아했던 거 있으세요?",
+          "caution": "주식이나 투자 얘기로 넘어가지 않기."
         }
       },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2012_Olympics_Football_Korea_Republic_vs_Gabon.jpg/1280px-2012_Olympics_Football_Korea_Republic_vs_Gabon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "Simon Q",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Olympics_Football_Korea_Republic_vs_Gabon.jpg"
+        "author": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
       }
     },
     {
-      "id": "u17-japan",
+      "id": "t3",
       "cat": "취미",
       "subtopic": "스포츠",
-      "label": "U-17",
-      "color": "#1B5E20",
-      "title": "U-17 대표팀이 월드컵 32강서 일본에 졌대요",
-      "desc": "0 대 3 완패였고, 조별리그에선 12골을 넣었대요.",
-      "reason": "오늘 서울은 아침 2°C에서 낮 10°까지 올라가요.",
+      "label": "노시환",
+      "color": "#0B3D2E",
+      "title": "노시환이 메이저리그 진출이 무산돼 잔류한대요",
+      "desc": "29홈런을 쳤고 삼진은 147개였대요.",
+      "reason": "프로야구는 겨울 스토브리그가 한창인 12월이에요.",
       "questions": [
-        "U-17 경기 보셨어요?",
-        "어릴 때 축구 좀 하셨어요?",
-        "월드컵 하면 떠오르는 경기 있으세요?"
+        "야구는 시즌 끝나고도 챙겨 보세요?",
+        "메이저리그 진출 소식 중에 기억나는 선수 있으세요?",
+        "내년 시즌에 기대되는 팀이 있으세요?"
       ],
       "tips": {
         "work": {
-          "opener": "U-17 대표팀이 일본에 0 대 3으로 졌대요. 보셨어요?",
-          "follow": "조별리그에선 12골이나 넣었다던데 아쉽더라고요.",
-          "caution": "감독이나 선수 평가는 피하세요."
+          "opener": "노시환이 메이저리그 진출이 무산돼서 잔류한대요. 보셨어요?",
+          "follow": "MLB는 직장폐쇄에 들어갔다던데, 야구 좋아하세요?",
+          "caution": "응원팀 얘기로 언쟁하지 않기."
         },
         "friend": {
-          "opener": "U-17 일본전 봤어? 0 대 3이래.",
-          "follow": "조별리그 12골 넣었는데 아쉽더라.",
-          "caution": "선수 탓은 하지 말기."
+          "opener": "노시환 MLB 진출 무산됐대. 직장폐쇄도 들어갔다던데 봤어?",
+          "follow": "내년 시즌엔 어느 팀이 잘할 것 같아?",
+          "caution": "선수 평가나 비난은 하지 않기."
         },
         "date": {
-          "opener": "축구 좋아하세요? U-17 대표팀이 월드컵에서 일본한테 졌대요.",
-          "follow": "평소에 경기 챙겨 보는 편이세요?",
-          "caution": "승패 논쟁으로 흘러가지 않게 하세요."
+          "opener": "노시환 선수가 메이저리그 진출이 무산됐대요. 야구 보세요?",
+          "follow": "직관 가 보신 적 있으세요?",
+          "caution": "야구를 모르면 규칙을 따지지 않기."
         }
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Beyond_borders-_Youth_soccer_strengthens_German-American_ties_%2810092435%29.jpg/1280px-Beyond_borders-_Youth_soccer_strengthens_German-American_ties_%2810092435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "id": "semi-surge",
-      "cat": "경제",
-      "subtopic": "주식·투자",
-      "label": "코스피",
-      "color": "#00695C",
-      "title": "SK하이닉스가 월요일에 11.4% 올랐다던데, 주식 하세요?",
-      "desc": "123만 7천 원이고, 삼성전자도 7.0% 올랐어요.",
-      "reason": "주말 지나 월요일 장 마감 뒤 처음 맞는 수요일이에요.",
-      "questions": [
-        "요즘 주식이나 재테크 하세요?",
-        "코스피 5,221 뉴스 보셨어요?",
-        "처음 주식 산 게 언제예요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "SK하이닉스가 월요일에 11.4% 올랐대요. 보셨어요?",
-          "follow": "코스피도 6.2% 올라 5,221이래요.",
-          "caution": "종목 추천은 하지 마세요."
-        },
-        "friend": {
-          "opener": "하이닉스 월요일에 11.4% 올랐대. 봤어?",
-          "follow": "삼성전자도 7.0% 올랐대.",
-          "caution": "수익 자랑은 금물."
-        },
-        "date": {
-          "opener": "요즘 재테크 관심 있으세요?",
-          "follow": "주식이나 적금 중 뭐가 더 끌리세요?",
-          "caution": "투자 조언은 피하세요."
-        }
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Michael_Ligon_Stock_Market_Conference_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-    },
-    {
-      "id": "gimjang-tangerine",
-      "cat": "음식",
-      "subtopic": "제철음식",
-      "label": "귤",
-      "color": "#EF6C00",
-      "title": "겨울 간식으로 군고구마와 호빵 중 뭐가 끌리세요?",
-      "desc": "서울은 낮 최고 10도, 아침 최저 2도예요.",
-      "reason": "아침 2°C로 손이 시린 12월 초예요.",
-      "questions": [
-        "겨울 간식 중 최애가 뭐예요?",
-        "군고구마 드셔 보셨어요?",
-        "편의점 간식 뭐 사세요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "요즘 군고구마 냄새가 나더라고요.",
-          "follow": "겨울 간식 뭐 좋아하세요?",
-          "caution": "다이어트 얘기는 피하세요."
-        },
-        "friend": {
-          "opener": "군고구마 먹고 싶지 않아?",
-          "follow": "호빵이랑 뭐가 더 끌려?",
-          "caution": "취향 놀리기 금지."
-        },
-        "date": {
-          "opener": "겨울 간식 뭐 좋아하세요?",
-          "follow": "길거리 음식도 좋아하세요?",
-          "caution": "음식 편식 지적 금지."
-        }
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Gun-goguma_3.jpg/1280px-Gun-goguma_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Baseball_swing.jpg/1280px-Baseball_swing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Baseball_Stirke.jpg/1280px-Baseball_Stirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "촉촉지구",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gun-goguma_3.jpg"
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bungeoppang-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-    },
-    {
-      "id": "fx-travel",
-      "cat": "여행",
-      "subtopic": "해외여행",
-      "label": "환율",
-      "color": "#E65100",
-      "title": "환율이 1,328원으로 내렸다던데, 직구 하세요?",
-      "desc": "어제 종가 기준 어제보다 0.3% 내렸어요.",
-      "reason": "연말 여행 계획 짜는 시기와 겹쳐요.",
-      "questions": [
-        "연말에 가고 싶은 해외 여행지 있으세요?",
-        "직구 뭐 자주 사세요?",
-        "여행 가면 꼭 사 오는 게 있어요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "환율이 1,328원으로 내렸대요.",
-          "follow": "연말 연휴에 여행 가세요?",
-          "caution": "환율 전망은 피하세요."
-        },
-        "friend": {
-          "opener": "환율 1,328원으로 내렸대. 여행 어때?",
-          "follow": "어디 가고 싶어?",
-          "caution": "무리한 소비 권유 금지."
-        },
-        "date": {
-          "opener": "해외여행 좋아하세요?",
-          "follow": "가장 좋았던 여행지는 어디예요?",
-          "caution": "비용 얘기는 깊게 하지 마세요."
-        }
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Forex_Money_for_Exchange_in_Currency_Bank.jpg/1280px-Forex_Money_for_Exchange_in_Currency_Bank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "epSos.de",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forex_Money_for_Exchange_in_Currency_Bank.jpg"
+        "author": "Fcb981",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baseball_Stirke.jpg"
       }
     },
     {
-      "id": "ai-song",
-      "cat": "문화",
-      "subtopic": "음악",
-      "label": "AI노래",
-      "color": "#6A1B9A",
-      "title": "AI가 만든 노래가 음악방송 1위를 했대요",
-      "desc": "AI 노래가 하루 9만 곡씩 쏟아진대요.",
-      "reason": "출근길 이어폰으로 음악 듣는 분이 많은 아침이에요.",
+      "id": "t8",
+      "cat": "커리어",
+      "subtopic": "자기계발",
+      "label": "마무리",
+      "color": "#4A3F8F",
+      "title": "올해 한 달 남았는데, 마무리하고 싶은 일 있으세요?",
+      "desc": "올해는 12월 31일까지 28일 남았어요.",
+      "reason": "달력이 12월로 넘어간 지 사흘째예요.",
       "questions": [
-        "AI가 만든 노래 들어 보셨어요?",
-        "요즘 자주 듣는 노래 있으세요?",
-        "음악은 주로 어디서 들으세요?"
+        "올해 안에 끝내고 싶은 공부나 목표가 있어요?",
+        "올해 가장 잘한 일은 뭐예요?",
+        "내년에 새로 배워 보고 싶은 게 있어요?"
       ],
       "tips": {
         "work": {
-          "opener": "AI 노래가 음악방송 1위 했대요. 들어 보셨어요?",
-          "follow": "창작자 73%가 AI를 썼거나 쓸 거라던데 신기하더라고요.",
-          "caution": "창작자 비하 발언은 피하세요."
+          "opener": "벌써 12월이네요. 올해 마무리하고 싶은 일 있으세요?",
+          "follow": "내년엔 어떤 걸 배워 보고 싶으세요?",
+          "caution": "평가나 성과 비교로 흐르지 않기."
         },
         "friend": {
-          "opener": "AI 노래가 음방 1위 했대. 들어 봤어?",
-          "follow": "하루 9만 곡 나온대.",
-          "caution": "취향 무시하지 말기."
+          "opener": "벌써 12월이야. 올해 끝내고 싶은 거 있어?",
+          "follow": "내년에 배우고 싶은 건 뭐야?",
+          "caution": "성과를 비교하지 않기."
         },
         "date": {
-          "opener": "요즘 어떤 노래 들으세요? AI 노래가 음방 1위 했대요.",
-          "follow": "AI가 만든 노래도 들어 보실 것 같아요?",
-          "caution": "찬반 토론으로 가지 마세요."
+          "opener": "벌써 12월이네요. 올해 해보고 싶었던 거 있으세요?",
+          "follow": "요즘 새로 배우는 취미 있으세요?",
+          "caution": "직업이나 연봉을 캐묻지 않기."
         }
       },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Woman_listening_music_on_her_smartphone_%2850810304846%29.jpg/1280px-Woman_listening_music_on_her_smartphone_%2850810304846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "Vu Hoang",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_listening_music_on_her_smartphone_(50810304846).jpg"
-      },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Shure_SM7.jpg/1280px-Shure_SM7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/December_25_-_calendar_sheet.jpg/1280px-December_25_-_calendar_sheet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "id": "avengers-doomsday",
+      "id": "t2",
       "cat": "문화",
       "subtopic": "영화",
-      "label": "어벤져스",
-      "color": "#B71C1C",
-      "title": "로다주가 '어벤져스: 둠스데이' 차이를 말했대요",
-      "desc": "둠은 아이언맨과 정반대라고 했대요.",
-      "reason": "12월에 접어들어 연말 영화를 고르는 분이 많아져요.",
+      "label": "이창동",
+      "color": "#5B3A29",
+      "title": "미국 에미상 배우가 이창동 감독에 러브콜을 보냈대요",
+      "desc": "유창한 한국어로 \"제발요\"라고 했대요.",
+      "reason": "연말에 올해의 영화를 꼽아 보는 때예요.",
       "questions": [
-        "어벤져스 시리즈 중 뭐가 제일 좋았어요?",
-        "요즘 극장에서 본 영화 있으세요?",
-        "특별관에서 영화 보신 적 있어요?"
+        "이창동 감독 영화 중에 인상 깊게 본 작품 있으세요?",
+        "외국 배우가 한국어로 말하는 거 들으면 어떠세요?",
+        "최근 극장에서 본 영화 중에 추천할 만한 건요?"
       ],
       "tips": {
         "work": {
-          "opener": "로다주가 둠은 아이언맨과 정반대라고 했대요.",
-          "follow": "어벤져스 중 뭘 제일 좋아하세요?",
-          "caution": "스포일러는 조심하세요."
+          "opener": "미국 에미상 받은 배우가 이창동 감독한테 러브콜 보냈대요. 한국어로요.",
+          "follow": "이창동 감독 영화 중에 어떤 거 보셨어요?",
+          "caution": "영화 취향을 평가하지 않기."
         },
         "friend": {
-          "opener": "로다주가 둠이 아이언맨이랑 정반대래.",
-          "follow": "어벤져스 중 제일 좋아하는 편 뭐야?",
-          "caution": "스포 금지."
+          "opener": "에미상 받은 배우가 한국어로 이창동 감독한테 제발요 했대. 봤어?",
+          "follow": "이창동 영화 중에 뭐가 제일 좋았어?",
+          "caution": "스포일러는 조심하기."
         },
         "date": {
-          "opener": "마블 영화 좋아하세요? 어벤져스 신작 얘기가 나오더라고요.",
-          "follow": "극장에서 본 영화 중 제일 좋았던 건 뭐예요?",
-          "caution": "취향 강요하지 마세요."
+          "opener": "에미상 받은 미국 배우가 이창동 감독한테 러브콜 보냈대요. 들어보셨어요?",
+          "follow": "요즘 극장에서 본 영화 중에 기억나는 거 있으세요?",
+          "caution": "영화 취향을 단정 짓지 않기."
         }
       },
-      "imageAttributed": "https://image.tmdb.org/t/p/original/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lee_Chang-dong-2538.jpg/1280px-Lee_Chang-dong-2538.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "TMDB",
-        "license": "포스터",
-        "text": "포스터: TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1003596"
-      },
-      "imageKind": "poster"
+        "author": "Harald Krichel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lee_Chang-dong-2538.jpg"
+      }
     },
     {
-      "id": "game-hela",
-      "cat": "취미",
-      "subtopic": "게임",
-      "label": "게임",
-      "color": "#37474F",
-      "title": "생쥐 시점 게임 'Hela'가 게임패스 첫날 출시됐대요",
-      "desc": "12월 1일 출시된 협동 어드벤처 게임이에요.",
-      "reason": "오늘 서울은 최저 2°C라 밤에는 집이 더 아늑해요.",
+      "id": "t7",
+      "cat": "여행",
+      "subtopic": "국내여행",
+      "label": "겨울여행",
+      "color": "#2E6F6B",
+      "title": "연말에 1박으로 떠난다면 어디로 가고 싶으세요?",
+      "desc": "12월 25일까지 3주 남짓 남았어요.",
+      "reason": "목요일이라 주말 계획을 세울 때예요.",
       "questions": [
-        "요즘 하는 게임 있으세요?",
-        "협동 게임 좋아하세요?",
-        "겨울에 집에서 뭐 하세요?"
+        "겨울에 가 보고 싶은 바다나 산이 있어요?",
+        "1박 여행에서 제일 중요한 건 뭐예요?",
+        "올해 다녀온 곳 중에 또 가고 싶은 데는요?"
       ],
       "tips": {
         "work": {
-          "opener": "생쥐 눈높이 게임이 나왔대요.",
-          "follow": "요즘 하는 게임 있으세요?",
-          "caution": "게임 시간 자랑은 피하세요."
+          "opener": "연말에 1박으로 어디 다녀오실 계획 있으세요?",
+          "follow": "겨울에 가 보면 좋았던 곳 있으세요?",
+          "caution": "휴가 일정을 캐묻지 않기."
         },
         "friend": {
-          "opener": "생쥐 시점 협동 게임 나왔대. 같이 할래?",
-          "follow": "요즘 뭐 하고 있어?",
-          "caution": "스포일러 금지."
+          "opener": "연말에 1박으로 어디 갈래? 겨울 바다 어때?",
+          "follow": "숙소는 어떤 데가 좋아?",
+          "caution": "일정과 예산을 혼자 정하지 않기."
         },
         "date": {
-          "opener": "게임 좋아하세요?",
-          "follow": "협동 게임 해 보신 적 있으세요?",
-          "caution": "게임 얘기만 길게 하지 마세요."
+          "opener": "겨울에 가 보고 싶은 여행지 있으세요?",
+          "follow": "여행 가면 맛집 위주로 다니세요, 풍경 위주로 다니세요?",
+          "caution": "같이 가자는 식으로 몰아가지 않기."
         }
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Playstation_5_base_edition_with_controller_%28original%29.jpg/1280px-Playstation_5_base_edition_with_controller_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/KTX_in_Seoul.jpg/1280px-KTX_in_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg/1280px-%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Sohyeon Bak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg"
+      }
+    },
+    {
+      "id": "t5",
+      "cat": "날씨",
+      "subtopic": "비·장마",
+      "label": "이슬비",
+      "color": "#3F5E7A",
+      "title": "눈 대신 이슬비가 오는 12월, 이런 날 뭐 들으세요?",
+      "desc": "서울 아침 3°에서 낮 10°까지 오르고 강수확률은 100%예요.",
+      "reason": "12월 초인데 최저 3°로 포근한 편이에요.",
+      "questions": [
+        "비 오는 날 출근길에 어떤 노래 들으세요?",
+        "겨울비 오는 날 제일 기억에 남는 순간이 있어요?",
+        "비 오는 날엔 어디서 시간 보내는 걸 좋아하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "12월인데 눈 대신 비가 오네요. 출근길 어땠어요?",
+          "follow": "이런 날 출근길엔 뭐 들으세요?",
+          "caution": "날씨 불평만 길게 하지 않기."
+        },
+        "friend": {
+          "opener": "12월인데 눈 말고 비가 오네. 이런 날 뭐 해?",
+          "follow": "비 오는 날 듣는 노래 있어?",
+          "caution": "약속 취소를 강요하지 않기."
+        },
+        "date": {
+          "opener": "요즘 12월인데 비가 오네요. 이런 날 좋아하세요?",
+          "follow": "비 오는 날 가고 싶은 카페 있으세요?",
+          "caution": "우울한 분위기로 끌지 않기."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg/1280px-Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Sergiy Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg"
+      }
+    },
+    {
+      "id": "t4",
+      "cat": "경제",
+      "subtopic": "물가",
+      "label": "물가",
+      "color": "#7A4B12",
+      "title": "11월 물가가 2.7% 올랐대요, 장바구니는 어떠세요?",
+      "desc": "3개월 연속 오름폭이 줄었대요.",
+      "reason": "연말 모임과 선물 지출이 느는 달이에요.",
+      "questions": [
+        "요즘 장 볼 때 가장 부담되는 품목이 뭐예요?",
+        "물가 아끼려고 바꾼 습관 있으세요?",
+        "연말 선물 예산은 어느 정도 생각하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "11월 소비자물가가 2.7% 올랐대요. 3개월 연속 둔화라는데 체감되세요?",
+          "follow": "점심값은 요즘 어떠세요?",
+          "caution": "월급이나 연봉 얘기로 번지지 않게 해요."
+        },
+        "friend": {
+          "opener": "11월 물가 2.7% 올랐대. 장 볼 때 체감돼?",
+          "follow": "요즘 제일 비싸다고 느낀 게 뭐야?",
+          "caution": "돈 자랑이나 훈계는 피하기."
+        },
+        "date": {
+          "opener": "11월 물가가 2.7% 올랐대요. 장 보러 자주 가세요?",
+          "follow": "요즘 즐겨 해 먹는 요리 있으세요?",
+          "caution": "소득이나 자산을 캐묻지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Korean_pancakes_and_pan-fried_foods_at_Gwangjang_Market.jpg/1280px-Korean_pancakes_and_pan-fried_foods_at_Gwangjang_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Korea-Ilsan-Market-seafood-condiments.jpg/1280px-Korea-Ilsan-Market-seafood-condiments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "by JustABoy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea-Ilsan-Market-seafood-condiments.jpg"
+      }
+    },
+    {
+      "id": "t6",
+      "cat": "음식",
+      "subtopic": "집밥·요리",
+      "label": "국물",
+      "color": "#9C3D2E",
+      "title": "이슬비 오는 저녁엔 뜨끈한 국물 뭐가 당기세요?",
+      "desc": "현재 서울은 8°C에 비가 내리고 있어요.",
+      "reason": "목요일 저녁 메뉴를 고민할 시간이에요.",
+      "questions": [
+        "비 오는 날 생각나는 국물 요리는 뭐예요?",
+        "집에서 끓이는 나만의 국물 레시피가 있어요?",
+        "국물 요리에 꼭 곁들이는 반찬이 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 비 와서 그런지 뜨끈한 국물이 당기네요. 점심 뭐 드세요?",
+          "follow": "국물 요리 중에 제일 좋아하는 건 뭐예요?",
+          "caution": "메뉴 선택을 강요하지 않기."
+        },
+        "friend": {
+          "opener": "비 오니까 국물 땡긴다. 오늘 저녁 뭐 먹을래?",
+          "follow": "집에서 끓여 먹는 거 있어?",
+          "caution": "음식 취향을 놀리지 않기."
+        },
+        "date": {
+          "opener": "비 오는 날엔 국물 요리가 생각나요. 좋아하는 메뉴 있으세요?",
+          "follow": "직접 끓여 보신 요리도 있으세요?",
+          "caution": "음식 가릴 거라고 단정하지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/House_Special_Tofu_%26_Mushroom_-_The_Big_Bowl_2023-10-25.jpg/1280px-House_Special_Tofu_%26_Mushroom_-_The_Big_Bowl_2023-10-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Korean_stew-Kimchi_jjigae-02.jpg/1280px-Korean_stew-Kimchi_jjigae-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Alpha",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_stew-Kimchi_jjigae-02.jpg"
+      }
     }
   ]
 }
