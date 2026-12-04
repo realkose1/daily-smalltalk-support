@@ -2,10 +2,11 @@
 
 Readers' "cover doesn't match the topic" reports from the app (last 180 days), one row per reported cover, newest first (max 50). Rewritten by scripts/generate.mjs on every run — don't edit by hand. Every file listed here is blocklisted: the generator never picks it again.
 
-Updated 2026-12-03T19:50:12.206Z. 20 reported cover(s).
+Updated 2026-12-04T19:50:10.691Z. 21 reported cover(s).
 
 | date | topic | file | reporters | notes |
 |---|---|---|---|---|
+| 2026-12-04 | 모레노가 축구대표팀 정식 감독이 됐대요 | [Pregame, University of Arizona Wildcats vs. University of Nevada Wolf Pack, Mack](https://commons.wikimedia.org/wiki/File:Pregame%2C_University_of_Arizona_Wildcats_vs._University_of_Nevada_Wolf_Pack%2C_Mackay_Stadium%2C_Reno%2C_Nevada_(21184847290).jpg) | 1 | — |
 | 2026-12-02 | 생쥐 시점 게임 Hela 가 게임패스 첫날 출시됐대요 | [Playstation 5 base edition with controller (original).jpg](https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg) | 1 | — |
 | 2026-12-02 | U-17 대표팀이 월드컵 32강서 일본에 졌대요 | [Beyond borders- Youth soccer strengthens German-American ties (10092435).jpg](https://commons.wikimedia.org/wiki/File:Beyond_borders-_Youth_soccer_strengthens_German-American_ties_(10092435).jpg) | 1 | — |
 | 2026-11-28 | 주말 가족 식사엔 어떤 메뉴가 제일 반응 좋아요? | [Traditional Cooking in a Home Kitchen.jpg](https://commons.wikimedia.org/wiki/File:Traditional_Cooking_in_a_Home_Kitchen.jpg) | 1 | — |
