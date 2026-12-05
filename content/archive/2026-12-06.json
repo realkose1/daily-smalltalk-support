@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-06",
+  "dateLabel": "12월 6일 일요일",
+  "generatedAt": "2026-12-05T19:50:21.081Z",
+  "topics": [
+    {
+      "id": "t1",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "원태인",
+      "color": "#1E3A8A",
+      "title": "원태인이 삼성에 남기로 했대요, 보셨어요?",
+      "desc": "더 많은 돈보다 푸른 유니폼을 택했다고 해요.",
+      "reason": "야구 시즌이 끝나고 FA 소식이 이어지는 12월 첫 일요일이에요.",
+      "questions": [
+        "좋아하는 야구팀 있으세요?",
+        "한 팀에 오래 남는 선수 보면 어떠세요?",
+        "올해 야구장 가보셨어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "원태인 선수가 삼성에 남는다던데 보셨어요?",
+          "follow": "동료들도 축하 릴레이를 했다고 하더라고요.",
+          "caution": "응원팀 때문에 말다툼으로 번지지 않게 해요."
+        },
+        "friend": {
+          "opener": "원태인 삼성 남는대, 너 봤어?",
+          "follow": "NC가 영입에 힘 쏟고 있었다는데 어떻게 될 줄 알았어?",
+          "caution": "선수 연봉 품평은 피해."
+        },
+        "date": {
+          "opener": "혹시 야구 좋아하세요? 원태인 선수가 삼성에 남는다더라고요.",
+          "follow": "응원하는 팀이 있는지 물어봐요.",
+          "caution": "상대 응원팀을 깎아내리지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Baseball_swing.jpg/1280px-Baseball_swing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%EC%9B%90%ED%83%9C%EC%9D%B8_%EC%84%A0%EC%88%98.jpg/1280px-%EC%9B%90%ED%83%9C%EC%9D%B8_%EC%84%A0%EC%88%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "LionsTV",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%9B%90%ED%83%9C%EC%9D%B8_%EC%84%A0%EC%88%98.jpg"
+      }
+    },
+    {
+      "id": "t6",
+      "cat": "음식",
+      "subtopic": "집밥·요리",
+      "label": "귤",
+      "color": "#C2410C",
+      "title": "흐리고 비 오는 일요일, 점심 뭐 해 드실 거예요?",
+      "desc": "하루 종일 9~11°라 따뜻한 한 끼가 떠오르는 기온이에요.",
+      "reason": "비 오는 일요일이라 밖에 나가기보다 집밥을 고민하게 돼요.",
+      "questions": [
+        "비 오는 날 꼭 먹는 메뉴 있으세요?",
+        "집에서 제일 자신 있는 요리는요?",
+        "배달과 직접 요리 중 어느 쪽이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "주말에 비 와서 집밥 해 드셨어요?",
+          "follow": "자주 하는 요리를 물어봐요.",
+          "caution": "요리 실력 비교는 피해요."
+        },
+        "friend": {
+          "opener": "오늘 점심 뭐 먹을 거야?",
+          "follow": "비 오는 날 생각나는 메뉴 있어?",
+          "caution": "메뉴 고르는 데 너무 오래 끌지 마."
+        },
+        "date": {
+          "opener": "비 오는 날엔 어떤 음식이 생각나세요?",
+          "follow": "집에서 해 먹는 요리가 있는지 물어봐요.",
+          "caution": "음식 취향을 평가하지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Fresh_fruit_smoothie_preparation_with_assorted_fruits_on_a_table.jpg/1280px-Fresh_fruit_smoothie_preparation_with_assorted_fruits_on_a_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_fruit_smoothie_preparation_with_assorted_fruits_on_a_table.jpg"
+      }
+    },
+    {
+      "id": "t4",
+      "cat": "일상",
+      "subtopic": "해외소식",
+      "label": "비자",
+      "color": "#1F2937",
+      "title": "프랑스가 내년 러시아 관광비자를 절반으로 줄인대요",
+      "desc": "EU도 러시아인 비자 발급 제한을 추진 중이래요.",
+      "reason": "연말 여행 계획 세우는 분들이 많은 12월이에요.",
+      "questions": [
+        "해외여행 갈 때 비자 챙겨 보신 적 있으세요?",
+        "가 본 나라 중 입국이 제일 까다로웠던 곳은요?",
+        "내년엔 어느 나라 가고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "프랑스가 러시아 관광비자를 절반으로 줄인대요.",
+          "follow": "EU 차원에서도 제한을 추진한다더라고요.",
+          "caution": "정치적 옳고 그름은 말하지 않아요."
+        },
+        "friend": {
+          "opener": "프랑스가 러시아 관광비자 절반으로 줄인대.",
+          "follow": "너 비자 받아야 했던 나라 가 본 적 있어?",
+          "caution": "한쪽 편을 들지 마."
+        },
+        "date": {
+          "opener": "해외여행 가면 입국 절차 신경 쓰는 편이세요?",
+          "follow": "프랑스 가 보셨는지 물어봐요.",
+          "caution": "국제 정세 논쟁은 피해요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg/1280px-Paris_from_the_Arc_de_Triomphe%2C_17_October_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "t3",
+      "cat": "문화",
+      "subtopic": "드라마",
+      "label": "사랑이온다",
+      "color": "#9D174D",
+      "title": "'사랑이 온다' 36화에서 윤하빈이 집을 떠났대요",
+      "desc": "연말 KBS 대상 경쟁 얘기도 나오고 있어요.",
+      "reason": "일요일 저녁에 드라마 몰아 보는 분이 많은 때예요.",
+      "questions": [
+        "요즘 챙겨 보는 드라마 있으세요?",
+        "주말 드라마는 본방으로 보세요?",
+        "연말 시상식 보는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "'사랑이 온다' 36화 보셨어요?",
+          "follow": "윤하빈이 집을 떠나는 장면이 나왔대요.",
+          "caution": "결말 스포일러는 조심해요."
+        },
+        "friend": {
+          "opener": "'사랑이 온다' 어제 거 봤어?",
+          "follow": "하석진이 규림이 좀 살려달라고 하는 장면 있대.",
+          "caution": "안 본 사람한테 줄거리 말하지 마."
+        },
+        "date": {
+          "opener": "요즘 보시는 드라마 있어요? '사랑이 온다'가 얘기 많더라고요.",
+          "follow": "좋아하는 장르를 물어봐요.",
+          "caution": "배우 외모 품평은 피해요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/eCOFjneZNF6QPQ7IYdTdr8fAyKX.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/310326"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "t2",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "코스피",
+      "color": "#B91C1C",
+      "title": "코스피가 금요일에 5.0% 내렸다던데, 주식 하세요?",
+      "desc": "삼성전자는 6.1%, SK하이닉스는 6.3% 내렸어요.",
+      "reason": "금요일 마감 뒤 처음 장이 열리는 월요일이 다가와요.",
+      "questions": [
+        "요즘 주식 앱 얼마나 자주 열어 보세요?",
+        "주식 말고 하고 계신 재테크 있으세요?",
+        "큰 하락 날엔 어떻게 보내세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "금요일에 코스피가 5.0% 내렸다던데 보셨어요?",
+          "follow": "삼성전자도 6.1% 내렸더라고요.",
+          "caution": "종목 추천이나 전망은 하지 않아요."
+        },
+        "friend": {
+          "opener": "금요일에 코스피 5% 빠졌더라, 봤어?",
+          "follow": "넌 요즘 주식 앱 자주 열어?",
+          "caution": "손실 액수는 캐묻지 마."
+        },
+        "date": {
+          "opener": "요즘 주식 얘기 많던데 관심 있으세요?",
+          "follow": "재테크는 뭐 하시는지 가볍게 물어봐요.",
+          "caution": "수익 자랑이나 투자 권유는 피해요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Michael_Ligon_Stock_Market_Conference_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "t8",
+      "cat": "관계",
+      "subtopic": "친구",
+      "label": "송년회",
+      "color": "#7C3AED",
+      "title": "연말 모임 일정, 벌써 몇 개나 잡혔어요?",
+      "desc": "크리스마스 전 주말은 약속이 몰리기 쉬워요.",
+      "reason": "12월 첫 일요일이라 이번 달 일정표를 채우는 시기예요.",
+      "questions": [
+        "올해 가장 오랜만에 만나는 친구는 누구예요?",
+        "모임에서 꼭 하는 게임이나 순서 있으세요?",
+        "연말 선물 주고받는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "연말 모임 일정 벌써 잡히셨어요?",
+          "follow": "올해 팀 회식은 어떻게 할지 물어봐요.",
+          "caution": "참석 여부를 강요하지 않아요."
+        },
+        "friend": {
+          "opener": "연말에 약속 몇 개 잡혔어?",
+          "follow": "오랜만에 보는 친구 있어?",
+          "caution": "못 오는 친구를 탓하지 마."
+        },
+        "date": {
+          "opener": "연말엔 보통 누구랑 보내세요?",
+          "follow": "좋아하는 모임 분위기를 물어봐요.",
+          "caution": "사생활 캐묻기는 피해요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg/1280px-DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg"
+      }
+    },
+    {
+      "id": "t7",
+      "cat": "여행",
+      "subtopic": "숙소",
+      "label": "연말숙소",
+      "color": "#0F766E",
+      "title": "환율이 1,323원으로 올랐다는데, 연말 여행 가세요?",
+      "desc": "어제 종가 기준으로 0.5% 올라 원화 약세예요.",
+      "reason": "크리스마스까지 3주 남아 연휴 숙소를 알아볼 때예요.",
+      "questions": [
+        "연말엔 국내와 해외 중 어디가 끌리세요?",
+        "숙소는 어떤 곳을 주로 고르세요?",
+        "올해 다녀온 여행 중 최고는요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "환율이 1,323원으로 올랐더라고요.",
+          "follow": "연말 여행 계획 있는지 물어봐요.",
+          "caution": "휴가 일정 캐묻지 않아요."
+        },
+        "friend": {
+          "opener": "환율 1,323원이래, 연말에 어디 갈 거야?",
+          "follow": "국내로 가면 어디가 좋을까?",
+          "caution": "비용 비교로 분위기 가라앉히지 마."
+        },
+        "date": {
+          "opener": "연말에 여행 가고 싶은 곳 있으세요?",
+          "follow": "숙소는 호텔과 펜션 중 뭐가 좋은지 물어봐요.",
+          "caution": "같이 가자는 말은 서두르지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Train_station_in_Rodez_02.jpg/1280px-Train_station_in_Rodez_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Train_station_in_Rodez_02.jpg"
+      }
+    },
+    {
+      "id": "t5",
+      "cat": "날씨",
+      "subtopic": "비·장마",
+      "label": "겨울비",
+      "color": "#334155",
+      "title": "오늘 서울은 9°인데 비 올 확률이 96%래요",
+      "desc": "최고 11°, 최저 9°라 하루 종일 비슷한 기온이에요.",
+      "reason": "흐리고 비 오는 일요일이라 집에서 보낼 계획이 많을 거예요.",
+      "questions": [
+        "비 오는 일요일엔 어떤 음악 틀어 두세요?",
+        "겨울비 올 때 제일 불편한 건 뭐예요?",
+        "비 오는 날 집에서 꼭 하는 게 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 하루 종일 비 온대요.",
+          "follow": "내일 출근길 날씨는 어떨지 같이 봐요.",
+          "caution": "날씨 불평만 길게 늘어놓지 않아요."
+        },
+        "friend": {
+          "opener": "오늘 비 96%래, 집에 있을 거야?",
+          "follow": "비 오는 날 보는 영화 있어?",
+          "caution": "약속 취소 강요는 하지 마."
+        },
+        "date": {
+          "opener": "오늘 비 온다는데 보통 이런 날 뭐 하세요?",
+          "follow": "좋아하는 실내 취미를 물어봐요.",
+          "caution": "일정 캐묻는 느낌은 피해요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Library_On_A_Rainy_Day_%28216400261%29.jpeg/1280px-Library_On_A_Rainy_Day_%28216400261%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Jung Van",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Library_On_A_Rainy_Day_(216400261).jpeg"
+      }
+    }
+  ]
+}
