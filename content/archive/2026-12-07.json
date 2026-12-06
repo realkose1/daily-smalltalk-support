@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-07",
+  "dateLabel": "12월 7일 월요일",
+  "generatedAt": "2026-12-06T19:50:11.031Z",
+  "topics": [
+    {
+      "id": "20261207-snow-movie",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "폭설",
+      "color": "#1F3A5F",
+      "title": "영화 '폭설'이 18일 연속 박스오피스 1위래요",
+      "desc": "김윤석·구교환 주연으로 개봉 18일 만에 100만을 넘었대요.",
+      "reason": "주말 박스오피스가 막 나온 월요일 아침이에요.",
+      "questions": [
+        "요즘 극장에서 본 영화 중에 기억에 남는 거 있으세요?",
+        "김윤석·구교환 조합은 어떤 작품으로 기억하세요?",
+        "겨울엔 극장 가는 편이세요, 집에서 보는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "영화 '폭설'이 18일째 박스오피스 1위래요. 보셨어요?",
+          "follow": "개봉 18일 만에 100만을 넘었대요.",
+          "caution": "영화 취향을 평가하거나 스포일러는 피하세요."
+        },
+        "friend": {
+          "opener": "야, '폭설' 18일째 1위래. 봤어?",
+          "follow": "김윤석이랑 구교환 케미가 또 통했대. 같이 볼래?",
+          "caution": "결말 스포는 하지 말기."
+        },
+        "date": {
+          "opener": "요즘 영화 '폭설'이 계속 1위라던데, 극장 자주 가세요?",
+          "follow": "최근에 본 영화 중에 제일 좋았던 게 뭐예요?",
+          "caution": "취향을 단정하지 마세요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/xiBYIFWBrLD7Z7jWrt0e7YLLmfC.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1244809"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "20261207-ai-crypto",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "AI보안",
+      "color": "#3B2F8F",
+      "title": "오픈AI·앤트로픽이 인터넷 암호 취약점을 발표했대요",
+      "desc": "두 회사가 암호학 발전에 관한 공동 성명을 냈어요.",
+      "reason": "월요일 아침 뉴스 챙기는 사람이 많은 때예요.",
+      "questions": [
+        "AI를 일상에서 어떤 용도로 쓰세요?",
+        "AI 뉴스 중 최근 눈에 띈 거 있어요?",
+        "비밀번호 관리는 어떻게 하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오픈AI랑 앤트로픽이 공동 발표했다던데 보셨어요?",
+          "follow": "인터넷 암호체계 취약점이래요.",
+          "caution": "기술 내용을 아는 척 단정하지 마세요."
+        },
+        "friend": {
+          "opener": "오픈AI랑 앤트로픽이 같이 발표했대. 봤어?",
+          "follow": "암호체계 취약점 얘기라더라.",
+          "caution": "겁주는 말은 피하기."
+        },
+        "date": {
+          "opener": "요즘 AI 많이 쓰세요?",
+          "follow": "어떤 걸 시켜 보셨어요?",
+          "caution": "기술 용어 남발 금지."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-498432.jpg/1280px-Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-498432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "European Commission - Photographer: Aurore Martign",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-498432.jpg"
+      }
+    },
+    {
+      "id": "20261207-dumpling",
+      "cat": "음식",
+      "subtopic": "집밥·요리",
+      "label": "수제비",
+      "color": "#8A5A2B",
+      "title": "빗소리 들리는 날, 집에서 뭐 끓여 드세요?",
+      "desc": "오늘 서울은 이슬비 속에 최고 11도예요.",
+      "reason": "비 오는 월요일 저녁 메뉴를 고민하는 때예요.",
+      "questions": [
+        "비 오는 날 생각나는 집밥이 뭐예요?",
+        "라면에 꼭 넣는 재료 있으세요?",
+        "겨울에 자주 해 먹는 요리는요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "비 오는 날엔 집에서 뭐 해 드세요?",
+          "follow": "저녁 메뉴 정하는 팁 있으세요?",
+          "caution": "점심 메뉴 강요 금지."
+        },
+        "friend": {
+          "opener": "비 오는데 오늘 저녁 뭐 해 먹을래?",
+          "follow": "너 요즘 자주 해 먹는 거 뭐야?",
+          "caution": "요리 실력 놀리기 금지."
+        },
+        "date": {
+          "opener": "집에서 해 먹는 요리 중 자신 있는 게 있으세요?",
+          "follow": "비 오는 날 생각나는 음식은요?",
+          "caution": "요리 못한다고 평가하지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Steamed_Rice_with_Chicken_and_Chinese_Sausage_-_Soup_Restaurant_%282500744954%29.jpg/1280px-Steamed_Rice_with_Chicken_and_Chinese_Sausage_-_Soup_Restaurant_%282500744954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Alpha from Melbourne, Australia",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steamed_Rice_with_Chicken_and_Chinese_Sausage_-_Soup_Restaurant_(2500744954).jpg"
+      }
+    },
+    {
+      "id": "20261207-fa-record",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "FA",
+      "color": "#0B4F8A",
+      "title": "구자욱이 308억에 SSG로 이적했대요",
+      "desc": "노시환의 307억도 SSG가 만든 거라는 말이 나와요.",
+      "reason": "스토브리그 계약 소식이 이어지는 12월이에요.",
+      "questions": [
+        "FA 금액이 이렇게 커지는 거 어떻게 보세요?",
+        "응원하는 팀에서 놓친 선수 있어요?",
+        "내년 야구 보러 갈 계획 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "구자욱이 308억에 SSG 갔대요. 보셨어요?",
+          "follow": "노시환 307억도 SSG가 만든 거라는 얘기가 있더라고요.",
+          "caution": "응원팀 얘기로 언쟁하지 마세요."
+        },
+        "friend": {
+          "opener": "구자욱 308억에 SSG 갔대. 들었어?",
+          "follow": "시장이 과열됐다는 말도 나오더라.",
+          "caution": "팀 비하는 금지."
+        },
+        "date": {
+          "opener": "야구 좋아하세요? 구자욱이 SSG 갔다던데요.",
+          "follow": "응원하는 팀 있으세요?",
+          "caution": "야구 지식 자랑은 피하세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Baseball_swing.jpg/1280px-Baseball_swing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2017_09_01_%EC%82%BC%EC%84%B1_vs_SK_%EA%B5%BF%EB%B0%94%EC%9D%B4_%EB%9D%BC%EC%9D%B4%EC%98%A8%ED%82%B9_1_%284%29.jpg/1280px-2017_09_01_%EC%82%BC%EC%84%B1_vs_SK_%EA%B5%BF%EB%B0%94%EC%9D%B4_%EB%9D%BC%EC%9D%B4%EC%98%A8%ED%82%B9_1_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "WiiWii",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_09_01_%EC%82%BC%EC%84%B1_vs_SK_%EA%B5%BF%EB%B0%94%EC%9D%B4_%EB%9D%BC%EC%9D%B4%EC%98%A8%ED%82%B9_1_(4).jpg"
+      }
+    },
+    {
+      "id": "20261207-bitcoin",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "비트코인",
+      "color": "#B26A00",
+      "title": "비트코인이 어제 7.8% 올랐대요, 투자 하세요?",
+      "desc": "4만 6,371달러로 어제 종가 기준이에요.",
+      "reason": "코스피가 금요일에 5.0% 내린 뒤 맞은 월요일이에요.",
+      "questions": [
+        "요즘 투자 얘기 주변에서 많이 들으세요?",
+        "주식이랑 코인 중 관심 가는 게 있으세요?",
+        "월급에서 따로 모으는 게 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "비트코인이 어제 7.8% 올랐다던데 들으셨어요?",
+          "follow": "코스피는 금요일에 5.0% 내렸대요.",
+          "caution": "종목 추천은 하지 마세요."
+        },
+        "friend": {
+          "opener": "비트코인 어제 7.8% 올랐대. 너 해?",
+          "follow": "코스피는 금요일에 5.0% 내렸더라.",
+          "caution": "수익 자랑·훈수 금지."
+        },
+        "date": {
+          "opener": "요즘 재테크 관심 있으세요?",
+          "follow": "주식이나 적금 중에 뭐가 편하세요?",
+          "caution": "자산 규모 묻지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Currency_in_USD_2.jpg/1280px-Currency_in_USD_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "20261207-yearend",
+      "cat": "시즌",
+      "subtopic": "연말연시",
+      "label": "트리",
+      "color": "#1E6B3A",
+      "title": "크리스마스까지 3주 남았는데, 트리 꺼내셨어요?",
+      "desc": "요즘 거리에 크리스마스 장식이 하나둘 보여요.",
+      "reason": "12월 첫 주 월요일이라 연말 분위기가 시작돼요.",
+      "questions": [
+        "크리스마스에 꼭 하는 일이 있어요?",
+        "올해 연말엔 어떻게 보내고 싶으세요?",
+        "어릴 때 받은 크리스마스 선물 기억나세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "거리에 크리스마스 장식 많이 생겼더라고요.",
+          "follow": "연말 계획 있으세요?",
+          "caution": "종교 얘기로 번지지 않게요."
+        },
+        "friend": {
+          "opener": "크리스마스 3주 남았다. 뭐 할 거야?",
+          "follow": "트리 꺼냈어?",
+          "caution": "혼자라고 놀리기 금지."
+        },
+        "date": {
+          "opener": "크리스마스 때 보통 뭐 하세요?",
+          "follow": "좋아하는 캐롤 있어요?",
+          "caution": "크리스마스 약속 압박 금지."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/A_little_big_for_the_living_room_%285286038591%29.jpg/1280px-A_little_big_for_the_living_room_%285286038591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Loozrboy from Toronto, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_little_big_for_the_living_room_(5286038591).jpg"
+      }
+    },
+    {
+      "id": "20261207-rain",
+      "cat": "날씨",
+      "subtopic": "비·장마",
+      "label": "겨울비",
+      "color": "#4A6A8A",
+      "title": "대설인데도 눈 대신 비가 10일까지 온대요",
+      "desc": "서울은 최고 11도, 최저 8도에 강수확률 100%예요.",
+      "reason": "절기상 대설이 지나고도 눈 소식이 없는 월요일이에요.",
+      "questions": [
+        "비 오는 월요일 출근길엔 뭐 들으세요?",
+        "올겨울 첫눈은 언제쯤 왔으면 하세요?",
+        "비 오는 날 퇴근하면 꼭 하는 게 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "10일까지 계속 비래요. 첫눈은 언제 오려나요?",
+          "follow": "출근길에 뭐 들으세요?",
+          "caution": "날씨 불평만 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "이번 주 내내 비래. 눈은 언제 오냐",
+          "follow": "비 오는 날엔 뭐 하고 싶어?",
+          "caution": "약속 취소 압박은 금지."
+        },
+        "date": {
+          "opener": "이번 주 계속 비 소식이 있던데, 비 오는 날 좋아하세요?",
+          "follow": "비 오는 날 가는 카페 있으세요?",
+          "caution": "날씨 탓 불평은 피하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg/1280px-Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Sergiy Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg"
+      }
+    },
+    {
+      "id": "20261207-commute",
+      "cat": "커리어",
+      "subtopic": "출퇴근",
+      "label": "출근길",
+      "color": "#44546A",
+      "title": "비 오는 월요일 출근길, 뭐 하며 오셨어요?",
+      "desc": "오늘 서울은 아침 8도에서 낮 11도까지 올라요.",
+      "reason": "이슬비가 하루 종일 내리는 월요일이에요.",
+      "questions": [
+        "출근길에 주로 뭘 들으세요?",
+        "지하철에서 가장 많이 하는 게 뭐예요?",
+        "월요일 아침 기운 내는 방법 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 비 와서 출근길 어땠어요?",
+          "follow": "출근길에 뭐 들으세요?",
+          "caution": "회사 불평으로 흐르지 않게요."
+        },
+        "friend": {
+          "opener": "오늘 출근길 어땠어? 비 왔잖아",
+          "follow": "뭐 들으면서 왔어?",
+          "caution": "월요병 하소연만 하지 않기."
+        },
+        "date": {
+          "opener": "평소 출근길엔 뭐 하세요?",
+          "follow": "좋아하는 팟캐스트나 노래 있어요?",
+          "caution": "직장 불만 늘어놓지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg/1280px-Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Roll_top_desk_in_office.jpg/1280px-Roll_top_desk_in_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Hu Nhu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roll_top_desk_in_office.jpg"
+      }
+    }
+  ]
+}
