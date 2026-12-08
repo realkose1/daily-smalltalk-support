@@ -1,309 +1,318 @@
 {
-  "date": "2026-12-08",
-  "dateLabel": "12월 8일 화요일",
-  "generatedAt": "2026-12-07T19:50:11.328Z",
+  "date": "2026-12-09",
+  "dateLabel": "12월 9일 수요일",
+  "generatedAt": "2026-12-08T19:50:11.501Z",
   "topics": [
     {
-      "id": "hongjinkyung",
-      "cat": "경제",
-      "subtopic": "주식·투자",
-      "label": "주식",
-      "color": "#1F3A5F",
-      "title": "홍진경이 주식 손실 -97%를 10년째 못 판대요",
-      "desc": "김치로 연매출 180억을 낸 CEO인데 투자는 다르대요.",
-      "reason": "코스피가 금요일에 5.0% 내려 주식 얘기가 많은 주예요.",
-      "questions": [
-        "주식 계좌 처음 열었을 때 기억나세요?",
-        "오래 묵혀 둔 종목이나 물건 있으세요?",
-        "요즘 투자 얘기 들으면 어떤 생각 드세요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "홍진경 씨가 주식 -97%를 10년째 못 판대요. 보셨어요?",
-          "follow": "연매출 180억 CEO인데도 그렇대요.",
-          "caution": "개인 투자 손실액을 캐묻지 마세요."
-        },
-        "friend": {
-          "opener": "홍진경 주식 -97%래. 10년째 못 판다더라",
-          "follow": "너는 묵혀 둔 거 있어?",
-          "caution": "종목 추천은 하지 않기."
-        },
-        "date": {
-          "opener": "홍진경 씨가 주식 손실이 -97%라고 방송에서 말했대요",
-          "follow": "투자 해보신 적 있으세요?",
-          "caution": "수익이나 자산 규모 묻기는 피하세요."
-        }
-      },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Stock_market_decline.jpg/1280px-Stock_market_decline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hong_Jin-kyung_in_January_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "imageCredit": {
-        "author": "TV10",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Jin-kyung_in_January_2026.png"
-      }
-    },
-    {
-      "id": "winterwalk",
-      "cat": "건강",
-      "subtopic": "컨디션·피로",
-      "label": "혈당",
-      "color": "#16A085",
-      "title": "식사 30분 전 이것 반 개로 혈당이 32% 줄었대요",
-      "desc": "흰쌀밥을 먹은 뒤 혈당 스파이크가 줄었다고 해요.",
-      "reason": "연말 모임이 늘어 식사량이 신경 쓰이는 때예요.",
-      "questions": [
-        "식사 순서 신경 쓰시는 편이세요?",
-        "연말 모임 때 먹는 습관 있으세요?",
-        "채소 주스 드셔 보신 적 있어요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "식후 혈당을 줄이는 방법이 화제래요",
-          "follow": "식사 30분 전에 뭔가 먹으면 32% 줄었대요.",
-          "caution": "의학적 조언처럼 말하지 마세요."
-        },
-        "friend": {
-          "opener": "식후 혈당 줄이는 법 봤어?",
-          "follow": "채소 착즙주스가 물보다 낫대",
-          "caution": "몸 상태를 평가하지 않기."
-        },
-        "date": {
-          "opener": "식사할 때 순서 신경 쓰세요?",
-          "follow": "채소부터 드시는 편이세요?",
-          "caution": "체중 얘기는 피하세요."
-        }
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Buffet_breakfast_spread_with_vermicelli_upma%2C_fried_rice%2C_jalebi%2C_muffin%2C_fresh_fruit%2C_and_juice_in_India_02.jpg/1280px-Buffet_breakfast_spread_with_vermicelli_upma%2C_fried_rice%2C_jalebi%2C_muffin%2C_fresh_fruit%2C_and_juice_in_India_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "Dev Jadiya",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buffet_breakfast_spread_with_vermicelli_upma,_fried_rice,_jalebi,_muffin,_fresh_fruit,_and_juice_in_India_02.jpg"
-      }
-    },
-    {
-      "id": "nvidia",
+      "id": "t1",
       "cat": "쇼핑",
       "subtopic": "신제품·테크",
-      "label": "AI비서",
-      "color": "#2E7D32",
-      "title": "메타가 AI 비서 '뮤즈'를 EU에 출시했대요",
-      "desc": "오픈AI·구글과 글로벌 경쟁이 더 치열해졌대요.",
-      "reason": "연말엔 새 AI 서비스를 써 보는 분이 늘어요.",
+      "label": "군용차",
+      "color": "#3B4A2F",
+      "title": "기아가 타스만 기반 군용 특수차 3종을 공개했대요",
+      "desc": "K-DEX 2026에서 방탄 KMTV 등 특수차 4종도 선보였대요.",
+      "reason": "비 내리는 수요일 아침, 차 얘기로 말문 열기 쉬워요.",
       "questions": [
-        "AI 비서 어디에 제일 쓰세요?",
-        "어떤 AI를 주로 쓰세요?",
-        "AI한테 맡기고 싶은 일 있으세요?"
+        "픽업트럭 타 보고 싶었던 적 있으세요?",
+        "군용차가 일반 차랑 다른 점이 뭘까요?",
+        "드론 관제차 같은 건 어디에 쓰일까요?"
       ],
       "tips": {
         "work": {
-          "opener": "메타가 AI 비서 뮤즈를 EU에 냈대요",
-          "follow": "업무에 AI 쓰세요?",
-          "caution": "회사 기밀을 AI에 넣는 얘기는 조심하세요."
+          "opener": "기아가 타스만으로 군용 특수차를 만들어 공개했대요. 보셨어요?",
+          "follow": "드론 관제차랑 원격 운용 소방차도 있대요.",
+          "caution": "차종 취향 논쟁으로 번지지 않게 해요."
         },
         "friend": {
-          "opener": "메타가 AI 비서 뮤즈 냈대",
-          "follow": "넌 어떤 AI 써?",
-          "caution": "우열 논쟁은 피하기."
+          "opener": "기아가 타스만으로 군용차 만들었다던데 봤어?",
+          "follow": "드론 관제차도 있대. 신기하지 않아?",
+          "caution": "스펙을 지어내서 말하지 않기."
         },
         "date": {
-          "opener": "요즘 AI 비서 쓰세요?",
-          "follow": "주로 어떤 걸 시키세요?",
-          "caution": "기술 용어를 늘어놓지 마세요."
+          "opener": "기아가 타스만 기반 특수차를 공개했다던데 들어보셨어요?",
+          "follow": "혹시 차 좋아하세요? 타 보고 싶은 차 있어요?",
+          "caution": "군사 얘기로 길게 끌지 않기."
         }
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/1280px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "id": "kariina",
-      "cat": "쇼핑",
-      "subtopic": "패션",
-      "label": "산타복",
-      "color": "#B3202A",
-      "title": "카리나의 산타걸 드레스가 17만원에 예약 판매 중이래요",
-      "desc": "에스파가 'KISS N TELL' 챌린지에 산타복으로 나왔대요.",
-      "reason": "크리스마스까지 3주 남짓 남았어요.",
-      "questions": [
-        "크리스마스에 입을 옷 정하셨어요?",
-        "연말 파티 복장 해본 적 있으세요?",
-        "챌린지 영상 따라 해 보신 적 있어요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "에스파 산타복 직캠이 화제래요. 보셨어요?",
-          "follow": "드레스가 17만원에 예약 판매 중이래요.",
-          "caution": "외모 품평은 하지 마세요."
-        },
-        "friend": {
-          "opener": "에스파 산타복 직캠 봤어?",
-          "follow": "KISS N TELL 챌린지도 한대",
-          "caution": "가격으로 놀리지 않기."
-        },
-        "date": {
-          "opener": "요즘 연말 분위기로 산타복 챌린지가 나오더라고요",
-          "follow": "크리스마스 계획 있으세요?",
-          "caution": "아이돌 호불호 단정은 피하세요."
-        }
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Aespa_01.jpg/1280px-Aespa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/M60A1_Armored_Vehicle_Landing_Bridge.jpg/1280px-M60A1_Armored_Vehicle_Landing_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2025_Kia_Tasman_front.jpg/1280px-2025_Kia_Tasman_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "David Lee",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_01.jpg"
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Kia_Tasman_front.jpg"
       }
     },
     {
-      "id": "yearend",
-      "cat": "관계",
-      "subtopic": "친구",
-      "label": "송년",
-      "color": "#8E44AD",
-      "title": "올해 안에 꼭 만나고 싶은 친구, 있으세요?",
-      "desc": "12월 둘째 주라 송년 모임 약속이 몰리는 때예요.",
-      "reason": "연말까지 3주가 남았어요.",
-      "questions": [
-        "올해 가장 오래 못 본 친구는 누구예요?",
-        "연말 모임은 어떤 분위기를 좋아하세요?",
-        "친구들과 하는 연말 전통 있으세요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "올해 가기 전에 보고 싶은 사람 있으세요?",
-          "follow": "송년회 일정은 잡혔어요?",
-          "caution": "회식 참석 여부를 캐묻지 마세요."
-        },
-        "friend": {
-          "opener": "올해 가기 전에 우리 한번 보자",
-          "follow": "누구 더 부를까?",
-          "caution": "약속 미루는 말투는 피하기."
-        },
-        "date": {
-          "opener": "연말에 친구들 자주 만나세요?",
-          "follow": "모임은 주로 어디서 하세요?",
-          "caution": "사적인 인간관계를 캐묻지 마세요."
-        }
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg/1280px-DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "PattayaPatrol",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg"
-      },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Two_Hands_Cafe_latte_art_%28Unsplash%29.jpg/1280px-Two_Hands_Cafe_latte_art_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "id": "winterrain",
+      "id": "t6",
       "cat": "날씨",
-      "subtopic": "비·장마",
-      "label": "겨울비",
-      "color": "#355C7D",
-      "title": "겨울비가 이번 주도 계속되고 수요일엔 강원 폭설이래요",
-      "desc": "동해안엔 내일까지 최대 80mm가 온대요.",
-      "reason": "서울은 오늘 7°에 이슬비가 내리고 있어요.",
+      "subtopic": "눈",
+      "label": "강원폭설",
+      "color": "#4A6A8A",
+      "title": "강원 산간에 모레까지 70cm 폭설이 온대요",
+      "desc": "서울은 12월 최장 비로 나흘째예요.",
+      "reason": "오늘 서울은 6°에 강수확률 92%예요.",
       "questions": [
-        "겨울비 오는 날 출근길 어떠셨어요?",
-        "눈 대신 비 오는 12월 어떠세요?",
-        "강원도로 눈 보러 갈 계획 있으세요?"
+        "눈 오면 어디 가고 싶으세요?",
+        "눈길 운전은 어떠세요?",
+        "눈 오는 날 먹고 싶은 음식은요?"
       ],
       "tips": {
         "work": {
-          "opener": "이번 주도 겨울비래요. 수요일엔 강원 산간에 폭설이래요.",
-          "follow": "9일엔 강원산지에 30cm 예보래요.",
-          "caution": "출장 일정 걱정을 부추기지 마세요."
+          "opener": "강원엔 70cm 눈 온대요, 서울은 비인데요.",
+          "follow": "출근길은 괜찮으셨어요?",
+          "caution": "출장 걱정 부추기지 않기."
         },
         "friend": {
-          "opener": "이번 주도 계속 비래. 수요일엔 강원 폭설이고",
-          "follow": "눈 보러 갈래?",
-          "caution": "운전 위험 얘기로 겁주지 않기."
+          "opener": "강원엔 70cm 눈 온다는데 스키 갈래?",
+          "follow": "서울은 비만 오네.",
+          "caution": "안전 무시 금지."
         },
         "date": {
-          "opener": "요즘 눈 대신 비가 계속 오네요",
-          "follow": "눈 오면 어디 가고 싶으세요?",
-          "caution": "날씨 불평만 하지 마세요."
+          "opener": "서울은 비인데 강원은 폭설이래요.",
+          "follow": "눈 좋아하세요?",
+          "caution": "무리한 약속 금지."
         }
       },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg/1280px-Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Snow_in_Seoul_20201213.jpg/1280px-Snow_in_Seoul_20201213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "t4",
+      "cat": "문화",
+      "subtopic": "드라마",
+      "label": "시그널",
+      "color": "#4A2F5E",
+      "title": "10년 만의 '시그널' 두 번째 시즌이 방영 중이래요",
+      "desc": "김혜수가 본방사수를 인증했대요.",
+      "reason": "수요일 밤 챙겨 볼 드라마를 고를 때예요.",
+      "questions": [
+        "1편 기억나세요?",
+        "시즌2 기다린 드라마 있으세요?",
+        "본방사수하는 드라마 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "시그널 2 보셨어요? 10년 만이래요.",
+          "follow": "반응이 엇갈린다던데요.",
+          "caution": "스포일러 조심해요."
+        },
+        "friend": {
+          "opener": "시그널 새 시즌 봤어? 10년 만이래.",
+          "follow": "1편 어땠는지 기억나?",
+          "caution": "결말 말하지 않기."
+        },
+        "date": {
+          "opener": "시그널 보셨어요? 10년 만에 돌아왔대요.",
+          "follow": "요즘 보는 드라마 있어요?",
+          "caution": "취향 단정 금지."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
       "imageCredit": {
-        "author": "Sergiy Galyonkin from Raleigh, USA",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg"
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/64840"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "t2",
+      "cat": "일상",
+      "subtopic": "동물",
+      "label": "판다",
+      "color": "#2E2E2E",
+      "title": "쌍둥이 판다 루이·후이바오 환송식이 15일이래요",
+      "desc": "11일까지 일반 공개하고, 내달 중국으로 간대요.",
+      "reason": "환송식까지 일주일 남짓 남았어요.",
+      "questions": [
+        "판다 직접 보러 가 보신 적 있으세요?",
+        "동물원 가면 제일 먼저 보는 동물은요?",
+        "환송식 가 보고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "에버랜드 쌍둥이 판다가 15일에 환송식 한대요. 들으셨어요?",
+          "follow": "11일까지는 일반 공개도 한대요.",
+          "caution": "휴가 쓰라는 식으로 몰아가지 않기."
+        },
+        "friend": {
+          "opener": "루이·후이바오 곧 중국 간대. 환송식 한다더라.",
+          "follow": "11일까지 공개한대, 보러 갈래?",
+          "caution": "날짜를 헷갈리지 않기."
+        },
+        "date": {
+          "opener": "쌍둥이 판다가 곧 중국으로 간대요, 들으셨어요?",
+          "follow": "동물원 좋아하세요? 좋아하는 동물 있어요?",
+          "caution": "가자고 급하게 약속 잡지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Red_Panda_Bamboo_Dinner_%2826790302521%29.jpg/1280px-Red_Panda_Bamboo_Dinner_%2826790302521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Korea-Yongin-Everland-04.jpg/1280px-Korea-Yongin-Everland-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "by Nagyman",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea-Yongin-Everland-04.jpg"
       }
     },
     {
-      "id": "gukmul",
+      "id": "t3",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "둠스데이",
+      "color": "#1F3A5F",
+      "title": "어벤져스 둠스데이 한국 팬 행사가 열렸대요",
+      "desc": "크리스 에반스·크리스 햄스워스·케빈 파이기가 함께했대요.",
+      "reason": "연말 극장 나들이를 고민할 때예요.",
+      "questions": [
+        "마블 영화 중 제일 좋아하는 건 뭐예요?",
+        "극장에서 마지막으로 본 영화는요?",
+        "예매는 보통 언제 하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "어벤져스 둠스데이 배우들이 한국 왔대요. 보셨어요?",
+          "follow": "예매부터 터졌다던데요.",
+          "caution": "스포일러는 피해요."
+        },
+        "friend": {
+          "opener": "토르랑 캡틴이 한국 왔대, 봤어?",
+          "follow": "예매 열리자마자 난리였대.",
+          "caution": "배우 품평은 하지 않기."
+        },
+        "date": {
+          "opener": "마블 영화 좋아하세요? 어벤져스 신작 행사가 있었대요.",
+          "follow": "제일 좋아하는 히어로는 누구예요?",
+          "caution": "취향 단정하지 않기."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1003596"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "t7",
       "cat": "음식",
-      "subtopic": "집밥·요리",
+      "subtopic": "제철음식",
       "label": "귤",
       "color": "#E67E22",
-      "title": "겨울 이슬비 오는 날, 집에서 뭘 만들어 드세요?",
-      "desc": "요즘 귤이 한창이라 간식으로 많이 먹어요.",
-      "reason": "오늘 서울은 7°에 이슬비가 내려요.",
+      "title": "비 오는 수요일, 겨울 간식 뭐 챙겨 드세요?",
+      "desc": "서울 6°에 흐려서 따뜻한 게 당겨요.",
+      "reason": "연말 모임 시즌이에요.",
       "questions": [
-        "추운 날 꼭 해 먹는 메뉴 있으세요?",
-        "귤은 하루에 몇 개까지 드세요?",
-        "집에서 만든 요리 중 자신 있는 건요?"
+        "붕어빵 파세요, 호떡 파세요?",
+        "겨울 군고구마 좋아하세요?",
+        "어릴 적 겨울 간식 기억나세요?"
       ],
       "tips": {
         "work": {
-          "opener": "비 오는 날은 따뜻한 게 당기더라고요",
-          "follow": "점심으로 뭐 드셨어요?",
-          "caution": "메뉴 취향을 평가하지 마세요."
+          "opener": "요즘 겨울 간식 뭐 드세요?",
+          "follow": "붕어빵 어디가 맛있어요?",
+          "caution": "다이어트 얘기 금지."
         },
         "friend": {
-          "opener": "비 오니까 뭐 해 먹고 싶어?",
-          "follow": "귤이라도 까먹을까",
-          "caution": "다이어트 얘기는 피하기."
+          "opener": "요즘 붕어빵 먹었어?",
+          "follow": "호떡은 어디가 제일 맛있어?",
+          "caution": "취향 강요 금지."
         },
         "date": {
-          "opener": "집에서 요리 자주 하세요?",
-          "follow": "자신 있는 메뉴가 뭐예요?",
-          "caution": "요리 실력 평가는 피하세요."
+          "opener": "겨울 간식 뭐 좋아하세요?",
+          "follow": "붕어빵 팥파세요, 슈크림파세요?",
+          "caution": "취향 평가 금지."
         }
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Caserma_Del_Din_Warrior_Restaurant_hosts_Thanksgiving_meal_%288136023%29.jpg/1280px-Caserma_Del_Din_Warrior_Restaurant_hosts_Thanksgiving_meal_%288136023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Mall_shop_%E8%81%96%E7%90%BC%E9%9F%93%E5%BC%8F%E7%83%A4%E8%82%89%E8%87%AA%E5%8A%A9%E9%A4%90%E5%BB%B3_Saint_Joan_Korean_Barbecue_Beef_Buffet_Restaurant_food_counters_n_visitors_November_2025_R12S_03.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/9/97/Hotteok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Korea.net / Korean Culture and Information Service",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotteok.jpg"
+      }
     },
     {
-      "id": "parkjoonghoon",
-      "cat": "문화",
-      "subtopic": "예능",
-      "label": "박중훈",
-      "color": "#6B4226",
-      "title": "박중훈이 개미 탈출한 지 오래라고 했대요",
-      "desc": "세 자녀가 모두 대학을 졸업했다는 얘기도 나왔어요.",
-      "reason": "연말이라 한 해 투자 성적표를 돌아보는 시기예요.",
+      "id": "t5",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "골든글러브",
+      "color": "#B8860B",
+      "title": "김도영이 97% 최고 득표율로 골든글러브를 받았대요",
+      "desc": "3루수 부문이고, MVP와 수비상도 받았대요.",
+      "reason": "겨울 스토브리그 시즌이에요.",
       "questions": [
-        "주식 얘기 나오면 어떻게 대답하세요?",
-        "40년째 이어 온 습관 있으세요?",
-        "연말에 한 해 돌아보는 편이세요?"
+        "응원하는 야구팀 있으세요?",
+        "야구장 가 보신 적 있으세요?",
+        "올해 인상 깊었던 선수는요?"
       ],
       "tips": {
         "work": {
-          "opener": "박중훈 씨가 개미 탈출한 지 오래라고 했대요. 보셨어요?",
-          "follow": "40년간 공복 몸무게를 쟀다는 얘기도 있더라고요.",
-          "caution": "출연자 가족 얘기를 평가하지 마세요."
+          "opener": "김도영이 골든글러브 97%로 받았대요. 보셨어요?",
+          "follow": "MVP에 수비상까지 받았대요.",
+          "caution": "팀 응원 논쟁은 피해요."
         },
         "friend": {
-          "opener": "박중훈이 개미 탈출했다고 했대",
-          "follow": "우리도 탈출해야 하나 싶더라",
-          "caution": "종목 추천은 금지."
+          "opener": "김도영 골든글러브 97%래, 대박이지?",
+          "follow": "삼성은 빈손이었대.",
+          "caution": "선수 품평 안 하기."
         },
         "date": {
-          "opener": "박중훈 씨가 40년 동안 공복 몸무게를 쟀다더라고요",
-          "follow": "꾸준히 하는 습관 있으세요?",
-          "caution": "나이나 외모 품평은 피하세요."
+          "opener": "야구 좋아하세요? 골든글러브 시상식이 있었대요.",
+          "follow": "응원하는 팀 있어요?",
+          "caution": "팀 싸움 안 하기."
         }
       },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Michael_Ligon_Stock_Market_Conference_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/7/78/Market_centre_in_Tokyo_stock_exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Baseball_swing.jpg/1280px-Baseball_swing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Baseball_Stirke.jpg/1280px-Baseball_Stirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "ehnmark",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg"
+        "author": "Fcb981",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baseball_Stirke.jpg"
+      }
+    },
+    {
+      "id": "t8",
+      "cat": "경제",
+      "subtopic": "환율",
+      "label": "환율",
+      "color": "#1E8449",
+      "title": "환율이 1,319원으로 올랐다는데, 직구 하세요?",
+      "desc": "어제 종가 기준 0.2% 올랐어요.",
+      "reason": "연말 해외 쇼핑을 고민하는 때예요.",
+      "questions": [
+        "요즘 직구 뭐 사셨어요?",
+        "환율 보고 여행 미룬 적 있으세요?",
+        "연말 소비는 어떻게 하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "환율이 1,319원이래요, 체감하세요?",
+          "follow": "직구는 하세요?",
+          "caution": "전망 얘기 금지."
+        },
+        "friend": {
+          "opener": "환율 1,319원이래, 직구 하냐?",
+          "follow": "뭐 샀어?",
+          "caution": "투자 추천 금지."
+        },
+        "date": {
+          "opener": "환율이 좀 올랐대요.",
+          "follow": "해외여행 가고 싶은 곳 있어요?",
+          "caution": "재정 얘기 캐묻지 않기."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/SK_Korea_tour_%E9%A6%96%E7%88%BE_%E6%9C%80%E4%BD%B3%E8%A5%BF%E6%96%B9_%E9%A6%96%E7%88%BE%E8%8A%B1%E5%9C%92%E9%85%92%E5%BA%97_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG/1280px-SK_Korea_tour_%E9%A6%96%E7%88%BE_%E6%9C%80%E4%BD%B3%E8%A5%BF%E6%96%B9_%E9%A6%96%E7%88%BE%E8%8A%B1%E5%9C%92%E9%85%92%E5%BA%97_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Woodarelaisku",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SK_Korea_tour_首爾_最佳西方_首爾花園酒店_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG"
       }
     }
   ]
