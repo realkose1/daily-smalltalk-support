@@ -2,10 +2,11 @@
 
 Readers' "cover doesn't match the topic" reports from the app (last 180 days), one row per reported cover, newest first (max 50). Rewritten by scripts/generate.mjs on every run — don't edit by hand. Every file listed here is blocklisted: the generator never picks it again.
 
-Updated 2026-12-08T19:50:11.501Z. 23 reported cover(s).
+Updated 2026-12-09T19:50:10.695Z. 24 reported cover(s).
 
 | date | topic | file | reporters | notes |
 |---|---|---|---|---|
+| 2026-12-09 | 쌍둥이 판다 루이·후이바오 환송식이 15일이래요 | [Korea-Yongin-Everland-04.jpg](https://commons.wikimedia.org/wiki/File:Korea-Yongin-Everland-04.jpg) | 1 | — |
 | 2026-12-08 | 카리나의 산타걸 드레스가 17만원에 예약 판매 중이래요 | [Aespa 01.jpg](https://commons.wikimedia.org/wiki/File:Aespa_01.jpg) | 1 | — |
 | 2026-12-05 | 이마트 고래잇 페스타에서 딸기 500g이 8,990원이래요 | [DZ6 1708 Fresh trays of ripe red fruit on display at a bustling night market as ](https://commons.wikimedia.org/wiki/File:DZ6_1708_Fresh_trays_of_ripe_red_fruit_on_display_at_a_bustling_night_market_as_vendors_attend_to_customers.jpg) | 1 | — |
 | 2026-12-04 | 모레노가 축구대표팀 정식 감독이 됐대요 | [Pregame, University of Arizona Wildcats vs. University of Nevada Wolf Pack, Mack](https://commons.wikimedia.org/wiki/File:Pregame%2C_University_of_Arizona_Wildcats_vs._University_of_Nevada_Wolf_Pack%2C_Mackay_Stadium%2C_Reno%2C_Nevada_(21184847290).jpg) | 1 | — |

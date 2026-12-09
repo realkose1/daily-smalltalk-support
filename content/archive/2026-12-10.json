@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-10",
+  "dateLabel": "12월 10일 목요일",
+  "generatedAt": "2026-12-09T19:50:10.695Z",
+  "topics": [
+    {
+      "id": "20261210-gemini",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "제미나이",
+      "color": "#1A56DB",
+      "title": "구글이 누구나 쓰는 제미나이 에이전트를 열었대요",
+      "desc": "맞춤형 '미니'도 함께 출시됐다고 해요.",
+      "reason": "이슬비로 집에 있는 목요일 저녁, 새 앱 만져 보기 좋아요.",
+      "questions": [
+        "AI에게 가장 시키고 싶은 심부름이 뭐예요?",
+        "요즘 AI 서비스 중에 직접 써 본 게 있어요?",
+        "나만의 미니 AI가 생긴다면 뭘 맡기고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "구글이 제미나이 에이전트를 누구나 쓰게 열었대요. 보셨어요?",
+          "follow": "맞춤형 미니도 같이 나왔다던데, 업무에 써 볼 만할까요?",
+          "caution": "회사 자료를 AI에 넣는 얘기는 보안 규정부터 확인하세요."
+        },
+        "friend": {
+          "opener": "야 구글이 제미나이 에이전트 다 쓰게 열었대. 들었어?",
+          "follow": "미니도 나왔다는데 너라면 뭐 시킬래?",
+          "caution": "AI 때문에 일자리 없어진다는 식의 무거운 얘기로 빠지지 마세요."
+        },
+        "date": {
+          "opener": "구글이 제미나이 에이전트를 누구나 쓰게 열었다던데 써 보셨어요?",
+          "follow": "AI한테 맛집 추천받아 본 적 있으세요?",
+          "caution": "기술 용어를 길게 늘어놓지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Clothes_in_shop%2C_Sarajevo.jpg/1280px-Clothes_in_shop%2C_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Asoundd",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg"
+      }
+    },
+    {
+      "id": "20261210-won",
+      "cat": "경제",
+      "subtopic": "환율",
+      "label": "환율",
+      "color": "#7C3AED",
+      "title": "환율이 1,321원으로 올랐다는데, 직구 하세요?",
+      "desc": "어제 종가 기준으로 직전 거래일보다 0.7% 올랐어요.",
+      "reason": "연말 선물 직구를 고민하는 시기와 겹쳐요.",
+      "questions": [
+        "연말 선물, 해외 직구로 사 본 적 있어요?",
+        "환율 볼 때 제일 먼저 떠오르는 게 뭐예요?",
+        "해외여행 가고 싶은 곳 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "환율이 1,321원으로 올랐대요. 원화 약세라네요.",
+          "follow": "연말 직구는 좀 미루게 되더라고요.",
+          "caution": "환율 전망이나 투자 조언은 하지 마세요."
+        },
+        "friend": {
+          "opener": "환율 1,321원까지 올랐대. 직구 어쩌지?",
+          "follow": "너 요즘 뭐 사려고 장바구니 담아 놨어?",
+          "caution": "돈 얼마 썼는지 캐묻지 마세요."
+        },
+        "date": {
+          "opener": "환율이 1,321원으로 올랐다던데 해외여행 가고 싶은 곳 있으세요?",
+          "follow": "가 보신 곳 중에 또 가고 싶은 곳은요?",
+          "caution": "소비 규모를 묻지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Person_using_a_credit_card_to_make_an_online_purchase_on_a_laptop_at_home.jpg/1280px-Person_using_a_credit_card_to_make_an_online_purchase_on_a_laptop_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Person_using_a_credit_card_to_make_an_online_purchase_on_a_laptop_at_home.jpg"
+      }
+    },
+    {
+      "id": "20261210-hyundai",
+      "cat": "쇼핑",
+      "subtopic": "패션",
+      "label": "넥쏘",
+      "color": "#1F2937",
+      "title": "넥쏘가 한 번 충전으로 1,468㎞를 달렸대요",
+      "desc": "기네스 세계기록에 올랐고 싼타페 부분변경도 공개됐어요.",
+      "reason": "비 오는 퇴근길에 차 얘기는 누구나 한마디 보태요.",
+      "questions": [
+        "한 번에 가장 멀리 운전해 본 적 있어요?",
+        "수소차나 전기차 타 보고 싶으세요?",
+        "새 싼타페 디자인은 어때 보여요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "넥쏘가 한 번 충전으로 1,468㎞ 달려 기네스 기록 세웠대요.",
+          "follow": "싼타페 부분변경도 공개됐다던데 보셨어요?",
+          "caution": "특정 차 비교로 논쟁 벌이지 마세요."
+        },
+        "friend": {
+          "opener": "넥쏘가 충전 한 번에 1,468㎞ 달렸대. 기네스 기록이래.",
+          "follow": "싼타페도 새로 나왔던데 H자 램프 어때?",
+          "caution": "차 가격 자랑으로 흐르지 않게 하세요."
+        },
+        "date": {
+          "opener": "넥쏘가 한 번 충전으로 1,468㎞ 갔다던데 들으셨어요?",
+          "follow": "장거리 드라이브 좋아하세요?",
+          "caution": "차종으로 취향 평가하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Clothes_in_shop%2C_Sarajevo.jpg/1280px-Clothes_in_shop%2C_Sarajevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hyundai_Nexo_Genf_2018.jpg/1280px-Hyundai_Nexo_Genf_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Nexo_Genf_2018.jpg"
+      }
+    },
+    {
+      "id": "20261210-bitcoin",
+      "cat": "취미",
+      "subtopic": "수집",
+      "label": "비트코인",
+      "color": "#D97706",
+      "title": "비트코인이 어제 4.9% 올랐대요, 투자 하세요?",
+      "desc": "어제 종가 49,615달러, 직전 거래일보다 올랐어요.",
+      "reason": "이슬비 오는 목요일, 지난 이틀 코스피 얘기와 이어져요.",
+      "questions": [
+        "투자 소식은 주로 어디서 접하세요?",
+        "올랐다는 뉴스 보면 어떤 생각이 드세요?",
+        "주변에서 투자 얘기 자주 나와요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "비트코인이 어제 4.9% 올랐대요. 보셨어요?",
+          "follow": "코스피도 2.0% 올랐다던데 분위기가 다르네요.",
+          "caution": "매수·매도 추천은 하지 마세요."
+        },
+        "friend": {
+          "opener": "비트코인 어제 4.9% 올랐대. 너 알았어?",
+          "follow": "요즘 주변에서 투자 얘기 많이 하지 않아?",
+          "caution": "손익 금액은 묻지 마세요."
+        },
+        "date": {
+          "opener": "비트코인이 어제 올랐다던데 혹시 관심 있으세요?",
+          "follow": "재테크 쪽은 어떻게 관리하세요?",
+          "caution": "수익률 자랑이나 코인 추천은 피하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Senior_person_reading_a_book_indoors_closeup.jpg/1280px-Senior_person_reading_a_book_indoors_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Nenad Stojkovic",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senior_person_reading_a_book_indoors_closeup.jpg"
+      }
+    },
+    {
+      "id": "20261210-koreaneducation",
+      "cat": "일상",
+      "subtopic": "해외소식",
+      "label": "한국어",
+      "color": "#0F766E",
+      "title": "한국어 배우는 사람이 52개국 26만명이래요",
+      "desc": "한국어를 가르치는 해외 학교가 3천 곳을 넘었대요.",
+      "reason": "기온이 3~5°인 날, 따뜻한 소식 하나 꺼내 볼 만해요.",
+      "questions": [
+        "외국어 하나 새로 배운다면 뭐 배우고 싶어요?",
+        "외국인 친구에게 알려 주고 싶은 한국어 표현 있어요?",
+        "학교 다닐 때 제일 오래 배운 외국어는 뭐였어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "해외에서 한국어 배우는 사람이 26만 명이래요. 52개국이라네요.",
+          "follow": "2030년엔 70개국까지 늘린다던데 놀랍죠?",
+          "caution": "특정 나라 비교는 하지 마세요."
+        },
+        "friend": {
+          "opener": "한국어 배우는 외국인이 52개국에 26만 명이래. 대단하지?",
+          "follow": "너라면 외국인한테 뭐부터 가르쳐 줄래?",
+          "caution": "한국어 발음 흉내로 놀리지 마세요."
+        },
+        "date": {
+          "opener": "해외 학교 3천 곳에서 한국어를 가르친다던데 들어 보셨어요?",
+          "follow": "외국어 배워 보신 적 있으세요?",
+          "caution": "영어 실력을 캐묻지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Home-office-336377.jpg/1280px-Home-office-336377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Korean_Class_in_London.jpg/1280px-Korean_Class_in_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Innovation1029",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_Class_in_London.jpg"
+      }
+    },
+    {
+      "id": "20261210-nano",
+      "cat": "취미",
+      "subtopic": "사진",
+      "label": "나노바나나",
+      "color": "#B45309",
+      "title": "구글이 '나노 바나나 3'를 공개했대요",
+      "desc": "이미지 속 원하는 부분만 바꾸고 나머지는 그대로 둔대요.",
+      "reason": "비 오는 날 사진첩 속 사진을 다시 꺼내 보게 돼요.",
+      "questions": [
+        "고치고 싶은 사진이 있다면 어떤 부분이에요?",
+        "요즘 사진 보정은 어떤 앱으로 하세요?",
+        "AI로 만든 그림 중에 신기했던 거 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "구글이 나노 바나나 3를 공개했대요. 이미지 일부만 고친다네요.",
+          "follow": "발표 자료 만들 때 쓸 만할까요?",
+          "caution": "저작권 얘기는 확실하지 않으면 단정하지 마세요."
+        },
+        "friend": {
+          "opener": "구글이 나노 바나나 3 냈대. 사진 일부만 쏙 바꾸는 거래.",
+          "follow": "우리 단톡방 사진 한번 고쳐 볼까?",
+          "caution": "친구 사진을 허락 없이 고치는 장난은 조심하세요."
+        },
+        "date": {
+          "opener": "구글이 사진을 부분만 고치는 AI를 공개했다던데 보셨어요?",
+          "follow": "사진 찍는 거 좋아하세요? 주로 뭘 찍으세요?",
+          "caution": "외모 보정 얘기로 흘러가지 않게 하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Asoundd",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg"
+      }
+    },
+    {
+      "id": "20261210-drizzle",
+      "cat": "날씨",
+      "subtopic": "비·장마",
+      "label": "이슬비",
+      "color": "#475569",
+      "title": "오늘 서울 이슬비에 4°인데, 비 확률이 100%래요",
+      "desc": "최고 5°, 최저 3°로 하루 종일 쌀쌀해요.",
+      "reason": "겨울비가 이어지며 눈 대신 비가 오는 날이에요.",
+      "questions": [
+        "비 오는 날 퇴근길엔 어떤 노래 들으세요?",
+        "이슬비 오는 날 제일 먹고 싶은 음식은요?",
+        "겨울에 눈 대신 비 오면 어떤 점이 제일 아쉬워요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 서울 이슬비에 4°래요. 출근길 어떠셨어요?",
+          "follow": "점심은 따뜻한 국물 생각나던데요.",
+          "caution": "날씨 불평만 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "오늘 4°에 이슬비 오네. 오늘 뭐 먹을래?",
+          "follow": "이런 날엔 뭐 하면서 보내?",
+          "caution": "약속을 취소하자는 식으로 몰아가지 마세요."
+        },
+        "date": {
+          "opener": "오늘 이슬비에 4°라 쌀쌀한데 비 오는 날 좋아하세요?",
+          "follow": "비 오는 날 즐겨 가는 카페 있으세요?",
+          "caution": "날씨 때문에 기분이 안 좋다고 단정하지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rainy_in_Seoul_%287573268450%29.jpg/1280px-Rainy_in_Seoul_%287573268450%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "cloud.shepherd",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainy_in_Seoul_(7573268450).jpg"
+      }
+    },
+    {
+      "id": "20261210-dolphin",
+      "cat": "일상",
+      "subtopic": "동물",
+      "label": "돌고래",
+      "color": "#0369A1",
+      "title": "제주항에 어린 참돌고래가 나타났대요",
+      "desc": "1년도 안 된 새끼가 무리에서 이탈한 것 같대요.",
+      "reason": "겨울비 내리는 날, 바다 얘기가 의외로 반가워요.",
+      "questions": [
+        "바다에서 야생동물 본 적 있으세요?",
+        "제주도 가면 꼭 가는 곳 있어요?",
+        "돌고래 보러 가는 여행 어때요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "제주항에 어린 참돌고래가 들어왔대요. 무리에서 떨어진 것 같다네요.",
+          "follow": "'제2의 부캉이' 아니냐는 얘기도 있더라고요.",
+          "caution": "동물 구조 방법을 아는 척 단정하지 마세요."
+        },
+        "friend": {
+          "opener": "제주항에 새끼 참돌고래가 나타났대. 봤어?",
+          "follow": "무리로 돌아갔을지 궁금하더라.",
+          "caution": "야생동물 가까이 가자는 농담은 피하세요."
+        },
+        "date": {
+          "opener": "제주항에 어린 돌고래가 나타났다던데 들으셨어요?",
+          "follow": "제주도 좋아하세요? 가장 좋았던 곳은 어디예요?",
+          "caution": "동물 소식에 슬픈 결말을 상상하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/MBNMS_common_dolphins_breaching_%2849041021952%29.jpg/1280px-MBNMS_common_dolphins_breaching_%2849041021952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Jeju_Costral_Ferry_Terminal.JPG/1280px-Jeju_Costral_Ferry_Terminal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Jjw",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeju_Costral_Ferry_Terminal.JPG"
+      }
+    }
+  ]
+}
