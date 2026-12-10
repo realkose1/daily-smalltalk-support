@@ -75,6 +75,7 @@ import {
   LEVELS, rankByLevel, photoLevels, coverFromLevels, coverWithUnseen, slotCandidates,
   coverSlotsOf, applyCoverSlots, cleanRetryQueries, interleave, retryTargets, mergeRetryCover,
   COVER_POOL_PATH, loadCoverPool, poolMatches, poolFallbacks,
+  isSoccerCard, soccerQuery, offTopicFor,
 } from './cover-reports.mjs';
 
 const MODEL = 'claude-sonnet-5-5'; // reliable "exactly 5 + concise"; bump to opus for max quality
@@ -1196,7 +1197,7 @@ const topic = {
     // minItems/maxItems here (a 3/3 constraint 400'd the whole run on
     // 2026-07-12). "Exactly 3" lives in the description + slice(0,3) below.
     // The one place the image-query rules live (the prompt only points here).
-    imageQueries: { type: 'array', items: { type: 'string' }, description: 'EXACTLY 3 DIFFERENT concrete, photographable scenes for this topic\'s cover photo search, each 2-5 generic English words — a real object, food, weather phenomenon, or visible action/place a stock photographer could literally shoot. Vary the subject across the 3 (e.g. for sleeping in: "cat sleeping blanket", "unmade bed pillows", "alarm clock nightstand"). Never an abstract mood, time-of-day, or feeling. Good: "chicken soup bowl", "rainy street umbrella", "person relaxing sofa blanket". Bad (too abstract, will fail): "weekend afternoon", "cozy feeling". No Korean, no brand/proper nouns; Korean dishes and places in generic English (삼계탕 → "korean chicken soup bowl", 냉면 → "korean cold noodles bowl"). A brand or service whose name is also an ordinary word is never translated literally — 멜론 is a music app, not the fruit ("phone earphones music app"); likewise 애플, 당근, 배민, 쿠팡: shoot someone using the service. A domestic topic (Korean weather, 수능, 국내 여행, Korean food, local news) puts "korea", "seoul" or "korean" — the only proper nouns allowed — in at least 2 of the 3 ("snowy street seoul", "korean students exam hall"). For a news card, shoot the generic thing the story is about — a product launch → the product type itself ("smart glasses wearing", "red electric sports car road"), never the company, its logo or headquarters; a drama → "tv remote sofa living room"; a game → "people playing video game", "modern game controller", never a retro console; sports → modern generic action ("baseball batter swing", "baseball stadium night crowd"), never a named event, a year or an old match; a music record → "headphones listening music"; avoid showrooms, shops, expos and signage — they usually show another company logo; never a celebrity, athlete or any real person. Fill these on news cards with subjects too — they are the fallback when no photo of the subject is found.' },
+    imageQueries: { type: 'array', items: { type: 'string' }, description: 'EXACTLY 3 DIFFERENT concrete, photographable scenes for this topic\'s cover photo search, each 2-5 generic English words — a real object, food, weather phenomenon, or visible action/place a stock photographer could literally shoot. Vary the subject across the 3 (e.g. for sleeping in: "cat sleeping blanket", "unmade bed pillows", "alarm clock nightstand"). Never an abstract mood, time-of-day, or feeling. Good: "chicken soup bowl", "rainy street umbrella", "person relaxing sofa blanket". Bad (too abstract, will fail): "weekend afternoon", "cozy feeling". No Korean, no brand/proper nouns; Korean dishes and places in generic English (삼계탕 → "korean chicken soup bowl", 냉면 → "korean cold noodles bowl"). A brand or service whose name is also an ordinary word is never translated literally — 멜론 is a music app, not the fruit ("phone earphones music app"); likewise 애플, 당근, 배민, 쿠팡: shoot someone using the service. A domestic topic (Korean weather, 수능, 국내 여행, Korean food, local news) puts "korea", "seoul" or "korean" — the only proper nouns allowed — in at least 2 of the 3 ("snowy street seoul", "korean students exam hall"). For a news card, shoot the generic thing the story is about — a product launch → the product type itself ("smart glasses wearing", "red electric sports car road"), never the company, its logo or headquarters; a drama → "tv remote sofa living room"; a game → "gaming pc keyboard", "pc bang gaming room korea", never a console (PlayStation, Xbox, Switch) unless the story is about that console, never a retro console; sports → modern generic action ("baseball batter swing", "baseball stadium night crowd"), never a named event, a year or an old match; 축구 is always "soccer", never "football" (that finds American football): "soccer ball pitch", "soccer stadium crowd"; a sale at a Korean store or a product price → the product itself close up ("strawberries plastic container", "korean strawberries box"), never a market stall or a foreign shop; a home meal → "korean home dinner table", never a foreign kitchen; news about one person, idol, character or mascot → something they are actually shown with (a stage, the costume, a mascot plush), never the city, a landmark, a company building or a factory standing in for them; a company service or technology → the thing in use ("car autopilot steering wheel"), never its factory; a music record → "headphones listening music"; avoid showrooms, shops, expos and signage — they usually show another company logo; never a celebrity, athlete or any real person. Fill these on news cards with subjects too — they are the fallback when no photo of the subject is found.' },
   },
   required: ['id', 'cat', 'subtopic', 'label', 'color', 'title', 'desc', 'reason', 'special', 'news', 'media', 'subjects', 'questions', 'tips', 'imageQueries'],
 };
@@ -1681,6 +1682,7 @@ async function searchOpenverse(query) {
           // at the (often multi-MB) original.
           thumb: it.thumbnail || null,
           name: it.title || '',
+          about: hay(it).slice(0, 600), // for offTopicFor
           s,
           q: photoScore(hay(it)),
           free,
@@ -1805,6 +1807,7 @@ async function searchCommons(query) {
         return {
           url: ii.thumburl || ii.url,
           name: String(p.title || '').replace(/^File:/, ''),
+          about: `${desc} ${cats}`.slice(0, 600), // for offTopicFor
           s,
           q: photoScore(hay, cats),
           free,
@@ -2244,7 +2247,11 @@ for (const t of data.topics) {
   // photo of the category, stays skipped for those cards.
   const subj = subjectCovers.get(t);
   const skipFallback = !!subj?.free;
-  const queries = (Array.isArray(t.imageQueries) ? t.imageQueries : []).filter(Boolean).slice(0, 3);
+  // 축구 cards search "soccer": "football" finds American football (an NCAA
+  // pregame photo fronted 모레노 축구대표팀 감독, 2026-12-04).
+  const soccer = isSoccerCard(t);
+  const queries = (Array.isArray(t.imageQueries) ? t.imageQueries : []).filter(Boolean).slice(0, 3)
+    .map((q) => (soccer ? soccerQuery(q) : q));
   // Cascade: the model's own queries on Openverse, then on Commons, then the
   // shuffled category fallback on both. Stop at the first query that yields
   // candidates. Gradient only if the whole cascade misses.
@@ -2255,7 +2262,12 @@ for (const t of data.topics) {
   // decided in ~1.3s without ever reaching the fallbacks.
   // Reader-reported files are dropped here too, so a query whose only hits are
   // reported files counts as a miss and the cascade moves on.
-  const usableOnly = (list) => usableCandidates(list, coverBlocked);
+  // …and so are hits that are off-topic for this card (offTopicFor).
+  const usableOnly = (list) => usableCandidates(list, coverBlocked).filter((c) => {
+    const why = offTopicFor(t, c);
+    if (why) console.log(`off-topic: '${t.id}' dropped ${String(c.name).slice(0, 70)} — ${why}`);
+    return !why;
+  });
   let usable = [];
   for (const q of queries) { usable = usableOnly(await searchOpenverse(q)); if (usable.length) break; }
   if (!usable.length) for (const q of queries) { usable = usableOnly(await searchCommons(q)); if (usable.length) break; }
@@ -2687,15 +2699,20 @@ const JUDGE_RULES =
   `Every card should get a photo: only a clearly wrong photo is worse than none (the app then shows a plain colour).\n` +
   `Rate EVERY numbered candidate of every card as good, ok or wrong:\n` +
   `- good: shows what the title is about — the named person, group, team, brand or product (at any event, in any year), the very dish, object, place or weather.\n` +
-  `- ok: a reader would accept it as an illustration of the topic, even if generic or not this exact event. The same subject at another time or event; or the general theme: a rainy street or umbrellas for a rainy commute; students, a school or an exam hall for 수능; medicine, tea or someone resting sick for a cold or 폐렴; any protest crowd for a protest story; a Korean stew for a craving for hot food; a stock chart, trading screen or phone stock app for a stock story; a subway or bus for a commute.\n` +
+  `- ok: a reader would accept it as an illustration of the topic, even if generic or not this exact event. The same subject at another time or event; or the general theme: a rainy street or umbrellas for a rainy commute; students, a school or an exam hall for 수능; medicine, tea or someone resting sick for a cold or 폐렴; any protest crowd for a protest story; a Korean stew for a craving for hot food; a stock chart, trading screen or phone stock app for a stock story; a subway or bus for a commute; a gaming PC, a PC방 or an esports stage for news about a video game.\n` +
   `- wrong: only when it clearly does not belong:\n` +
   `  - the wrong sense of a word: melons for 멜론 (the music app), an apple for 애플 (Apple), carrots for 당근 (the second-hand app), a delivery bike for nothing about 배민;\n` +
   `  - an unrelated subject: a different person, brand, product or event than the story's, or a random object;\n` +
+  `  - the wrong sport: American football (helmets, gridiron, college or NFL teams) for a 축구 (soccer) card;\n` +
+  `  - for news about one particular game: a specific console (PlayStation, Xbox, Switch) or retro hardware — unless the story is about that console;\n` +
+  `  - a related thing standing in for the subject: a landmark, the city, a company building or factory instead of the person, character, mascot, product or service the story is about;\n` +
   `  - dated things passed off as current (a 1970s console for a new game, old event banners with a past year), black-and-white archive photos — unless the title is about the past;\n` +
   `  - sad, violent, criminal, gory or disturbing scenes, accidents, hospital emergencies, evidence or police photos;\n` +
   `  - text-heavy images (posters, documents, screenshots, charts or signs full of text), prominent watermarks or another brand's logo as the subject.\n` +
-  `A photo of a person, group, brand or product the story names is at least ok unless it is disturbing — it is the best possible cover.\n` +
-  `Korean context is a tie-breaker, not a reason for wrong: list photos that could be in Korea first within a level, but a foreign street, crowd, campus or dish is still ok for a general theme. Only when the story's point is a Korean place (a Seoul landmark, a Korean city's festival) is a clearly foreign place wrong.\n` +
+  `A photo of a person, group, brand or product the story names is at least ok unless it is disturbing — it is the best possible cover. ` +
+  `But when the card is about one specific person or character, a group photo is at most ok, and only if that person is clearly identifiable in it; otherwise wrong.\n` +
+  `Korean context is a tie-breaker, not a reason for wrong: list photos that could be in Korea first within a level, but a foreign street, crowd, campus or dish is still ok for a general theme. ` +
+  `Only when the card is explicitly about a Korean place, store or team (a Seoul landmark, a Korean city's festival, a sale at a Korean retailer, a Korean national team) is an obviously foreign setting wrong — foreign signage, a foreign market or kitchen, another country's team. A plain close-up of the thing itself (a box of strawberries, a bowl of stew) stays ok.\n` +
   `The file name under a photo hints at its source; it is not proof of what the photo shows.\n`;
 // Round 1 only: what to search for next. Examples deliberately NOT a day's
 // misses, so a dry run on a similar deck measures the rule rather than echoing it.
@@ -2964,7 +2981,7 @@ async function judgeCovers(plans) {
     const t = c.p.t;
     if (!isVerdict(v)) { c.p.judge = { status: 'unjudged', why: 'missing from the answer — kept' }; continue; }
     c.verdict = v;
-    c.retry = c.poster ? [] : cleanRetryQueries(v.retry, { skip: c.p.queries });
+    c.retry = c.poster ? [] : cleanRetryQueries(v.retry, { skip: c.p.queries }).map((q) => (isSoccerCard(t) ? soccerQuery(q) : q));
     const why = String(v.why || '').replace(/\s+/g, ' ').slice(0, 120);
     if (!c.shown.length) { c.p.judge = { status: 'unjudged', why: `no photo to judge${why ? ` — ${why}` : ''}`, retry: c.retry }; continue; }
     const before = { image: t.image, attributed: t.imageAttributed };
@@ -3016,7 +3033,8 @@ async function retryCovers(r1) {
     const searched = [];
     if (e.search) {
       for (const q of c.retry || []) {
-        const list = usableCandidates(await searchCommons(q), coverBlocked).filter((x) => !exclude.has(coverFileKey(x.url)));
+        const list = usableCandidates(await searchCommons(q), coverBlocked)
+          .filter((x) => !exclude.has(coverFileKey(x.url)) && !offTopicFor(c.p.t, x));
         lists.push(list);
         searched.push(`"${q}" ${list.length}`);
         if (list.length >= JUDGE_MAX_CANDS) break; // enough to fill the card: save a Commons call

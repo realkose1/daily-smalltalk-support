@@ -91,6 +91,16 @@ jobs:
           POSTER_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.poster_test || '' }}
         run: npm run generate
 
+      # A dry run's deck (with its cover URLs) lives in the runner's temp dir;
+      # keep it as an artifact so the covers can be looked at afterwards.
+      - name: Upload dry-run deck
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.poster_test == '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-deck
+          path: ${{ runner.temp }}/dry-run-*.json
+          if-no-files-found: ignore
+
       - name: Commit if changed
         # Skipped on a dry run or a poster test, which write nothing to the
         # checkout anyway.

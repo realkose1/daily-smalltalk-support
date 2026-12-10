@@ -133,13 +133,7 @@
       "tags": [
         "플레이스테이션",
         "플스",
-        "콘솔 게임",
-        "게임기",
-        "게임",
-        "신작 게임",
-        "playstation",
-        "console",
-        "video game"
+        "playstation"
       ],
       "desc": "PlayStation 5 console with controller",
       "added": "2026-11-15"
@@ -1040,6 +1034,41 @@
       ],
       "desc": "NASA/JPL colour artist's concept of the Voyager spacecraft in deep space",
       "added": "2026-11-18"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2020-03-08_08.21.18_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_08.21.18_PC_bang_in_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "2020-03-08_08.21.18_PC_bang_in_South_Korea.jpg",
+      "free": true,
+      "credit": null,
+      "tags": [
+        "PC방",
+        "피시방",
+        "게임",
+        "신작 게임",
+        "온라인 게임",
+        "pc bang",
+        "pc game",
+        "video game"
+      ],
+      "desc": "Rows of gaming chairs and monitors in a Korean PC bang",
+      "added": "2026-12-10"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Informatique_gaming_pc.jpg/1280px-Informatique_gaming_pc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "Informatique_gaming_pc.jpg",
+      "free": true,
+      "credit": null,
+      "tags": [
+        "게임",
+        "신작 게임",
+        "PC 게임",
+        "게이밍",
+        "gaming pc",
+        "pc game",
+        "video game"
+      ],
+      "desc": "Gaming PC with RGB lighting, keyboard and headset",
+      "added": "2026-12-10"
     }
   ]
 }

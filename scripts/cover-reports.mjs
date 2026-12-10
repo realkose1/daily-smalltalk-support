@@ -198,6 +198,37 @@ export function usableCandidates(list, blocked) {
   return (list || []).filter((c) => (c.q ?? 0) > -5 && !isCoverBlocked(blocked, c.url));
 }
 
+// --- card-specific mismatches a keyword search cannot see -------------------
+// Reader reports (2026-12): an NCAA "Wildcats vs. Wolf Pack" pregame photo on a
+// 축구대표팀 card (the model wrote "football"), and a PS5 on news about one
+// particular game (Hela on Game Pass).
+const cardText = (t) => [t?.title, t?.desc, t?.subtopic].filter(Boolean).join(' ');
+export function isSoccerCard(t) {
+  return /축구|K리그/.test(cardText(t));
+}
+// "football stadium crowd" → "soccer stadium crowd". Only for 축구 cards: in
+// English search "football" is mostly the American game.
+export function soccerQuery(q) {
+  return String(q ?? '').replace(/\b(american\s+)?football\b/gi, 'soccer').replace(/\bsoccer(\s+soccer)+\b/gi, 'soccer');
+}
+export const AMERICAN_FOOTBALL =
+  /american football|gridiron|\bNFL\b|\bNCAA\b|touchdown|quarterback|super ?bowl|college football|\bwildcats\b|wolf ?pack|bowl game/i;
+// 아시안게임 / 보드게임 are not video games.
+export function isGameCard(t) {
+  return /(?<!아시안|보드|올림픽)게임|GTA/i.test(cardText(t));
+}
+export const GAME_HARDWARE =
+  /playstation|\bps[1-6]\b|xbox|nintendo|game ?boy|famicom|magnavox|odyssey|atari|\bsega\b|dreamcast|\bwii\b|retro gam|arcade cabinet/i;
+const CONSOLE_STORY = /플레이스테이션|플스|PS[4-6]|엑스박스|xbox|닌텐도|스위치|switch|콘솔|게임기/i;
+// → why search hit `c` (file name + its `about` text: description, categories
+// or tags) is off-topic for card `t`, or ''. The searches drop these.
+export function offTopicFor(t, c) {
+  const text = `${c?.name || ''} ${c?.about || ''}`;
+  if (isSoccerCard(t) && AMERICAN_FOOTBALL.test(text)) return 'American football on a 축구 card';
+  if (isGameCard(t) && GAME_HARDWARE.test(text) && !CONSOLE_STORY.test(cardText(t))) return 'console hardware on a game-news card';
+  return '';
+}
+
 // Prompt section, or '' when there is nothing to learn from. Compact on
 // purpose: one line per distinct report, file name and note cut short.
 export function coverLessonsPrompt(groups, max = COVER_LESSONS_MAX) {

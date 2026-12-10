@@ -13,6 +13,7 @@ import {
   rankByLevel, photoLevels, coverFromLevels, coverWithUnseen, slotCandidates, poolFallbacks, fallbackTags,
   coverSlotsOf, applyCoverSlots, cleanRetryQueries, interleave, retryTargets, mergeRetryCover,
   parseCoverPool, loadCoverPool, poolMatches,
+  isSoccerCard, soccerQuery, isGameCard, offTopicFor,
 } from './cover-reports.mjs';
 
 const EFTA_THUMB = 'https://upload.wikimedia.org/wikipedia/commons/a/a1/EFTA00000980_-_Wooden_closet_holds_several_winter_coats_hanging_on_hooks_with_folded_blankets_on_the_shelf_above.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled';
@@ -494,4 +495,29 @@ test('round 2 merge: fills a photo-less card with the same field rules as round 
   const P = 'https://image.tmdb.org/t/p/original/p.jpg';
   assert.deepEqual(applyCoverSlots({ image: 'x', imageAttributed: P, imageCredit: credit }, { image: poolFree, attributed: undefined }, { poster: true }), { image: poolFree.url, imageAttributed: P, imageCredit: credit });
   assert.deepEqual(coverSlotsOf({}), { image: null, attributed: null });
+});
+
+test('off-topic: soccer cards search "soccer" and drop American football', () => {
+  const card = { title: '모레노가 축구대표팀 정식 감독이 됐대요', desc: '', subtopic: '스포츠' };
+  assert.ok(isSoccerCard(card));
+  assert.ok(!isSoccerCard({ title: '야구 대표팀이 APBC 우승 도전', subtopic: '스포츠' }));
+  assert.equal(soccerQuery('football stadium crowd'), 'soccer stadium crowd');
+  assert.equal(soccerQuery('american football soccer ball'), 'soccer ball');
+  assert.equal(soccerQuery('korean national team training'), 'korean national team training');
+  const ncaa = { name: 'Pregame, University of Arizona Wildcats vs. University of Nevada Wolf Pack, Mackay Stadium, Reno, Nevada (21184847290).jpg' };
+  assert.match(offTopicFor(card, ncaa), /American football/);
+  assert.equal(offTopicFor(card, { name: 'Soccer stadium Seoul.jpg' }), '');
+  assert.equal(offTopicFor({ title: '슈퍼볼 광고 화제', subtopic: '스포츠' }, ncaa), '');
+});
+
+test('off-topic: console hardware on news about one game, unless the story is about the console', () => {
+  const hela = { title: "생쥐 시점 게임 'Hela'가 게임패스 첫날 출시됐대요", subtopic: '게임' };
+  assert.ok(isGameCard(hela));
+  assert.ok(!isGameCard({ title: '아시안게임 개막', subtopic: '스포츠' }));
+  assert.ok(!isGameCard({ title: '주말에 보드게임 어때요?', subtopic: '취미' }));
+  const ps5 = { name: 'Playstation 5 base edition with controller (original).jpg' };
+  assert.match(offTopicFor(hela, ps5), /console/);
+  assert.match(offTopicFor({ title: 'GTA6가 첫날 매출 38억 달러', subtopic: '게임' }, { name: 'Magnavox-Odyssey-Console-Set.jpg' }), /console/);
+  assert.equal(offTopicFor({ title: '닌텐도 스위치2 판매량', subtopic: '게임' }, { name: 'Nintendo Switch 2.jpg' }), '');
+  assert.equal(offTopicFor(hela, { name: 'Informatique gaming pc.jpg' }), '');
 });
