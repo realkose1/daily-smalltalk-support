@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-13",
+  "dateLabel": "12월 13일 일요일",
+  "generatedAt": "2026-12-12T19:50:15.922Z",
+  "topics": [
+    {
+      "id": "gpt63",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "GPT",
+      "color": "#1F3A5F",
+      "title": "오픈AI가 24시간 일하는 AI를 공개했대요",
+      "desc": "GPT-6.3 아스트라는 경쟁사보다 비용이 최대 60% 저렴하대요.",
+      "reason": "연말 업무 마무리가 한창인 12월 중순이에요.",
+      "questions": [
+        "AI한테 하루 종일 맡기고 싶은 일이 있으세요?",
+        "요즘 AI 도구 어떤 걸 제일 자주 쓰세요?",
+        "AI가 대신 해주면 제일 좋을 집안일은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오픈AI가 24시간 혼자 일하는 AI를 내놨대요. 보셨어요?",
+          "follow": "몇 시간, 길게는 하루 넘게 한 과제에 매달린대요. 업무에 쓰면 어떨까요?",
+          "caution": "일자리 위협 같은 무거운 얘기로 흐르지 않게 해요."
+        },
+        "friend": {
+          "opener": "야 오픈AI가 24시간 일하는 AI 냈다더라, 들었어?",
+          "follow": "비용도 경쟁사보다 훨씬 싸대. 너라면 뭐 시키고 싶어?",
+          "caution": "기술 용어를 늘어놓으면 지루해져."
+        },
+        "date": {
+          "opener": "오픈AI가 하루 넘게 일하는 AI를 공개했대요. 혹시 AI 쓰세요?",
+          "follow": "평소에 어떤 걸 시켜보셨어요? 저는 뭐든 궁금해요.",
+          "caution": "업무 얘기로 빠지지 않게 해요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Computer_of_the_future.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-90971.jpg/1280px-Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-90971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "European Commission - Photographer: Aurore Martign",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-90971.jpg"
+      }
+    },
+    {
+      "id": "hearing",
+      "cat": "건강",
+      "subtopic": "컨디션·피로",
+      "label": "청력",
+      "color": "#7A3E5C",
+      "title": "치매 위험 1위가 청력 저하래요",
+      "desc": "이어폰을 즐겨 쓰는 사람은 주의가 필요하대요.",
+      "reason": "겨울엔 이어폰 끼고 걷는 출퇴근길이 길어져요.",
+      "questions": [
+        "이어폰은 하루에 몇 시간쯤 쓰세요?",
+        "출퇴근길엔 주로 뭘 들으세요?",
+        "이어폰 볼륨은 보통 어느 정도로 맞추세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "치매 위험 1위가 청력 저하래요. 이어폰 많이 쓰세요?",
+          "follow": "점심 먹고 쉴 때는 이어폰 빼고 걸어보는 것도 괜찮겠어요.",
+          "caution": "겁주는 말투는 피해요."
+        },
+        "friend": {
+          "opener": "치매 위험 1위가 청력 저하래. 이어폰 괜찮아?",
+          "follow": "난 볼륨 좀 줄여야겠더라.",
+          "caution": "건강 훈수는 짧게."
+        },
+        "date": {
+          "opener": "청력 저하가 치매 위험 요인 1위라던데 들으셨어요?",
+          "follow": "평소에 음악 자주 들으세요?",
+          "caution": "건강 얘기는 짧게 해요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Yamaha_TW-E3A_Earbuds_Customize%2C_Japan%3B_April_2021_%2801%29.jpg/1280px-Yamaha_TW-E3A_Earbuds_Customize%2C_Japan%3B_April_2021_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "MIKI Yoshihito. (#mikiyoshihito)",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamaha_TW-E3A_Earbuds_Customize,_Japan;_April_2021_(01).jpg"
+      }
+    },
+    {
+      "id": "kospi",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "코스피",
+      "color": "#8A1C1C",
+      "title": "코스피가 금요일에 5.4% 내렸다던데요",
+      "desc": "삼성전자는 5.9%, SK하이닉스는 8.1% 내렸대요.",
+      "reason": "금요일 마감 뒤 처음 장이 열리는 월요일이 코앞이에요.",
+      "questions": [
+        "요즘 주식 얘기 주변에서 많이 들으세요?",
+        "주식 말고 돈 관리는 어떻게 하세요?",
+        "시장이 흔들릴 때 어떻게 마음을 다스리세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "금요일에 코스피가 5.4% 내렸대요. 들으셨어요?",
+          "follow": "삼성전자랑 하이닉스도 많이 빠졌대요.",
+          "caution": "종목 추천은 하지 않아요."
+        },
+        "friend": {
+          "opener": "금요일에 코스피 5.4% 빠졌대. 봤어?",
+          "follow": "너는 요즘 주식 해?",
+          "caution": "수익률 캐묻지 않기."
+        },
+        "date": {
+          "opener": "금요일에 코스피가 많이 내렸다던데 들으셨어요?",
+          "follow": "평소에 재테크 하세요?",
+          "caution": "투자 조언은 하지 않아요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Michael_Ligon_Stock_Market_Conference_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "snow",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "폭설",
+      "color": "#2C4A6B",
+      "title": "영화 '폭설'이 5일 연속 박스오피스 1위래요",
+      "desc": "누적 관객이 122만 명을 넘어섰대요.",
+      "reason": "서울 최저 0°, 강원엔 눈이 내리는 겨울 주말이에요.",
+      "questions": [
+        "눈 오는 날 보기 좋은 영화 있으세요?",
+        "요즘 극장에서 본 영화 중에 기억에 남는 건요?",
+        "겨울에 다시 보게 되는 영화는 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "영화 '폭설'이 5일째 1위래요. 보셨어요?",
+          "follow": "누적 122만 명이라는데, 주말에 극장 가세요?",
+          "caution": "결말 스포일러는 조심해요."
+        },
+        "friend": {
+          "opener": "'폭설' 5일 연속 1위래. 봤어?",
+          "follow": "김윤석, 구교환 나오던데 이번 주말에 볼래?",
+          "caution": "스포 하지 말기."
+        },
+        "date": {
+          "opener": "요즘 영화 '폭설'이 1위라던데, 보셨어요?",
+          "follow": "극장 가면 보통 어떤 장르 고르세요?",
+          "caution": "취향을 평가하지 않게 해요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/xiBYIFWBrLD7Z7jWrt0e7YLLmfC.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1244809"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "gift",
+      "cat": "관계",
+      "subtopic": "친구",
+      "label": "선물",
+      "color": "#7B2D5E",
+      "title": "올해 크리스마스 선물은 누구한테 주세요?",
+      "desc": "연말이라 선물 고민이 시작되는 시기예요.",
+      "reason": "크리스마스까지 열이틀 남았어요.",
+      "questions": [
+        "받았던 선물 중 제일 좋았던 건 뭐예요?",
+        "선물 고를 때 어떤 기준으로 정하세요?",
+        "연말에 꼭 챙기는 사람이 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "크리스마스 선물 계획 있으세요?",
+          "follow": "팀 선물 교환 같은 거 해보셨어요?",
+          "caution": "금액을 묻지 않아요."
+        },
+        "friend": {
+          "opener": "올해 크리스마스에 뭐 줄 거야?",
+          "follow": "네가 받았던 선물 중 제일 좋았던 건?",
+          "caution": "가격 비교하지 마."
+        },
+        "date": {
+          "opener": "선물 고를 때 어떤 걸 보세요?",
+          "follow": "기억에 남는 선물 있으세요?",
+          "caution": "부담 주는 질문은 피해요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/A_Christmas_tree_with_gifts_underneath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "yearend",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "귤",
+      "color": "#C46A1A",
+      "title": "겨울 간식으로 요즘 뭐 챙겨 드세요?",
+      "desc": "서울 낮 최고 6°, 호빵이나 군고구마가 어울리는 날씨예요.",
+      "reason": "한겨울 일요일 오후라 간식 생각이 나요.",
+      "questions": [
+        "겨울에 꼭 먹는 간식 있으세요?",
+        "군고구마 vs 호떡, 어느 쪽이세요?",
+        "어릴 때 겨울 간식 중 기억나는 게 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "요즘 간식으로 뭐 드세요?",
+          "follow": "사무실에서 나눠 먹기 좋은 건 뭘까요?",
+          "caution": "다이어트 얘기는 조심해요."
+        },
+        "friend": {
+          "opener": "요즘 겨울 간식 뭐 먹어?",
+          "follow": "군고구마 파는 데 알아?",
+          "caution": "취향 강요 금지."
+        },
+        "date": {
+          "opener": "겨울 간식 중에 제일 좋아하는 거 뭐예요?",
+          "follow": "같이 먹으러 가볼 만한 곳 아세요?",
+          "caution": "식습관을 평가하지 않아요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Roasted_Sweet_Potatoes_in_South_Korea.jpg/1280px-Roasted_Sweet_Potatoes_in_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gungoguma_%28roasted_sweet_potatoes%29_2.jpg/1280px-Gungoguma_%28roasted_sweet_potatoes%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "국립국어원",
+        "license": "CC BY-SA 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gungoguma_(roasted_sweet_potatoes)_2.jpg"
+      }
+    },
+    {
+      "id": "badminton",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "배드민턴",
+      "color": "#1B6B4A",
+      "title": "서승재·김원호가 왕중왕전 결승에 올랐대요",
+      "desc": "한국 선수 중 유일하게 살아남았고, 2연패에 도전한대요.",
+      "reason": "겨울 실내 스포츠를 즐기기 좋은 추운 일요일이에요.",
+      "questions": [
+        "배드민턴 해보신 적 있으세요?",
+        "요즘 보는 스포츠 경기 있으세요?",
+        "겨울에 즐기는 실내 운동은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "서승재·김원호 조가 왕중왕전 결승에 올랐대요. 보셨어요?",
+          "follow": "한국 선수 중 유일하게 남았대요.",
+          "caution": "경기 결과를 평가하는 말은 피해요."
+        },
+        "friend": {
+          "opener": "서승재 김원호 결승 갔대, 봤어?",
+          "follow": "2연패 도전이라는데 같이 볼래?",
+          "caution": "스포일러 조심."
+        },
+        "date": {
+          "opener": "배드민턴 왕중왕전 결승 소식 들으셨어요?",
+          "follow": "혹시 운동 하시는 거 있어요?",
+          "caution": "실력 비교는 하지 않아요."
+        }
+      },
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/6/60/Seo_Seungjae_-_Indonesia_Masters_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Fauzi Ananta",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seo_Seungjae_-_Indonesia_Masters_2018.jpg"
+      }
+    },
+    {
+      "id": "sleepin",
+      "cat": "일상",
+      "subtopic": "주말계획",
+      "label": "일요일",
+      "color": "#4B5D3A",
+      "title": "일요일 오후에는 보통 뭐 하세요?",
+      "desc": "서울은 맑고 낮 최고 6°예요.",
+      "reason": "내일 월요일을 앞두고 있는 12월 13일이에요.",
+      "questions": [
+        "일요일 저녁엔 어떤 루틴이 있으세요?",
+        "주말 중 제일 좋아하는 시간은 언제예요?",
+        "월요일 전날엔 어떻게 마음을 정리하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "주말은 잘 쉬셨어요?",
+          "follow": "이번 주는 뭐가 제일 기대되세요?",
+          "caution": "일 얘기는 길게 하지 않아요."
+        },
+        "friend": {
+          "opener": "일요일 뭐 했어?",
+          "follow": "내일 출근 생각하면 어때?",
+          "caution": "월요병 투정만 하지 마."
+        },
+        "date": {
+          "opener": "주말에 주로 뭐 하세요?",
+          "follow": "쉬는 날 꼭 하는 일 있으세요?",
+          "caution": "사생활 캐묻지 않아요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg%2C_Berlin.jpg/1280px-Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/A_small_cup_of_coffee.JPG/1280px-A_small_cup_of_coffee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Julius Schorzman",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG"
+      }
+    }
+  ]
+}

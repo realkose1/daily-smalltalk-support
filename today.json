@@ -1,303 +1,310 @@
 {
-  "date": "2026-12-12",
-  "dateLabel": "12월 12일 토요일",
-  "generatedAt": "2026-12-11T19:50:15.114Z",
+  "date": "2026-12-13",
+  "dateLabel": "12월 13일 일요일",
+  "generatedAt": "2026-12-12T19:50:15.922Z",
   "topics": [
     {
-      "id": "t1",
-      "cat": "문화",
-      "subtopic": "드라마",
-      "label": "기부",
-      "color": "#8B2E3C",
-      "title": "김유정이 독립운동가 후손에 1억을 기부했대요",
-      "desc": "'100일의 거짓말' 인연이 선행으로 이어졌대요.",
-      "reason": "오늘 서울은 영하 1°라 따뜻한 미담이 더 눈에 들어와요.",
+      "id": "gpt63",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "GPT",
+      "color": "#1F3A5F",
+      "title": "오픈AI가 24시간 일하는 AI를 공개했대요",
+      "desc": "GPT-6.3 아스트라는 경쟁사보다 비용이 최대 60% 저렴하대요.",
+      "reason": "연말 업무 마무리가 한창인 12월 중순이에요.",
       "questions": [
-        "미담 기사 보고 기분 좋아진 적 있으세요?",
-        "'100일의 거짓말' 보신 분 계세요?",
-        "기부 소식 중 기억에 남는 게 있으세요?"
+        "AI한테 하루 종일 맡기고 싶은 일이 있으세요?",
+        "요즘 AI 도구 어떤 걸 제일 자주 쓰세요?",
+        "AI가 대신 해주면 제일 좋을 집안일은 뭐예요?"
       ],
       "tips": {
         "work": {
-          "opener": "김유정 배우가 독립운동가 후손에 1억 기부했대요. 보셨어요?",
-          "follow": "박진영 씨도 사비 5천만 원을 보탰대요.",
-          "caution": "기부 금액이나 사정을 평가하지 마세요."
+          "opener": "오픈AI가 24시간 혼자 일하는 AI를 내놨대요. 보셨어요?",
+          "follow": "몇 시간, 길게는 하루 넘게 한 과제에 매달린대요. 업무에 쓰면 어떨까요?",
+          "caution": "일자리 위협 같은 무거운 얘기로 흐르지 않게 해요."
         },
         "friend": {
-          "opener": "김유정이 독립운동가 후손한테 1억 기부했대. 봤어?",
-          "follow": "'100일의 거짓말' 인연이래, 그 드라마 기억나?",
-          "caution": "연예인 사생활로 새지 마세요."
+          "opener": "야 오픈AI가 24시간 일하는 AI 냈다더라, 들었어?",
+          "follow": "비용도 경쟁사보다 훨씬 싸대. 너라면 뭐 시키고 싶어?",
+          "caution": "기술 용어를 늘어놓으면 지루해져."
         },
         "date": {
-          "opener": "김유정 배우 기부 소식 들으셨어요? 훈훈하더라고요.",
-          "follow": "'100일의 거짓말' 보셨는지 물어보세요.",
-          "caution": "정치·역사 논쟁으로 번지지 않게 하세요."
+          "opener": "오픈AI가 하루 넘게 일하는 AI를 공개했대요. 혹시 AI 쓰세요?",
+          "follow": "평소에 어떤 걸 시켜보셨어요? 저는 뭐든 궁금해요.",
+          "caution": "업무 얘기로 빠지지 않게 해요."
         }
       },
-      "imageAttributed": "https://image.tmdb.org/t/p/original/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Computer_of_the_future.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-90971.jpg/1280px-Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-90971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "European Commission - Photographer: Aurore Martign",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-90971.jpg"
+      }
+    },
+    {
+      "id": "hearing",
+      "cat": "건강",
+      "subtopic": "컨디션·피로",
+      "label": "청력",
+      "color": "#7A3E5C",
+      "title": "치매 위험 1위가 청력 저하래요",
+      "desc": "이어폰을 즐겨 쓰는 사람은 주의가 필요하대요.",
+      "reason": "겨울엔 이어폰 끼고 걷는 출퇴근길이 길어져요.",
+      "questions": [
+        "이어폰은 하루에 몇 시간쯤 쓰세요?",
+        "출퇴근길엔 주로 뭘 들으세요?",
+        "이어폰 볼륨은 보통 어느 정도로 맞추세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "치매 위험 1위가 청력 저하래요. 이어폰 많이 쓰세요?",
+          "follow": "점심 먹고 쉴 때는 이어폰 빼고 걸어보는 것도 괜찮겠어요.",
+          "caution": "겁주는 말투는 피해요."
+        },
+        "friend": {
+          "opener": "치매 위험 1위가 청력 저하래. 이어폰 괜찮아?",
+          "follow": "난 볼륨 좀 줄여야겠더라.",
+          "caution": "건강 훈수는 짧게."
+        },
+        "date": {
+          "opener": "청력 저하가 치매 위험 요인 1위라던데 들으셨어요?",
+          "follow": "평소에 음악 자주 들으세요?",
+          "caution": "건강 얘기는 짧게 해요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Yamaha_TW-E3A_Earbuds_Customize%2C_Japan%3B_April_2021_%2801%29.jpg/1280px-Yamaha_TW-E3A_Earbuds_Customize%2C_Japan%3B_April_2021_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "MIKI Yoshihito. (#mikiyoshihito)",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamaha_TW-E3A_Earbuds_Customize,_Japan;_April_2021_(01).jpg"
+      }
+    },
+    {
+      "id": "kospi",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "코스피",
+      "color": "#8A1C1C",
+      "title": "코스피가 금요일에 5.4% 내렸다던데요",
+      "desc": "삼성전자는 5.9%, SK하이닉스는 8.1% 내렸대요.",
+      "reason": "금요일 마감 뒤 처음 장이 열리는 월요일이 코앞이에요.",
+      "questions": [
+        "요즘 주식 얘기 주변에서 많이 들으세요?",
+        "주식 말고 돈 관리는 어떻게 하세요?",
+        "시장이 흔들릴 때 어떻게 마음을 다스리세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "금요일에 코스피가 5.4% 내렸대요. 들으셨어요?",
+          "follow": "삼성전자랑 하이닉스도 많이 빠졌대요.",
+          "caution": "종목 추천은 하지 않아요."
+        },
+        "friend": {
+          "opener": "금요일에 코스피 5.4% 빠졌대. 봤어?",
+          "follow": "너는 요즘 주식 해?",
+          "caution": "수익률 캐묻지 않기."
+        },
+        "date": {
+          "opener": "금요일에 코스피가 많이 내렸다던데 들으셨어요?",
+          "follow": "평소에 재테크 하세요?",
+          "caution": "투자 조언은 하지 않아요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Michael_Ligon_Stock_Market_Conference_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "snow",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "폭설",
+      "color": "#2C4A6B",
+      "title": "영화 '폭설'이 5일 연속 박스오피스 1위래요",
+      "desc": "누적 관객이 122만 명을 넘어섰대요.",
+      "reason": "서울 최저 0°, 강원엔 눈이 내리는 겨울 주말이에요.",
+      "questions": [
+        "눈 오는 날 보기 좋은 영화 있으세요?",
+        "요즘 극장에서 본 영화 중에 기억에 남는 건요?",
+        "겨울에 다시 보게 되는 영화는 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "영화 '폭설'이 5일째 1위래요. 보셨어요?",
+          "follow": "누적 122만 명이라는데, 주말에 극장 가세요?",
+          "caution": "결말 스포일러는 조심해요."
+        },
+        "friend": {
+          "opener": "'폭설' 5일 연속 1위래. 봤어?",
+          "follow": "김윤석, 구교환 나오던데 이번 주말에 볼래?",
+          "caution": "스포 하지 말기."
+        },
+        "date": {
+          "opener": "요즘 영화 '폭설'이 1위라던데, 보셨어요?",
+          "follow": "극장 가면 보통 어떤 장르 고르세요?",
+          "caution": "취향을 평가하지 않게 해요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/xiBYIFWBrLD7Z7jWrt0e7YLLmfC.jpg",
       "imageCredit": {
         "author": "TMDB",
         "license": "포스터",
         "text": "포스터: TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/293607"
+        "sourceUrl": "https://www.themoviedb.org/movie/1244809"
       },
       "imageKind": "poster"
     },
     {
-      "id": "t3",
-      "cat": "쇼핑",
-      "subtopic": "신제품·테크",
-      "label": "AI안경",
-      "color": "#1F3A5F",
-      "title": "젠틀몬스터 AI안경이 한국·미국에 출시됐대요",
-      "desc": "39g 안경에 제미나이가 들어갔대요.",
-      "reason": "연말 선물 고르는 시즌이라 신기한 가젯이 눈에 띄어요.",
-      "questions": [
-        "안경에 AI가 들어가면 써 보고 싶으세요?",
-        "요즘 눈에 들어온 신기한 기기 있으세요?",
-        "연말 선물로 받고 싶은 테크템은 뭐예요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "젠틀몬스터가 삼성·구글이랑 AI안경을 냈대요.",
-          "follow": "39g밖에 안 된대요, 가볍네요.",
-          "caution": "가격 추측은 하지 마세요."
-        },
-        "friend": {
-          "opener": "39g짜리 AI안경 나왔대. 제미나이 들어간대.",
-          "follow": "써 보고 싶어?",
-          "caution": "사지 않았다고 놀리지 마세요."
-        },
-        "date": {
-          "opener": "AI안경 나왔다는 얘기 들으셨어요?",
-          "follow": "요즘 쓰는 스마트 기기를 물어보세요.",
-          "caution": "기술 설명을 길게 하지 마세요."
-        }
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/IPS_Sandeep_Lamba_wearing_smart_AI_glasses_during_20th_July_2026_Sansad_Chalo_March.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-    },
-    {
-      "id": "t2",
-      "cat": "일상",
-      "subtopic": "동물",
-      "label": "판다",
-      "color": "#2F4F4F",
-      "title": "루이·후이바오가 마지막 공개를 했대요",
-      "desc": "작별 현장엔 200분을 기다린 사람도 있었대요.",
-      "reason": "토요일이라 판다 보러 에버랜드 간 분들이 많았어요.",
-      "questions": [
-        "동물원 가면 꼭 보는 동물 있으세요?",
-        "판다 보러 가 보신 적 있으세요?",
-        "헤어지는 게 아쉬웠던 경험 있으세요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "쌍둥이 판다가 마지막 공개를 했대요. 보셨어요?",
-          "follow": "작별 현장에서 200분 기다린 분도 있대요.",
-          "caution": "긴 줄 이야기로 불평하지 마세요."
-        },
-        "friend": {
-          "opener": "루이·후이바오 마지막 공개 했대. 봤어?",
-          "follow": "곧 중국으로 간다던데 아쉽다.",
-          "caution": "가보지 않았다고 타박하지 마세요."
-        },
-        "date": {
-          "opener": "쌍둥이 판다가 곧 중국으로 간대요. 판다 좋아하세요?",
-          "follow": "동물원 가면 어떤 동물 먼저 보는지 물어보세요.",
-          "caution": "동물 얘기라도 너무 길게 끌지 마세요."
-        }
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Ailuropoda_melanoleuca_eating_bamboo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-    },
-    {
-      "id": "t8",
+      "id": "gift",
       "cat": "관계",
       "subtopic": "친구",
-      "label": "송년회",
-      "color": "#6A1B9A",
-      "title": "송년회 모임, 올해는 어디서 하세요?",
-      "desc": "연말 모임 장소로 크리스마스 마켓도 많이 거론돼요.",
-      "reason": "12월 둘째 주 토요일이라 연말 약속이 슬슬 잡혀요.",
+      "label": "선물",
+      "color": "#7B2D5E",
+      "title": "올해 크리스마스 선물은 누구한테 주세요?",
+      "desc": "연말이라 선물 고민이 시작되는 시기예요.",
+      "reason": "크리스마스까지 열이틀 남았어요.",
       "questions": [
-        "송년회 하면 기억나는 장면 있으세요?",
-        "친구들과 연말에 꼭 하는 일은요?",
-        "올해 보고 싶은 사람 있으세요?"
+        "받았던 선물 중 제일 좋았던 건 뭐예요?",
+        "선물 고를 때 어떤 기준으로 정하세요?",
+        "연말에 꼭 챙기는 사람이 있으세요?"
       ],
       "tips": {
         "work": {
-          "opener": "올해 송년회 계획 있으세요?",
-          "follow": "메뉴는 뭐가 좋을까요?",
-          "caution": "참석 강요 금지."
+          "opener": "크리스마스 선물 계획 있으세요?",
+          "follow": "팀 선물 교환 같은 거 해보셨어요?",
+          "caution": "금액을 묻지 않아요."
         },
         "friend": {
-          "opener": "올해 송년회 어디서 할까?",
-          "follow": "각자 먹고 싶은 거 말해 보자.",
-          "caution": "불참자 험담 금지."
+          "opener": "올해 크리스마스에 뭐 줄 거야?",
+          "follow": "네가 받았던 선물 중 제일 좋았던 건?",
+          "caution": "가격 비교하지 마."
         },
         "date": {
-          "opener": "연말에 친구들과 뭐 하세요?",
-          "follow": "모임 분위기를 물어보세요.",
-          "caution": "과거 연애 캐묻기 금지."
+          "opener": "선물 고를 때 어떤 걸 보세요?",
+          "follow": "기억에 남는 선물 있으세요?",
+          "caution": "부담 주는 질문은 피해요."
         }
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/SOI-E_Christmas_Party_131214-M-ZP546-001.jpg/1280px-SOI-E_Christmas_Party_131214-M-ZP546-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tables_at_Scandinavian_Christmas_Party.jpg/1280px-Tables_at_Scandinavian_Christmas_Party.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "SunMaria1",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tables_at_Scandinavian_Christmas_Party.jpg"
-      }
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/A_Christmas_tree_with_gifts_underneath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
     },
     {
-      "id": "t7",
-      "cat": "여행",
-      "subtopic": "국내여행",
-      "label": "겨울여행",
-      "color": "#4A6FA5",
-      "title": "연말에 다녀오고 싶은 국내 여행지 있으세요?",
-      "desc": "인천 영종도에선 오로라 크리스마스 마켓이 열려요.",
-      "reason": "맑은 토요일이라 가까운 곳 나들이 계획 세우기 좋아요.",
-      "questions": [
-        "겨울에 가 본 곳 중 최고는요?",
-        "연말 분위기 나는 곳 아세요?",
-        "눈 오면 가고 싶은 곳은요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "연말에 어디 다녀오실 계획 있으세요?",
-          "follow": "영종도에 크리스마스 마켓이 열린대요.",
-          "caution": "휴가 일정 캐묻지 마세요."
-        },
-        "friend": {
-          "opener": "연말에 어디 갈래?",
-          "follow": "영종도 크리스마스 마켓 어때?",
-          "caution": "비용 강요 금지."
-        },
-        "date": {
-          "opener": "겨울에 가고 싶은 곳 있으세요?",
-          "follow": "좋아하는 여행 스타일을 물어보세요.",
-          "caution": "숙박 얘기는 피하세요."
-        }
-      },
-      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hangwa_street_vendor_at_Insadong%2C_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "imageCredit": {
-        "author": "Debs from Portsmouth, NH, USA",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangwa_street_vendor_at_Insadong,_Seoul.jpg"
-      }
-    },
-    {
-      "id": "t6",
-      "cat": "건강",
-      "subtopic": "운동",
-      "label": "겨울운동",
-      "color": "#2E7D32",
-      "title": "영하권 아침엔 운동 어떻게 하세요?",
-      "desc": "오늘 서울 최저 -2°에 곳곳 빙판길이에요.",
-      "reason": "맑아서 나가고 싶지만 아침 길이 얼어 있어요.",
-      "questions": [
-        "추운 날 가장 하기 싫은 운동은요?",
-        "실내 운동 뭐 하세요?",
-        "겨울에 꾸준히 하는 루틴 있으세요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "영하에 운동은 어떻게 하세요?",
-          "follow": "실내로 옮기는 분들도 많더라고요.",
-          "caution": "운동 안 한다고 잔소리 마세요."
-        },
-        "friend": {
-          "opener": "요즘 추워서 운동 어떻게 해?",
-          "follow": "같이 헬스장 갈래?",
-          "caution": "몸매 얘기는 피하세요."
-        },
-        "date": {
-          "opener": "겨울에도 운동하세요?",
-          "follow": "좋아하는 운동을 물어보세요.",
-          "caution": "체형 언급 금지."
-        }
-      },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/US_Navy_040803-N-1573O-014_Interior_Communications_Electrician_3rd_Class_Otho_London_from_Lindale%2C_Texas%2C_takes_time_out_of_his_daily_schedule_to_run_on_one_of_the_treadmills_in_the_ship%27s_gym_aboard_USS_John_C._Stennis_%28CVN_74%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Young_man_running_on_treadmill_during_sports_training_in_a_gym.jpg/1280px-Young_man_running_on_treadmill_during_sports_training_in_a_gym.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "Nenad Stojkovic",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_man_running_on_treadmill_during_sports_training_in_a_gym.jpg"
-      }
-    },
-    {
-      "id": "t4",
-      "cat": "경제",
-      "subtopic": "주식·투자",
-      "label": "코스피",
-      "color": "#B22222",
-      "title": "코스피가 목요일에 1.7% 올랐다던데, 주식 하세요?",
-      "desc": "코스피 종가는 5,351이고 SK하이닉스도 3.2% 올랐어요.",
-      "reason": "주말이라 한 주 성적표를 돌아보기 좋은 타이밍이에요.",
-      "questions": [
-        "요즘 주식 얘기 주변에서 많이 하세요?",
-        "올해 가장 기억에 남는 투자 경험은요?",
-        "주식 말고 하는 재테크 있으세요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "코스피가 목요일에 1.7% 올랐다던데 보셨어요?",
-          "follow": "SK하이닉스도 3.2% 올랐대요.",
-          "caution": "종목 추천은 하지 마세요."
-        },
-        "friend": {
-          "opener": "목요일에 코스피 1.7% 올랐더라. 너 주식 해?",
-          "follow": "요즘 뭐 보고 있어?",
-          "caution": "수익 캐묻지 마세요."
-        },
-        "date": {
-          "opener": "요즘 주식이나 재테크 하세요?",
-          "follow": "관심 있는 분야를 물어보세요.",
-          "caution": "수익 자랑은 피하세요."
-        }
-      },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Qtstalker_candlestick_chart.png/1280px-Qtstalker_candlestick_chart.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "id": "t5",
+      "id": "yearend",
       "cat": "음식",
       "subtopic": "제철음식",
       "label": "귤",
-      "color": "#E07B00",
-      "title": "귤 한 박스 사면 며칠 만에 드세요?",
-      "desc": "서울은 최고 5°에 맑고 건조해요.",
-      "reason": "한겨울 맑은 토요일이라 집에서 귤 까먹기 좋은 날씨예요.",
+      "color": "#C46A1A",
+      "title": "겨울 간식으로 요즘 뭐 챙겨 드세요?",
+      "desc": "서울 낮 최고 6°, 호빵이나 군고구마가 어울리는 날씨예요.",
+      "reason": "한겨울 일요일 오후라 간식 생각이 나요.",
       "questions": [
-        "귤 몇 개까지 먹어 본 적 있으세요?",
-        "귤 말고 겨울에 꼭 먹는 과일은요?",
-        "귤 고르는 나만의 기준 있으세요?"
+        "겨울에 꼭 먹는 간식 있으세요?",
+        "군고구마 vs 호떡, 어느 쪽이세요?",
+        "어릴 때 겨울 간식 중 기억나는 게 뭐예요?"
       ],
       "tips": {
         "work": {
-          "opener": "요즘 귤 박스째 사 놓으신 분 계세요?",
-          "follow": "사무실에 한 봉지씩 두면 금방 사라지더라고요.",
-          "caution": "간식 취향 강요는 피하세요."
+          "opener": "요즘 간식으로 뭐 드세요?",
+          "follow": "사무실에서 나눠 먹기 좋은 건 뭘까요?",
+          "caution": "다이어트 얘기는 조심해요."
         },
         "friend": {
-          "opener": "귤 한 박스 사면 며칠이면 끝나?",
-          "follow": "난 손이 노래질 때까지 먹더라.",
-          "caution": "먹는 양 놀리지 마세요."
+          "opener": "요즘 겨울 간식 뭐 먹어?",
+          "follow": "군고구마 파는 데 알아?",
+          "caution": "취향 강요 금지."
         },
         "date": {
-          "opener": "겨울 과일 중에 뭐 좋아하세요?",
-          "follow": "귤 고르는 팁도 물어보세요.",
-          "caution": "알레르기 여부를 확인하세요."
+          "opener": "겨울 간식 중에 제일 좋아하는 거 뭐예요?",
+          "follow": "같이 먹으러 가볼 만한 곳 아세요?",
+          "caution": "식습관을 평가하지 않아요."
         }
       },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bhutan%27s_Mandarin_Export_Success_at_Samdrup_Jongkhar.jpg/1280px-Bhutan%27s_Mandarin_Export_Success_at_Samdrup_Jongkhar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Roasted_Sweet_Potatoes_in_South_Korea.jpg/1280px-Roasted_Sweet_Potatoes_in_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gungoguma_%28roasted_sweet_potatoes%29_2.jpg/1280px-Gungoguma_%28roasted_sweet_potatoes%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "Donvikro",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhutan%27s_Mandarin_Export_Success_at_Samdrup_Jongkhar.jpg"
+        "author": "국립국어원",
+        "license": "CC BY-SA 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gungoguma_(roasted_sweet_potatoes)_2.jpg"
+      }
+    },
+    {
+      "id": "badminton",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "배드민턴",
+      "color": "#1B6B4A",
+      "title": "서승재·김원호가 왕중왕전 결승에 올랐대요",
+      "desc": "한국 선수 중 유일하게 살아남았고, 2연패에 도전한대요.",
+      "reason": "겨울 실내 스포츠를 즐기기 좋은 추운 일요일이에요.",
+      "questions": [
+        "배드민턴 해보신 적 있으세요?",
+        "요즘 보는 스포츠 경기 있으세요?",
+        "겨울에 즐기는 실내 운동은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "서승재·김원호 조가 왕중왕전 결승에 올랐대요. 보셨어요?",
+          "follow": "한국 선수 중 유일하게 남았대요.",
+          "caution": "경기 결과를 평가하는 말은 피해요."
+        },
+        "friend": {
+          "opener": "서승재 김원호 결승 갔대, 봤어?",
+          "follow": "2연패 도전이라는데 같이 볼래?",
+          "caution": "스포일러 조심."
+        },
+        "date": {
+          "opener": "배드민턴 왕중왕전 결승 소식 들으셨어요?",
+          "follow": "혹시 운동 하시는 거 있어요?",
+          "caution": "실력 비교는 하지 않아요."
+        }
+      },
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/6/60/Seo_Seungjae_-_Indonesia_Masters_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Fauzi Ananta",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seo_Seungjae_-_Indonesia_Masters_2018.jpg"
+      }
+    },
+    {
+      "id": "sleepin",
+      "cat": "일상",
+      "subtopic": "주말계획",
+      "label": "일요일",
+      "color": "#4B5D3A",
+      "title": "일요일 오후에는 보통 뭐 하세요?",
+      "desc": "서울은 맑고 낮 최고 6°예요.",
+      "reason": "내일 월요일을 앞두고 있는 12월 13일이에요.",
+      "questions": [
+        "일요일 저녁엔 어떤 루틴이 있으세요?",
+        "주말 중 제일 좋아하는 시간은 언제예요?",
+        "월요일 전날엔 어떻게 마음을 정리하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "주말은 잘 쉬셨어요?",
+          "follow": "이번 주는 뭐가 제일 기대되세요?",
+          "caution": "일 얘기는 길게 하지 않아요."
+        },
+        "friend": {
+          "opener": "일요일 뭐 했어?",
+          "follow": "내일 출근 생각하면 어때?",
+          "caution": "월요병 투정만 하지 마."
+        },
+        "date": {
+          "opener": "주말에 주로 뭐 하세요?",
+          "follow": "쉬는 날 꼭 하는 일 있으세요?",
+          "caution": "사생활 캐묻지 않아요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg%2C_Berlin.jpg/1280px-Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/A_small_cup_of_coffee.JPG/1280px-A_small_cup_of_coffee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Julius Schorzman",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG"
       }
     }
   ]
