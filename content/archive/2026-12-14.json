@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-14",
+  "dateLabel": "12월 14일 월요일",
+  "generatedAt": "2026-12-13T19:50:08.548Z",
+  "topics": [
+    {
+      "id": "20261214-kitchen",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "냉장고",
+      "color": "#1F4E79",
+      "title": "삼성전자가 702리터 AI 냉장고를 공개했대요",
+      "desc": "냉장고 벽면을 얇게 만들어 용량을 키웠대요.",
+      "reason": "연말 이사·가전 교체를 따져 보는 월요일이에요.",
+      "questions": [
+        "지금 쓰는 냉장고는 몇 리터쯤이에요?",
+        "냉장고에 AI 기능이 있으면 뭐가 제일 쓸모 있을 것 같아요?",
+        "냉장고 안에 늘 쌓여 있는 음식이 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "삼성전자가 702리터 냉장고 공개했대요. 벽면을 얇게 만들어서 용량을 키웠다던데요.",
+          "follow": "집에 있는 냉장고는 몇 리터쯤이에요?",
+          "caution": "특정 제품 구매를 권하는 말투는 피하세요."
+        },
+        "friend": {
+          "opener": "삼성에서 702리터짜리 냉장고 냈대. 봤어?",
+          "follow": "너네 집 냉장고는 크기 어때? 모자라진 않아?",
+          "caution": "가격 얘기로 기죽이지 않기."
+        },
+        "date": {
+          "opener": "삼성전자가 엄청 큰 AI 냉장고를 공개했대요. 혹시 요리 자주 하세요?",
+          "follow": "냉장고에 꼭 있는 재료가 뭐예요?",
+          "caution": "결혼·신혼집 얘기로 번지지 않게 하세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Food_Safety_-_Cut_Waste_in_Refrigerators_%2820120106-OC-AMW-0077%29.jpg/1280px-Food_Safety_-_Cut_Waste_in_Refrigerators_%2820120106-OC-AMW-0077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "20261214-badminton",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "당구",
+      "color": "#0B6E4F",
+      "title": "튀르키예 출신 차파크가 PBA 첫 우승을 했대요",
+      "desc": "1:3으로 지다가 4:3으로 뒤집었대요.",
+      "reason": "연말 스포츠 소식이 이어지는 월요일 아침이에요.",
+      "questions": [
+        "당구 쳐 보신 적 있으세요?",
+        "역전승 경기 중 기억에 남는 게 있어요?",
+        "요즘 챙겨 보는 스포츠 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "PBA에서 차파크가 1:3에서 4:3으로 뒤집고 우승했대요.",
+          "follow": "당구 좀 치세요?",
+          "caution": "내기 얘기는 피하세요."
+        },
+        "friend": {
+          "opener": "PBA 결승 봤어? 1:3에서 4:3으로 뒤집었대.",
+          "follow": "우리 당구장 한번 갈까?",
+          "caution": "실력 놀리지 않기."
+        },
+        "date": {
+          "opener": "PBA에서 역전 우승이 나왔대요. 당구 쳐 보셨어요?",
+          "follow": "좋아하는 운동 있으세요?",
+          "caution": "스포츠 지식 자랑은 피하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/DSCF0508_A_focused_player_lines_up_a_precise_shot_under_neon_lights_at_a_lively_billiards_hall.jpg/1280px-DSCF0508_A_focused_player_lines_up_a_precise_shot_under_neon_lights_at_a_lively_billiards_hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSCF0508_A_focused_player_lines_up_a_precise_shot_under_neon_lights_at_a_lively_billiards_hall.jpg"
+      }
+    },
+    {
+      "id": "20261214-yearend",
+      "cat": "시즌",
+      "subtopic": "연말연시",
+      "label": "연말",
+      "color": "#C2185B",
+      "title": "크리스마스까지 열흘 남았는데, 계획 있으세요?",
+      "desc": "달력으로 보면 올해도 3주가 채 안 남았어요.",
+      "reason": "12월 중순이라 거리 장식이 한창이에요.",
+      "questions": [
+        "크리스마스엔 보통 뭘 하세요?",
+        "올해 연말에 꼭 하고 싶은 게 있어요?",
+        "연말 분위기 나는 장소 가 보셨어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "벌써 크리스마스가 열흘 남았네요. 계획 있으세요?",
+          "follow": "연말에 쉬는 날 어떻게 보내세요?",
+          "caution": "사생활 캐묻기는 피하세요."
+        },
+        "friend": {
+          "opener": "크리스마스 열흘 남았다! 뭐 할 거야?",
+          "follow": "연말에 같이 뭐 할까?",
+          "caution": "약속 강요하지 않기."
+        },
+        "date": {
+          "opener": "크리스마스가 열흘 앞인데 좋아하는 편이세요?",
+          "follow": "어릴 때 크리스마스 기억 있으세요?",
+          "caution": "그날 약속을 바로 잡으려 하지 마세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/A_Christmas_tree_with_gifts_underneath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "20261214-snow",
+      "cat": "날씨",
+      "subtopic": "눈",
+      "label": "폭설",
+      "color": "#3A6EA5",
+      "title": "강원 산지에 최대 40cm 눈이 또 온대요",
+      "desc": "서울은 구름 조금인데 전국 곳곳에 비나 눈이 와요.",
+      "reason": "기온이 2~7°라 출근길에 비와 눈이 겹칠 수 있어요.",
+      "questions": [
+        "눈 오는 날 출근길은 어떻게 하세요?",
+        "눈 오면 제일 먼저 생각나는 음식이 뭐예요?",
+        "올겨울 눈 구경하러 가고 싶은 곳 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "강원 산지에 또 40cm 눈이 온대요. 출근길 괜찮으세요?",
+          "follow": "눈 오는 날엔 출근 시간을 어떻게 잡으세요?",
+          "caution": "피해 상황 얘기는 길게 끌지 마세요."
+        },
+        "friend": {
+          "opener": "강원도에 또 폭설 온대. 사흘 만이래.",
+          "follow": "눈 오면 어디 가고 싶어?",
+          "caution": "지역 피해를 농담거리로 삼지 않기."
+        },
+        "date": {
+          "opener": "강원도에 눈이 40cm나 온대요. 눈 좋아하세요?",
+          "follow": "겨울에 가 본 곳 중 어디가 제일 좋았어요?",
+          "caution": "위험한 곳 가자는 제안은 피하세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Seorak-myeon%2C_Gapyeong-gun%2C_Gyeonggi-do%2C_Korea_2022-12-15_snowy_day_%2852564339097%29.jpg/1280px-Seorak-myeon%2C_Gapyeong-gun%2C_Gyeonggi-do%2C_Korea_2022-12-15_snowy_day_%2852564339097%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg/1280px-%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Sohyeon Bak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%88%88%EB%82%B4%EB%A6%B0_%EC%84%A4%EC%95%85%EC%82%B0_%ED%92%8D%EA%B2%BD.jpg"
+      }
+    },
+    {
+      "id": "20261214-warmcoffee",
+      "cat": "음식",
+      "subtopic": "커피·음료",
+      "label": "따뜻한",
+      "color": "#7A4B2A",
+      "title": "비 오는 월요일, 따뜻한 음료 뭐 드세요?",
+      "desc": "서울은 2~7°에 비 올 확률이 65%예요.",
+      "reason": "월요일 출근길이 쌀쌀하고 습해요.",
+      "questions": [
+        "월요일 아침엔 어떤 음료로 시작하세요?",
+        "겨울에 꼭 마시는 따뜻한 음료가 있어요?",
+        "요즘 카페 시즌 메뉴 드셔 보셨어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 비 온다는데 따뜻한 커피 한잔 하실래요?",
+          "follow": "겨울엔 어떤 음료 즐겨 드세요?",
+          "caution": "카페인 섭취를 지적하지 마세요."
+        },
+        "friend": {
+          "opener": "오늘 춥고 비 온대. 뭐 따뜻한 거 마실래?",
+          "follow": "요즘 시즌 메뉴 뭐 먹어 봤어?",
+          "caution": "취향 놀리지 않기."
+        },
+        "date": {
+          "opener": "날이 쌀쌀한데 따뜻한 음료 좋아하세요?",
+          "follow": "자주 가는 카페 있으세요?",
+          "caution": "취향을 평가하지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hot_Coffee_on_a_rainy_day_-_Flickr_-_DeaPeaJay.jpg/1280px-Hot_Coffee_on_a_rainy_day_-_Flickr_-_DeaPeaJay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "David Joyce from Gray, TN, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_Coffee_on_a_rainy_day_-_Flickr_-_DeaPeaJay.jpg"
+      }
+    },
+    {
+      "id": "20261214-sleep",
+      "cat": "건강",
+      "subtopic": "컨디션·피로",
+      "label": "월요일",
+      "color": "#00695C",
+      "title": "주말 지나고 맞는 월요일, 컨디션 어떠세요?",
+      "desc": "오늘 서울 최저 2°라 아침이 쌀쌀해요.",
+      "reason": "비 소식에 기온도 낮아 몸이 무거운 월요일이에요.",
+      "questions": [
+        "월요일 아침을 버티는 나만의 방법이 있어요?",
+        "겨울엔 어떻게 몸을 챙기세요?",
+        "주말에 푹 쉬는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "월요일 아침인데 컨디션 어떠세요?",
+          "follow": "몸 풀기 위해 하는 게 있으세요?",
+          "caution": "피곤하다고 불평만 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "월요일 컨디션 어때? 나는 좀 무거워.",
+          "follow": "주말에 잘 쉬었어?",
+          "caution": "건강 상태를 캐묻지 않기."
+        },
+        "date": {
+          "opener": "월요일이라 좀 피곤하세요? 보통 아침 어떻게 시작하세요?",
+          "follow": "쉬는 날엔 뭐 하세요?",
+          "caution": "건강 문제는 캐묻지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Moscow%2C_2025-07-13_running_event_05.jpg/1280px-Moscow%2C_2025-07-13_running_event_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Running_Man_Kyle_Cassidy.jpg/1280px-Running_Man_Kyle_Cassidy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Kyle Cassidy",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Running_Man_Kyle_Cassidy.jpg"
+      }
+    },
+    {
+      "id": "20261214-meteor",
+      "cat": "문화",
+      "subtopic": "공연·전시",
+      "label": "유성우",
+      "color": "#2B2D6E",
+      "title": "BBC필하모닉이 11년 만에 내한 공연을 했대요",
+      "desc": "바이올리니스트 김봄소리와 호흡을 맞췄대요.",
+      "reason": "연말 공연 일정을 잡아 보는 월요일이에요.",
+      "questions": [
+        "연말에 가 보고 싶은 공연 있으세요?",
+        "클래식 공연 가 보신 적 있어요?",
+        "공연장에서 제일 기억에 남는 순간이 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "BBC필하모닉이 11년 만에 내한했대요. 김봄소리와 연주했다더라고요.",
+          "follow": "공연 보러 가신 적 있으세요?",
+          "caution": "클래식 지식 자랑은 피하세요."
+        },
+        "friend": {
+          "opener": "BBC필이 11년 만에 한국 왔대. 김봄소리랑 같이 했다더라.",
+          "follow": "연말에 공연 하나 볼래?",
+          "caution": "티켓 가격 타박은 하지 않기."
+        },
+        "date": {
+          "opener": "BBC필하모닉이 11년 만에 내한했대요. 공연 좋아하세요?",
+          "follow": "가 봤던 공연 중 제일 좋았던 게 뭐예요?",
+          "caution": "취향을 평가하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Great_Amber_Concert_Hall%2C_Liep%C4%81ja_Symphony_Orchestra%2C_Matthias_Manasi.jpg/1280px-Great_Amber_Concert_Hall%2C_Liep%C4%81ja_Symphony_Orchestra%2C_Matthias_Manasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Radio_Frankfurt_%2B_Vocalia_%2B_Alain_Altinoglu_%2B_Bomsori_Kim_%2852303265750%29.jpg/1280px-Radio_Frankfurt_%2B_Vocalia_%2B_Alain_Altinoglu_%2B_Bomsori_Kim_%2852303265750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Quincena Musical",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radio_Frankfurt_%2B_Vocalia_%2B_Alain_Altinoglu_%2B_Bomsori_Kim_(52303265750).jpg"
+      }
+    },
+    {
+      "id": "20261214-kospi",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "코스피",
+      "color": "#B3261E",
+      "title": "코스피가 금요일에 5.4% 내렸다던데요",
+      "desc": "삼성전자는 5.9%, SK하이닉스는 8.1% 내렸어요.",
+      "reason": "금요일 마감 뒤 처음 장이 열리는 월요일이에요.",
+      "questions": [
+        "요즘 주식 얘기 자주 들으세요?",
+        "주변에서 투자 얘기 많이 하세요?",
+        "큰 변동 있는 날엔 어떻게 보내세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "금요일에 코스피가 5.4% 내렸다던데요. 보셨어요?",
+          "follow": "주변에서도 얘기 많이 하세요?",
+          "caution": "종목 추천이나 전망은 피하세요."
+        },
+        "friend": {
+          "opener": "금요일에 코스피 5.4% 빠졌대. 봤어?",
+          "follow": "너는 요즘 주식 해?",
+          "caution": "손실 캐묻지 않기."
+        },
+        "date": {
+          "opener": "금요일에 코스피가 많이 내렸다던데요. 관심 있으세요?",
+          "follow": "재테크는 어떻게 하세요?",
+          "caution": "수익·손실 금액은 묻지 마세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Michael_Ligon_Stock_Market_Conference_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+  ]
+}
