@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-15",
+  "dateLabel": "12월 15일 화요일",
+  "generatedAt": "2026-12-14T19:50:16.056Z",
+  "topics": [
+    {
+      "id": "1215-meteor",
+      "cat": "일상",
+      "subtopic": "해외소식",
+      "label": "별똥별",
+      "color": "#1F2A5C",
+      "title": "쌍둥이자리 유성우가 시간당 최대 150개래요",
+      "desc": "올해 마지막 유성우라 '별똥별 쇼'로 불렸대요.",
+      "reason": "흐린 3°의 한겨울 아침이라 밤하늘 얘기가 먼저 나와요.",
+      "questions": [
+        "별똥별 보면 어떤 소원 빌고 싶으세요?",
+        "밤하늘 제일 잘 보였던 곳이 어디예요?",
+        "유성우 보러 멀리 나가 보신 적 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "어제 쌍둥이자리 유성우 시간당 150개까지 떨어진다던데 보셨어요?",
+          "follow": "올해 마지막 유성우였대요. 혹시 밤에 하늘 올려다보셨어요?",
+          "caution": "못 본 사람에게 아쉽다고 몰아가지 않기"
+        },
+        "friend": {
+          "opener": "어제 유성우 150개 쏟아진다던데 봤어?",
+          "follow": "올해 마지막이래. 다음에 같이 별 보러 갈래?",
+          "caution": "날씨 핑계로 약속만 길게 끌지 않기"
+        },
+        "date": {
+          "opener": "어제 쌍둥이자리 유성우가 있었대요. 별 보는 거 좋아하세요?",
+          "follow": "별 보러 가 본 곳 중에 제일 기억에 남는 데가 어디예요?",
+          "caution": "별자리 지식 늘어놓으며 가르치려 들지 않기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Perseid_Meteor_Shower_above_a_Joshua_tree_%2853434075898%29.jpg/1280px-Perseid_Meteor_Shower_above_a_Joshua_tree_%2853434075898%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "1215-xiaomi-tv",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "TV",
+      "color": "#E8590C",
+      "title": "샤오미가 QLED TV 3종을 국내에 출시했대요",
+      "desc": "65·75·85인치이고 70만원대부터에 3년 무상보증이래요.",
+      "reason": "연말 집에서 보낼 시간이 늘어 TV 바꿀 생각이 나는 때예요.",
+      "questions": [
+        "TV는 보통 몇 인치 쓰세요?",
+        "연말에 집에서 몰아볼 영상 정해 두셨어요?",
+        "큰 TV랑 빔프로젝터 중에 뭐가 끌리세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "샤오미가 QLED TV 국내 출시했대요. 70만원대부터라던데요.",
+          "follow": "3년 무상보증까지 붙는다네요. TV 바꾸실 계획 있으세요?",
+          "caution": "특정 브랜드 폄하하지 않기"
+        },
+        "friend": {
+          "opener": "샤오미가 QLED TV 70만원대에 냈대. 봤어?",
+          "follow": "85인치도 있다는데 너네 집 TV는 몇 인치야?",
+          "caution": "가격만 놓고 사라고 권하지 않기"
+        },
+        "date": {
+          "opener": "요즘 TV 새로 나온 게 많더라고요. 집에서 뭐 즐겨 보세요?",
+          "follow": "쉬는 날엔 영화 보세요, 드라마 보세요?",
+          "caution": "가격 비교 얘기만 길게 하지 않기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Shopping_Cart_Supermarket.jpg/1280px-Shopping_Cart_Supermarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Xiaomi_Headquarters.jpg/1280px-Xiaomi_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Justin Sijbolts",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaomi_Headquarters.jpg"
+      }
+    },
+    {
+      "id": "1215-kdy",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "야구",
+      "color": "#0B5394",
+      "title": "김도영이 8억 원으로 연봉 신기록을 썼대요",
+      "desc": "시작은 연봉 반토막이었는데 이정후를 넘어섰대요.",
+      "reason": "스토브리그가 한창인 시기라 야구 팬들이 계약 소식을 챙겨요.",
+      "questions": [
+        "겨울엔 야구 없이 뭐 하며 지내세요?",
+        "응원하는 팀 있으세요?",
+        "직관 가 본 경기 중 제일 좋았던 건요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "김도영 선수가 6년 차 연봉 8억으로 신기록 썼대요.",
+          "follow": "이정후 선수 기록도 넘었다던데 야구 보세요?",
+          "caution": "응원팀 얘기로 언쟁하지 않기"
+        },
+        "friend": {
+          "opener": "김도영 연봉 8억 찍었대. 신기록이라더라.",
+          "follow": "일본 언론도 다뤘대. 올해 직관 갔어?",
+          "caution": "연봉 평가하지 않기"
+        },
+        "date": {
+          "opener": "야구 좋아하세요? 김도영 선수가 연봉 신기록 썼대요.",
+          "follow": "직관 가 보신 적 있으세요?",
+          "caution": "선수 품평은 피하기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Taichung_Intercontinental_Baseball_Stadium01.jpg/1280px-Taichung_Intercontinental_Baseball_Stadium01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Humphreys_community_experiences_Korean-style_professional_baseball.jpg/1280px-Humphreys_community_experiences_Korean-style_professional_baseball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "USAG-Humphreys",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humphreys_community_experiences_Korean-style_professional_baseball.jpg"
+      }
+    },
+    {
+      "id": "1215-cold",
+      "cat": "음식",
+      "subtopic": "커피·음료",
+      "label": "따뜻",
+      "color": "#6D4C41",
+      "title": "3°에 흐린 화요일, 따뜻한 음료 뭐 드세요?",
+      "desc": "서울 최고 7°, 비 올 확률은 8%예요.",
+      "reason": "종일 쌀쌀해서 손에 뜨거운 컵 쥐고 싶은 날씨예요.",
+      "questions": [
+        "겨울에만 찾는 음료 있으세요?",
+        "귤차나 유자차 같은 건 즐기세요?",
+        "점심 뒤엔 커피 말고 뭐 드세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 3°라 따뜻한 거 생각나네요. 점심 뒤에 뭐 드세요?",
+          "follow": "요즘 카페 신메뉴 중에 드셔 보신 거 있어요?",
+          "caution": "카페인 섭취 간섭하지 않기"
+        },
+        "friend": {
+          "opener": "오늘 완전 춥다. 뭐 따뜻한 거 마실래?",
+          "follow": "겨울엔 뭐 시켜? 나는 고민 중이야.",
+          "caution": "취향 놀리지 않기"
+        },
+        "date": {
+          "opener": "추운 날엔 따뜻한 음료가 생각나죠. 겨울엔 뭐 즐겨 드세요?",
+          "follow": "좋아하는 카페 있으면 추천해 주세요.",
+          "caution": "커피 못 마시는 사람에게 권하지 않기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Let%27s_par-tea_like_it%27s_hot%21%22.jpg/1280px-Let%27s_par-tea_like_it%27s_hot%21%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/A_cup_of_tea.jpg/1280px-A_cup_of_tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Gaurav Dhwaj Khadka",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_cup_of_tea.jpg"
+      }
+    },
+    {
+      "id": "1215-woosung",
+      "cat": "문화",
+      "subtopic": "음악",
+      "label": "발라드",
+      "color": "#7B2D8E",
+      "title": "'우리들의 발라드 시즌2' 결승 투표 1위는 김소연이래요",
+      "desc": "2위는 박진서이고, 17.9세의 반란이라는 말이 나왔대요.",
+      "reason": "연말이라 음악 프로그램 결승 얘기를 나누기 좋은 때예요.",
+      "questions": [
+        "요즘 즐겨 듣는 발라드 있으세요?",
+        "오디션 프로그램 챙겨 보세요?",
+        "겨울엔 어떤 노래가 생각나세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "'우리들의 발라드 시즌2' 결승 투표 1위가 김소연이래요. 보셨어요?",
+          "follow": "2위는 박진서래요. 평소 오디션 프로 보세요?",
+          "caution": "출연자 평가는 하지 않기"
+        },
+        "friend": {
+          "opener": "우발라2 결승 투표 1위가 김소연이래. 봤어?",
+          "follow": "세대통합이라던데 너는 누구 노래가 좋았어?",
+          "caution": "응원 팀 갈려도 우열 따지지 않기"
+        },
+        "date": {
+          "opener": "요즘 발라드 오디션 하나 결승까지 갔대요. 발라드 좋아하세요?",
+          "follow": "겨울에 즐겨 듣는 노래 있으세요?",
+          "caution": "취향 평가하지 않기"
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/62b28Hs3AffTGEB7K32ABSEHKKl.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/301379"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "1215-cheonchen",
+      "cat": "문화",
+      "subtopic": "드라마",
+      "label": "드라마",
+      "color": "#B03A2E",
+      "title": "'천천히 강렬하게'가 19금인데 하루 만에 1위래요",
+      "desc": "송혜교·공유 출연작이고 아역 배우도 화제래요.",
+      "reason": "기온이 3°라 집에서 정주행할 작품 찾는 때예요.",
+      "questions": [
+        "요즘 정주행하는 드라마 있으세요?",
+        "한 번에 몰아보는 편이세요, 매주 기다리세요?",
+        "추운 날 보기 좋은 드라마가 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "'천천히 강렬하게' 하루 만에 1위라던데 보셨어요?",
+          "follow": "송혜교·공유 나온다는데 아역 얘기도 많대요.",
+          "caution": "출연자 개인 평가는 피하기"
+        },
+        "friend": {
+          "opener": "'천천히 강렬하게' 1위 직행했대. 봤어?",
+          "follow": "아역이 좋았다던데 어디까지 봤어?",
+          "caution": "스포일러 조심하기"
+        },
+        "date": {
+          "opener": "요즘 드라마 뭐 보세요? '천천히 강렬하게'가 인기라던데요.",
+          "follow": "몰아보는 편이세요?",
+          "caution": "19금 소재 얘기는 길게 하지 않기"
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/uRU07zZ0UtyJLXMRej5OPH07cXe.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/256726"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "1215-sunday",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "주식",
+      "color": "#1B5E20",
+      "title": "SK하이닉스가 금요일에 8.1% 내렸다던데요",
+      "desc": "삼성전자도 5.9% 내려 17만 5,900원으로 마감했어요.",
+      "reason": "금요일 마감 뒤 처음 맞는 한 주의 시작이에요.",
+      "questions": [
+        "요즘 주식이나 재테크 하세요?",
+        "크게 흔들리는 날엔 앱 열어 보세요?",
+        "주식 말고 챙기는 저축 방법 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "금요일에 코스피가 5.4% 내렸다던데 얘기 들으셨어요?",
+          "follow": "하이닉스도 8.1% 내렸다더라고요.",
+          "caution": "종목 추천이나 전망은 하지 않기"
+        },
+        "friend": {
+          "opener": "금요일에 코스피 5.4% 빠졌더라. 봤어?",
+          "follow": "삼성전자도 5.9% 내렸대. 너 앱 열어봤어?",
+          "caution": "손익 캐묻지 않기"
+        },
+        "date": {
+          "opener": "요즘 주식 얘기 많던데 관심 있으세요?",
+          "follow": "재테크는 어떻게 하세요?",
+          "caution": "수익 자랑이나 금액 캐묻기 금지"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Qtstalker_candlestick_chart.png/1280px-Qtstalker_candlestick_chart.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "1215-yearend",
+      "cat": "관계",
+      "subtopic": "친구",
+      "label": "연말",
+      "color": "#C2185B",
+      "title": "크리스마스 전에 꼭 만나고 싶은 친구 있으세요?",
+      "desc": "올해가 보름 남짓 남았어요.",
+      "reason": "송년회 철이라 약속이 잡히는 때예요.",
+      "questions": [
+        "올해 가장 오래 못 본 친구가 누구예요?",
+        "연말에 친구들이랑 뭐 하세요?",
+        "오랜만에 만나면 꼭 하는 게 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "연말이라 약속 많으시죠? 이번 주엔 누구 만나세요?",
+          "follow": "올해 못 만난 지인 만나려고 하세요?",
+          "caution": "사생활 깊이 캐묻지 않기"
+        },
+        "friend": {
+          "opener": "올해 가기 전에 한번 보자. 언제 괜찮아?",
+          "follow": "어디서 볼까? 먹고 싶은 거 있어?",
+          "caution": "약속 막판에 취소하지 않기"
+        },
+        "date": {
+          "opener": "연말엔 친구들이랑 보통 뭐 하세요?",
+          "follow": "올해 제일 즐거웠던 모임이 뭐예요?",
+          "caution": "이전 연애 얘기는 피하기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/People_walking_across_the_small_walking_only_bridge.jpg/1280px-People_walking_across_the_small_walking_only_bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+  ]
+}
