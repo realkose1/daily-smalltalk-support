@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-16",
+  "dateLabel": "12월 16일 수요일",
+  "generatedAt": "2026-12-15T19:50:18.456Z",
+  "topics": [
+    {
+      "id": "t1",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "가능한사랑",
+      "color": "#1F3A5F",
+      "title": "이창동 '가능한 사랑'이 아카데미 예비후보에 올랐대요",
+      "desc": "국제장편영화상 예비후보 15편에 들었고 가디언 올해의 영화 5위예요.",
+      "reason": "연말이면 올해의 영화 순위가 여기저기 나와요.",
+      "questions": [
+        "올해 본 영화 중에 제일 기억에 남는 건 뭐예요?",
+        "연말에 영화 한 편 본다면 어떤 장르 고르세요?",
+        "아카데미 후보 오른 영화 중에 챙겨 보는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "이창동 감독 '가능한 사랑'이 아카데미 예비후보에 올랐대요. 들으셨어요?",
+          "follow": "가디언 올해의 영화 5위에도 들었다더라고요.",
+          "caution": "영화 취향을 평가하거나 우열을 가리지 않기"
+        },
+        "friend": {
+          "opener": "이창동 감독 영화가 아카데미 예비후보 됐대, 들었어?",
+          "follow": "가디언 올해의 영화 5위래. 올해 본 영화 중에 뭐가 제일 좋았어?",
+          "caution": "안 본 영화 줄거리 스포하지 않기"
+        },
+        "date": {
+          "opener": "이창동 감독 '가능한 사랑'이 아카데미 예비후보에 올랐대요. 영화 좋아하세요?",
+          "follow": "최근에 극장에서 본 영화 중에 추천할 만한 거 있으세요?",
+          "caution": "영화 지식 자랑하듯 말하지 않기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Film_Screen_in_the_Jeu_de_Paume.jpg/1280px-Film_Screen_in_the_Jeu_de_Paume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://image.tmdb.org/t/p/original/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1483525"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "t2",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "제미나이",
+      "color": "#1A73E8",
+      "title": "구글 제미나이 에이전트가 한국에서도 무료 출시됐대요",
+      "desc": "한국 포함 4개국에서 열렸고, 오픈AI는 PC 조작 '스카이다이브'를 공개했어요.",
+      "reason": "연말 업무 정리에 쓸 도구를 찾는 때예요.",
+      "questions": [
+        "AI한테 제일 자주 시키는 일이 뭐예요?",
+        "말로 컴퓨터를 조작할 수 있다면 써 보고 싶으세요?",
+        "요즘 쓰는 AI 서비스 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "구글이 제미나이 에이전트를 한국에서도 무료로 낸대요. 보셨어요?",
+          "follow": "오픈AI는 말로 PC를 조작하는 스카이다이브를 공개했다더라고요.",
+          "caution": "회사 자료를 AI에 넣는 얘기는 조심하기"
+        },
+        "friend": {
+          "opener": "구글이 제미나이 에이전트 한국에도 무료로 냈대, 들었어?",
+          "follow": "오픈AI는 PC 조작하는 것도 냈다는데, 너는 AI 뭐 써?",
+          "caution": "서비스 우열 논쟁으로 번지지 않게 하기"
+        },
+        "date": {
+          "opener": "요즘 AI 에이전트 무료로 나왔다던데, 써 보세요?",
+          "follow": "AI한테 주로 어떤 걸 물어보세요?",
+          "caution": "업무 얘기로 흘러가지 않게 하기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Typing_on_a_laptop_%28Unsplash%29.jpg/1280px-Typing_on_a_laptop_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Asoundd",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg"
+      }
+    },
+    {
+      "id": "t4",
+      "cat": "경제",
+      "subtopic": "환율",
+      "label": "환율",
+      "color": "#00695C",
+      "title": "원/달러 환율이 어제 1.3% 올랐다던데, 체감되세요?",
+      "desc": "어제 종가 1,340원으로 원화 약세, 해외여행·직구엔 불리해요.",
+      "reason": "연말 해외여행이나 직구 계획 짤 때예요.",
+      "questions": [
+        "요즘 해외 직구 하세요?",
+        "연말 해외여행 계획 있으세요?",
+        "환율 볼 때 제일 먼저 떠오르는 건 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "환율이 어제 1.3% 올라서 1,340원이래요. 보셨어요?",
+          "follow": "해외여행이나 직구엔 불리하다던데 계획 있으세요?",
+          "caution": "전망이나 투자 조언은 하지 않기"
+        },
+        "friend": {
+          "opener": "환율 어제 1,340원까지 올랐대, 봤어?",
+          "follow": "직구 하려던 거 있으면 좀 아깝겠다. 뭐 사려고 했어?",
+          "caution": "손해 얘기로 불안 키우지 않기"
+        },
+        "date": {
+          "opener": "환율이 요즘 올랐다던데, 해외여행 좋아하세요?",
+          "follow": "가 보고 싶은 나라 있으세요?",
+          "caution": "재테크 캐묻지 않기"
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Exchange_rates_sign.jpg/1280px-Exchange_rates_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Dvortygirl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exchange_rates_sign.jpg"
+      }
+    },
+    {
+      "id": "t8",
+      "cat": "일상",
+      "subtopic": "잠·수면",
+      "label": "수요일",
+      "color": "#5D4037",
+      "title": "한 주 중간 수요일 밤엔 몇 시쯤 주무세요?",
+      "desc": "연말 모임이 늘면서 늦게 자는 날도 많아져요.",
+      "reason": "일주일 한가운데 피로가 쌓이기 쉬운 수요일이에요.",
+      "questions": [
+        "잠들기 전에 꼭 하는 게 있으세요?",
+        "주중에 제일 피곤한 요일은 언제예요?",
+        "겨울엔 이불 어떻게 덮으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "수요일이라 좀 피곤하지 않으세요? 어제 몇 시에 주무셨어요?",
+          "follow": "저녁엔 어떻게 푸세요?",
+          "caution": "피곤하다고 업무 불평 길게 하지 않기"
+        },
+        "friend": {
+          "opener": "어제 몇 시에 잤어? 나 요즘 자꾸 늦게 자",
+          "follow": "자기 전에 뭐 해?",
+          "caution": "충고처럼 들리지 않게 하기"
+        },
+        "date": {
+          "opener": "평소에 몇 시쯤 주무세요?",
+          "follow": "주말엔 늦잠 자는 편이세요?",
+          "caution": "사생활 캐묻지 않기"
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/The_use_of_Nightstand.jpg/1280px-The_use_of_Nightstand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Brad Coy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_use_of_Nightstand.jpg"
+      }
+    },
+    {
+      "id": "t7",
+      "cat": "여행",
+      "subtopic": "숙소",
+      "label": "숙소",
+      "color": "#4527A0",
+      "title": "연말에 하루 묵는다면 호텔이랑 펜션 중 어디예요?",
+      "desc": "강원 산지엔 눈이 많이 와서 설경 보러 가는 분도 있어요.",
+      "reason": "크리스마스까지 열흘이 채 안 남았어요.",
+      "questions": [
+        "숙소에서 제일 중요한 게 뭐예요?",
+        "겨울에 가 보고 싶은 곳 있으세요?",
+        "기억에 남는 숙소 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "연말에 어디 다녀오실 계획 있으세요?",
+          "follow": "숙소는 보통 어떻게 고르세요?",
+          "caution": "휴가 일정 캐묻지 않기"
+        },
+        "friend": {
+          "opener": "연말에 하루 어디 묵고 올까? 호텔이 좋아, 펜션이 좋아?",
+          "follow": "눈 오는 곳으로 가볼까?",
+          "caution": "예산 갈등 만들지 않기"
+        },
+        "date": {
+          "opener": "여행 갈 때 숙소 어떤 스타일 좋아하세요?",
+          "follow": "가 보고 싶은 겨울 여행지 있으세요?",
+          "caution": "같이 가자는 말은 서두르지 않기"
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Modern_bedroom_design_in_a_stylish_hotel_room_featuring_geometric_patterns_and_soft_linens.jpg/1280px-Modern_bedroom_design_in_a_stylish_hotel_room_featuring_geometric_patterns_and_soft_linens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Modern_bedroom_design_in_a_stylish_hotel_room_featuring_geometric_patterns_and_soft_linens.jpg"
+      }
+    },
+    {
+      "id": "t6",
+      "cat": "날씨",
+      "subtopic": "일교차",
+      "label": "4도",
+      "color": "#37474F",
+      "title": "서울 아침 4°에 낮 6°인데, 오늘 뭐 입고 나오셨어요?",
+      "desc": "최고와 최저가 2도 차이라 하루 종일 쌀쌀해요.",
+      "reason": "기온이 종일 4~6°에 머무는 수요일이에요.",
+      "questions": [
+        "요즘 제일 많이 입는 겉옷은 뭐예요?",
+        "패딩이랑 코트 중에 뭐 입으세요?",
+        "추울 때 꼭 챙기는 아이템 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 종일 4~6°라는데 따뜻하게 입고 오셨어요?",
+          "follow": "사무실은 히터 잘 나오나요?",
+          "caution": "옷차림 평가하지 않기"
+        },
+        "friend": {
+          "opener": "오늘 하루 종일 4도래. 뭐 입고 나왔어?",
+          "follow": "난 목도리 챙겼는데, 너는 뭐 필수템 있어?",
+          "caution": "추위 불평만 계속하지 않기"
+        },
+        "date": {
+          "opener": "요즘 추운데 겨울 좋아하세요?",
+          "follow": "겨울에 좋아하는 활동 있으세요?",
+          "caution": "옷차림 칭찬 외 평가 금지"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Plain_at_Auvers_with_rain_clouds_-_Vincent_Van_Gogh_%28unframed%29.jpg/1280px-Plain_at_Auvers_with_rain_clouds_-_Vincent_Van_Gogh_%28unframed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg/1280px-Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg"
+      }
+    },
+    {
+      "id": "t5",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "귤",
+      "color": "#E65100",
+      "title": "한겨울 귤 말고 요즘 제철로 챙기는 게 있으세요?",
+      "desc": "겨울엔 굴, 방어, 꼬막, 호떡 같은 게 눈에 띄어요.",
+      "reason": "서울 최고 6°로 따뜻한 국물이 당기는 날씨예요.",
+      "questions": [
+        "겨울에 꼭 먹는 음식 있으세요?",
+        "길거리 간식 중에 최고는 뭐예요?",
+        "국물 요리는 뭐가 제일 좋아요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "요즘 점심에 굴이나 따뜻한 국물 생각나지 않으세요?",
+          "follow": "근처에 제철 메뉴 잘하는 집 아세요?",
+          "caution": "메뉴 고집 부리지 않기"
+        },
+        "friend": {
+          "opener": "요즘 뭐 제철이지? 굴 먹을 때 됐나?",
+          "follow": "같이 방어나 굴 먹으러 갈래?",
+          "caution": "못 먹는 음식 강요 안 하기"
+        },
+        "date": {
+          "opener": "겨울에 꼭 챙겨 먹는 음식 있으세요?",
+          "follow": "붕어빵이나 호떡 같은 간식도 좋아하세요?",
+          "caution": "식습관 평가하지 않기"
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Busan_20241221_131804.jpg/1280px-Busan_20241221_131804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Ka23 13",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_20241221_131804.jpg"
+      }
+    },
+    {
+      "id": "t3",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "오현규",
+      "color": "#B71C1C",
+      "title": "오현규가 2경기 연속 멀티골을 넣었대요",
+      "desc": "교체로 들어가 베식타시가 3-1로 이겼대요.",
+      "reason": "수요일 저녁 해외 축구 하이라이트 챙기기 좋은 시간이에요.",
+      "questions": [
+        "해외 축구 챙겨 보는 편이세요?",
+        "경기 볼 때 누구랑 보는 게 제일 재밌어요?",
+        "응원하는 팀 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오현규 선수가 2경기 연속 멀티골 넣었대요. 보셨어요?",
+          "follow": "교체로 들어가서 넣었고 팀도 3-1로 이겼대요.",
+          "caution": "선수 개인 평가는 피하기"
+        },
+        "friend": {
+          "opener": "오현규 2경기 연속 멀티골 넣었대, 봤어?",
+          "follow": "교체로 들어가서 넣었대. 너는 요즘 경기 챙겨 봐?",
+          "caution": "응원팀 놀리지 않기"
+        },
+        "date": {
+          "opener": "오현규 선수가 2경기 연속 멀티골 넣었대요. 축구 좋아하세요?",
+          "follow": "경기 보러 가 본 적 있으세요?",
+          "caution": "축구 지식 늘어놓지 않기"
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Be%C5%9Fikta%C5%9F_footballteam_photo_%28November_2017%29.jpg/1280px-Be%C5%9Fikta%C5%9F_footballteam_photo_%28November_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+  ]
+}
