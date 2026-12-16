@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-17",
+  "dateLabel": "12월 17일 목요일",
+  "generatedAt": "2026-12-16T19:50:23.830Z",
+  "topics": [
+    {
+      "id": "avengers-doomsday",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "둠스데이",
+      "color": "#1F3A68",
+      "title": "'어벤져스: 둠스데이'가 7년 만에 개봉했대요",
+      "desc": "개봉 당일 예매율이 77.6%였대요.",
+      "reason": "목요일 저녁 퇴근 뒤 영화관에 들르기 좋은 날씨가 아니라 더 화제예요.",
+      "questions": [
+        "마블 영화 중 제일 좋아하는 작품이 뭐예요?",
+        "극장에서 본 영화 중 기억에 남는 건 뭐예요?",
+        "시리즈 영화는 몰아서 보세요, 개봉 때 보세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "어벤져스 신작 개봉했대요. 보러 가실 계획 있으세요?",
+          "follow": "예매율이 첫날 77.6%였다네요. 마블 영화 중에 뭐 제일 좋아하세요?",
+          "caution": "스포일러는 절대 금지예요."
+        },
+        "friend": {
+          "opener": "어벤져스 새로 나왔대, 봤어?",
+          "follow": "7년 만에 돌아왔다던데 같이 볼래?",
+          "caution": "결말 얘기는 보고 나서 하자."
+        },
+        "date": {
+          "opener": "요즘 영화 보러 자주 가세요? 어벤져스가 개봉했대요.",
+          "follow": "마블 시리즈 중에 좋아하는 캐릭터가 있어요?",
+          "caution": "호불호 갈린다고 영화 취향을 평가하지 마세요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1003596"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "hynix-stock",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "주식",
+      "color": "#B71C1C",
+      "title": "SK하이닉스가 화요일에 3.0% 내렸다던데요",
+      "desc": "코스피도 2.4% 내려 5,010에 마감했어요.",
+      "reason": "이번 주 중반에 큰 변동이 나와 점심 화제가 되기 좋아요.",
+      "questions": [
+        "요즘 주식 얘기 많이 들으세요?",
+        "투자 시작하게 된 계기가 있으세요?",
+        "주식 앱은 하루에 몇 번 열어보세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "화요일에 코스피가 2.4% 내렸다던데, 들으셨어요?",
+          "follow": "SK하이닉스도 3.0% 내렸대요.",
+          "caution": "종목 추천이나 전망은 하지 마세요."
+        },
+        "friend": {
+          "opener": "코스피 화요일에 2.4% 내렸다던데, 너 주식 해?",
+          "follow": "하이닉스도 3.0% 내렸대.",
+          "caution": "손익 캐묻지 말기."
+        },
+        "date": {
+          "opener": "재테크 관심 있으세요?",
+          "follow": "요즘 저축이나 투자 어떻게 하세요?",
+          "caution": "수익률이나 자산 규모는 묻지 마세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Austrian_stock_market_index.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg/1280px-Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "​中華民國總統府",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg"
+      }
+    },
+    {
+      "id": "year-end-trip",
+      "cat": "여행",
+      "subtopic": "당일치기",
+      "label": "당일치기",
+      "color": "#00695C",
+      "title": "연말에 당일치기로 다녀오기 좋은 곳 어디일까요?",
+      "desc": "강원 산간에는 이번 주 내내 눈이 반복된대요.",
+      "reason": "크리스마스를 일주일 앞두고 주말 계획이 슬슬 잡혀요.",
+      "questions": [
+        "겨울에 당일치기로 가본 곳 중 어디가 좋았어요?",
+        "눈 구경하러 간다면 어디로 가고 싶어요?",
+        "여행 가면 먹는 게 먼저예요, 구경이 먼저예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "연말에 당일치기라도 어디 다녀오실 계획 있으세요?",
+          "follow": "강원 쪽은 눈이 많이 온다던데 가보셨어요?",
+          "caution": "휴가 일정 캐묻지 마세요."
+        },
+        "friend": {
+          "opener": "연말에 당일치기 어디 갈까?",
+          "follow": "눈 오는 데 갈래, 따뜻한 데 갈래?",
+          "caution": "길 미끄러우니 운전 조심."
+        },
+        "date": {
+          "opener": "겨울에 여행 가보신 곳 중에 어디가 제일 좋았어요?",
+          "follow": "당일치기가 편해요, 1박이 좋아요?",
+          "caution": "숙박 얘기는 조심스럽게."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Seorak-myeon%2C_Gapyeong-gun%2C_Gyeonggi-do%2C_Korea_2022-12-15_snowy_day_%2852564339097%29.jpg/1280px-Seorak-myeon%2C_Gapyeong-gun%2C_Gyeonggi-do%2C_Korea_2022-12-15_snowy_day_%2852564339097%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "santafe-new",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "싼타페",
+      "color": "#2C3E50",
+      "title": "현대차 '더 뉴 싼타페'가 처음 공개됐대요",
+      "desc": "하이브리드 242마력, 복합연비 15.6㎞/ℓ래요.",
+      "reason": "비 오는 출근길에 차 얘기가 나올 만한 날이에요.",
+      "questions": [
+        "다음 차를 산다면 어떤 차종을 보고 싶으세요?",
+        "차 고를 때 연비랑 디자인 중에 뭐가 더 중요하세요?",
+        "운전하면서 제일 불편했던 날씨가 언제예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "현대차 싼타페 새로 공개했대요. 보셨어요?",
+          "follow": "연비가 15.6㎞/ℓ래요. 차 바꿀 생각 있으세요?",
+          "caution": "가격이나 브랜드 비교는 논쟁으로 번지기 쉬워요."
+        },
+        "friend": {
+          "opener": "싼타페 새로 나왔대, 봤어?",
+          "follow": "하이브리드가 242마력이래. 신기하지 않아?",
+          "caution": "차 자랑하듯 말하지 말기."
+        },
+        "date": {
+          "opener": "운전 자주 하세요? 싼타페 새로 나왔대요.",
+          "follow": "드라이브 가고 싶은 곳 있으세요?",
+          "caution": "차 가격이나 소유 여부는 묻지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2024_Hyundai_Santa_Fe_%28MX5%29_IMG_5295.jpg/1280px-2024_Hyundai_Santa_Fe_%28MX5%29_IMG_5295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_(MX5)_IMG_5295.jpg"
+      }
+    },
+    {
+      "id": "panda-china",
+      "cat": "일상",
+      "subtopic": "동물",
+      "label": "판다",
+      "color": "#37474F",
+      "title": "루이바오·후이바오가 중국 쓰촨에 도착했대요",
+      "desc": "몐양 기지에서 최소 30일간 검역을 받는대요.",
+      "reason": "흐리고 이슬비 오는 날, 푸바오 가족 소식에 아쉬운 마음이 이어져요.",
+      "questions": [
+        "동물원 가면 제일 먼저 보러 가는 동물이 뭐예요?",
+        "판다 영상 보면 어떤 장면이 제일 기억에 남아요?",
+        "어릴 때 가장 좋아했던 동물은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "루이바오, 후이바오가 중국에 도착했대요. 소식 들으셨어요?",
+          "follow": "3000명이 배웅했다던데 대단하네요.",
+          "caution": "동물 보호 논쟁은 피하세요."
+        },
+        "friend": {
+          "opener": "루이·후이바오 중국 갔대, 알아?",
+          "follow": "에버랜드에서 1258일 지냈대. 다시 보고 싶다.",
+          "caution": "너무 감상적으로 가진 말기."
+        },
+        "date": {
+          "opener": "동물 좋아하세요? 판다 쌍둥이가 중국으로 떠났대요.",
+          "follow": "동물원 가본 적 있어요?",
+          "caution": "반려동물 유무를 캐묻지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Giant_Panda_Eating.jpg/1280px-Giant_Panda_Eating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Chen Wu from Shanghai, China",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Panda_Eating.jpg"
+      }
+    },
+    {
+      "id": "minke-whale",
+      "cat": "음식",
+      "subtopic": "맛집",
+      "label": "밍크고래",
+      "color": "#0D47A1",
+      "title": "7.5m 밍크고래가 1억 1천만 원에 낙찰됐대요",
+      "desc": "인천 앞바다 그물에 걸려 포항 구룡포에서 위판됐대요.",
+      "reason": "차가운 겨울 바다 소식이 이슬비 오는 날과 어울려요.",
+      "questions": [
+        "겨울 바다 하면 떠오르는 음식이 뭐예요?",
+        "횟집 가면 꼭 시키는 메뉴가 있으세요?",
+        "바다에서 본 가장 신기한 동물은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "밍크고래가 그물에 걸렸대요. 1억 1천만 원에 팔렸다네요.",
+          "follow": "바다의 로또라고 부른대요. 들어보셨어요?",
+          "caution": "고래 보호 논쟁으로 번지지 않게 하세요."
+        },
+        "friend": {
+          "opener": "밍크고래가 잡혔는데 1억 1천만 원에 팔렸대.",
+          "follow": "7.5m나 된대. 상상이 돼?",
+          "caution": "고래고기 얘기는 호불호가 갈려."
+        },
+        "date": {
+          "opener": "겨울 바다 좋아하세요? 밍크고래 소식 들었어요?",
+          "follow": "바다 여행 가본 곳 중 어디가 좋았어요?",
+          "caution": "음식 호불호를 단정하지 마세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Minke_Whale_on_its_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "gongyu-fatigue",
+      "cat": "건강",
+      "subtopic": "컨디션·피로",
+      "label": "피로",
+      "color": "#6A1B9A",
+      "title": "생체리듬이 무너지면 당뇨 위험이 1.54배래요",
+      "desc": "단 음식을 안 먹어도 해당된다는 연구예요.",
+      "reason": "연말 모임이 늘어 잠드는 시간이 흐트러지는 때예요.",
+      "questions": [
+        "연말 모임 많을 때 몇 시에 주무세요?",
+        "피곤할 때 제일 먼저 챙기는 게 뭐예요?",
+        "아침에 일어나는 시간 일정하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "생체리듬이 깨지면 당뇨 위험이 1.54배래요.",
+          "follow": "요즘 몇 시쯤 주무세요?",
+          "caution": "건강 상태를 캐묻지 마세요."
+        },
+        "friend": {
+          "opener": "생체리듬 무너지면 당뇨 위험이 높아진대.",
+          "follow": "너 요즘 몇 시에 자?",
+          "caution": "잔소리처럼 들리지 않게."
+        },
+        "date": {
+          "opener": "평소 몇 시쯤 주무세요?",
+          "follow": "주말엔 늦잠 자는 편이에요?",
+          "caution": "건강 문제를 깊게 묻지 마세요."
+        }
+      },
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sony_IFC-C10W_Dream_Machine%2C_alarm_clock_radio_%281980s%29%2C_after_extensive_photo_retouche%2C_without_background%2C_V2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Sony IFC-C10W.jpg : Lettherebelaserlight derivativ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_IFC-C10W_Dream_Machine,_alarm_clock_radio_(1980s),_after_extensive_photo_retouche,_without_background,_V2.jpg"
+      }
+    },
+    {
+      "id": "winter-drizzle",
+      "cat": "날씨",
+      "subtopic": "비·장마",
+      "label": "겨울비",
+      "color": "#546E7A",
+      "title": "3°에 겨울비가 내리는 목요일, 출근길 어떠셨어요?",
+      "desc": "서울 최고 5°, 강수확률은 100%예요.",
+      "reason": "강원 산간엔 눈이 오는데 서울은 비로 내리는 날이에요.",
+      "questions": [
+        "겨울비 오는 날엔 어떤 노래 들으세요?",
+        "비 오는 날 퇴근하고 제일 먼저 하는 일이 뭐예요?",
+        "눈 대신 비가 오면 아쉬우세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 겨울비라 길이 많이 미끄럽더라고요.",
+          "follow": "출근하는 데 얼마나 걸리셨어요?",
+          "caution": "날씨 불평만 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "오늘 비 오는데 춥지 않아?",
+          "follow": "이런 날엔 뭐 먹고 싶어?",
+          "caution": "약속 취소 핑계로 쓰지 말기."
+        },
+        "date": {
+          "opener": "오늘 비 오는데 출근길 괜찮으셨어요?",
+          "follow": "비 오는 날 좋아하는 카페 있어요?",
+          "caution": "날씨 때문에 기분 정하지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg/1280px-Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Sergiy Galyonkin from Raleigh, USA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Seoul_-_Flickr_-_Sergiy_Galyonkin.jpg"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg/1280px-Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+  ]
+}
