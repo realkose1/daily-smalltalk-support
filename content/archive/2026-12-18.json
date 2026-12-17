@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-18",
+  "dateLabel": "12월 18일 금요일",
+  "generatedAt": "2026-12-17T19:50:12.664Z",
+  "topics": [
+    {
+      "id": "t1",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "주방가전",
+      "color": "#1F4E79",
+      "title": "삼성전자가 북미 특화 주방가전을 공개했대요",
+      "desc": "CES 2027을 앞두고 AI·편의기능을 강화한 제품이래요.",
+      "reason": "연말 대청소 때 주방 바꿀 생각이 드는 시기예요.",
+      "questions": [
+        "주방가전 중에 하나만 바꾼다면 뭘 바꾸고 싶으세요?",
+        "집에서 제일 오래 쓰는 가전은 뭐예요?",
+        "AI 기능 달린 가전, 실제로 쓸 것 같으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "삼성전자가 CES 앞두고 주방가전 대거 공개했대요. 보셨어요?",
+          "follow": "북미 시장에 맞춘 제품이라는데, 우리 집에도 AI 기능 있으면 쓸까요?",
+          "caution": "회사 주가나 실적 전망 얘기로 번지지 않게 해요."
+        },
+        "friend": {
+          "opener": "삼성이 CES 앞두고 주방가전 새로 냈대. 봤어?",
+          "follow": "AI 기능 들어간 거라는데, 너라면 어떤 거 써보고 싶어?",
+          "caution": "브랜드 비교로 편 가르지 않기."
+        },
+        "date": {
+          "opener": "삼성전자가 새 주방가전을 공개했대요. 요리 자주 하세요?",
+          "follow": "집에서 해 먹는 음식 중에 제일 자신 있는 건 뭐예요?",
+          "caution": "가격이나 소득 얘기는 꺼내지 않아요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Samsung_French_Door_Refrigerator_with_Food_Showcase_Design_%2816676046120%29.jpg/1280px-Samsung_French_Door_Refrigerator_with_Food_Showcase_Design_%2816676046120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Maurizio Pesce from Milan, Italia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samsung_French_Door_Refrigerator_with_Food_Showcase_Design_(16676046120).jpg"
+      }
+    },
+    {
+      "id": "t8",
+      "cat": "관계",
+      "subtopic": "친구",
+      "label": "송년회",
+      "color": "#6A4C93",
+      "title": "올해 송년회, 어떤 모임이 제일 기다려지세요?",
+      "desc": "크리스마스까지 일주일도 안 남았어요.",
+      "reason": "12월 18일이라 연말 약속이 한창 잡히는 때예요.",
+      "questions": [
+        "올해 송년회에서 꼭 하고 싶은 게 있어요?",
+        "연말에 오랜만에 만나고 싶은 사람 있으세요?",
+        "송년회 장소는 어떤 데가 좋아요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "올해 송년회 일정 잡혔어요?",
+          "follow": "예전에 갔던 회식 중에 괜찮았던 곳 있어요?",
+          "caution": "술 강요나 사생활 질문은 피해요."
+        },
+        "friend": {
+          "opener": "올해 송년회 약속 몇 개 잡혔어?",
+          "follow": "우리도 연말에 한번 모일까?",
+          "caution": "약속 취소 불평은 줄여."
+        },
+        "date": {
+          "opener": "연말 모임 일정 많으세요?",
+          "follow": "올해 가장 기억에 남는 일이 뭐예요?",
+          "caution": "전 애인 얘기는 꺼내지 않아요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg/1280px-DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg"
+      }
+    },
+    {
+      "id": "t2",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "둠스데이",
+      "color": "#5B2C83",
+      "title": "'어벤져스: 둠스데이'가 개봉 이틀째 100만을 넘었대요",
+      "desc": "7년 만의 귀환인데 평가는 엇갈린다고 해요.",
+      "reason": "금요일 퇴근 후 주말 영화 보기 전에 얘기 나누기 좋아요.",
+      "questions": [
+        "마블 영화 중에 제일 좋아하는 편은 뭐예요?",
+        "이번 주말에 극장 가실 계획 있어요?",
+        "시리즈를 처음부터 다 보신 편이에요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "어벤져스 신작 개봉 이틀 만에 100만 넘었대요.",
+          "follow": "평가는 엇갈린다던데, 주말에 보러 가실 거예요?",
+          "caution": "스포일러는 조심해요."
+        },
+        "friend": {
+          "opener": "어벤져스 둠스데이 벌써 100만 넘었대. 봤어?",
+          "follow": "평가가 갈린다던데 보고 나면 얘기해 줘.",
+          "caution": "결말 스포 금지."
+        },
+        "date": {
+          "opener": "어벤져스 신작 나왔던데, 마블 좋아하세요?",
+          "follow": "최근에 극장에서 본 영화 중에 기억나는 거 있으세요?",
+          "caution": "취향을 평가하듯 말하지 않아요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1003596"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "t5",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "비트코인",
+      "color": "#C77700",
+      "title": "비트코인이 어제 4.2% 올랐다던데, 투자 하세요?",
+      "desc": "종가 4만 5,858달러로 큰 변동이었어요.",
+      "reason": "연말 정산 시즌이라 자산 얘기가 자주 나와요.",
+      "questions": [
+        "요즘 재테크 하시는 게 있으세요?",
+        "연말에 돈 관리 어떻게 하세요?",
+        "가상자산 얘기 주변에서 자주 들리세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "비트코인이 어제 4.2% 올랐다던데 들으셨어요?",
+          "follow": "요즘 재테크 뭐 하시는지 궁금해요.",
+          "caution": "추천이나 전망 얘기는 하지 않아요."
+        },
+        "friend": {
+          "opener": "비트코인 어제 4.2% 올랐대. 봤어?",
+          "follow": "넌 요즘 투자 뭐 해?",
+          "caution": "수익 자랑·손실 캐묻기 금지."
+        },
+        "date": {
+          "opener": "요즘 재테크 관심 있으세요?",
+          "follow": "저축이나 투자 중에 하고 계신 거 있으세요?",
+          "caution": "자산 규모는 묻지 않아요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/2014_Pure_Gold_Physical_Bitcoin_China_Mint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "t4",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "이강인",
+      "color": "#B22222",
+      "title": "이강인이 아틀레티코 이적 후 첫 멀티 도움을 했대요",
+      "desc": "국왕컵 16강행을 이끌었어요.",
+      "reason": "주말 앞 금요일이라 경기 얘기 꺼내기 편해요.",
+      "questions": [
+        "축구 경기는 주로 어디서 보세요?",
+        "최근에 본 경기 중 기억나는 장면 있어요?",
+        "해외 축구 챙겨 보는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "이강인이 아틀레티코 이적 후 첫 멀티 도움 했대요.",
+          "follow": "국왕컵 16강 가는 데 큰 역할 했다던데요.",
+          "caution": "응원팀 얘기로 언쟁하지 않아요."
+        },
+        "friend": {
+          "opener": "강인이 멀티 도움 했다던데 봤어?",
+          "follow": "국왕컵 16강도 갔대. 어땠어?",
+          "caution": "선수 평가는 줄이기."
+        },
+        "date": {
+          "opener": "이강인 선수가 멀티 도움 했다던데, 축구 좋아하세요?",
+          "follow": "경기 보러 가 본 적 있으세요?",
+          "caution": "축구 모르는 분께 전문용어는 줄여요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/1280px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_78_%28Lee_Kang-in%29.jpg/1280px-FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_78_%28Lee_Kang-in%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Werner100359",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_78_(Lee_Kang-in).jpg"
+      }
+    },
+    {
+      "id": "t6",
+      "cat": "날씨",
+      "subtopic": "추위",
+      "label": "0도",
+      "color": "#2A6F97",
+      "title": "서울이 0°에 맑은데, 오늘 패딩 입고 나오셨어요?",
+      "desc": "최저 -3°에서 최고 4°까지 올라가요.",
+      "reason": "강수확률 0%의 맑은 한겨울 금요일이에요.",
+      "questions": [
+        "한겨울 출근길 필수템이 뭐예요?",
+        "추운 날 아침엔 뭐 드세요?",
+        "겨울에 제일 좋아하는 점이 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 아침 0°였는데 출근길 어떠셨어요?",
+          "follow": "점심엔 4°까지 오른대요. 따뜻한 거 드실래요?",
+          "caution": "날씨 불평만 길게 하지 않아요."
+        },
+        "friend": {
+          "opener": "오늘 0도에 맑던데 뭐 입고 나왔어?",
+          "follow": "겨울 필수템 뭐 있어?",
+          "caution": "옷차림 품평은 금지."
+        },
+        "date": {
+          "opener": "오늘 꽤 춥고 맑아요. 겨울 좋아하세요?",
+          "follow": "겨울에 꼭 하는 활동 있으세요?",
+          "caution": "추위 불평만 하지 않아요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/%28Barcelona%29_Three_Studies_of_Clouds_and_Rain_over_the_Sea_and_Coast_D25241_-_William_Turner_in_Tate_Britain.jpg/1280px-%28Barcelona%29_Three_Studies_of_Clouds_and_Rain_over_the_Sea_and_Coast_D25241_-_William_Turner_in_Tate_Britain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rain_Clouds_at_Itigi%2C_Singida-Tanzania.jpg/1280px-Rain_Clouds_at_Itigi%2C_Singida-Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Charstone Simon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rain_Clouds_at_Itigi,_Singida-Tanzania.jpg"
+      }
+    },
+    {
+      "id": "t3",
+      "cat": "일상",
+      "subtopic": "해외소식",
+      "label": "엔비디아칩",
+      "color": "#2E4A62",
+      "title": "미국에서 트럭째 털린 2억 달러 엔비디아 칩을 회수했대요",
+      "desc": "고속도로에서 되찾았다고 해요.",
+      "reason": "연말 택배·배송이 몰리는 시기라 와닿는 소식이에요.",
+      "questions": [
+        "택배 사고 겪어 본 적 있으세요?",
+        "연말 택배 제일 많이 시키는 건 뭐예요?",
+        "영화 같은 일이라고 느끼신 뉴스 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "미국에서 엔비디아 칩 실은 트럭이 털렸다가 회수됐대요.",
+          "follow": "2억 달러어치라는데 규모가 어마어마하네요.",
+          "caution": "관련 주가 얘기로 흐르지 않게 해요."
+        },
+        "friend": {
+          "opener": "미국에서 엔비디아 칩 트럭째 털렸대. 들었어?",
+          "follow": "고속도로에서 찾았다는데 영화 같지 않아?",
+          "caution": "사건 추측은 하지 않기."
+        },
+        "date": {
+          "opener": "미국에서 칩 실은 트럭이 털렸다가 찾았대요.",
+          "follow": "택배 잃어버린 적 있으세요?",
+          "caution": "범죄 얘기를 길게 끌지 않아요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Nvidiaheadquarters.jpg/1280px-Nvidiaheadquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Coolcaesar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nvidiaheadquarters.jpg"
+      }
+    },
+    {
+      "id": "t7",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "군고구마",
+      "color": "#A0522D",
+      "title": "한겨울 길거리 간식, 군고구마랑 호떡 중 뭐 고르세요?",
+      "desc": "서울 낮 최고가 4°라 따끈한 간식이 생각나요.",
+      "reason": "송년회 시즌이라 퇴근길 간식 얘기가 늘어요.",
+      "questions": [
+        "겨울 길거리 간식 중 최애가 뭐예요?",
+        "어릴 때 먹던 겨울 간식 기억나세요?",
+        "집에서 해 먹는 겨울 간식 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "요즘 같은 날씨엔 군고구마 생각나지 않으세요?",
+          "follow": "점심 후에 간식 드시는 거 있어요?",
+          "caution": "다이어트 얘기는 피해요."
+        },
+        "friend": {
+          "opener": "요즘 추워서 군고구마 땡기지 않아?",
+          "follow": "호떡이랑 붕어빵 중에는 뭐야?",
+          "caution": "취향 비난 금지."
+        },
+        "date": {
+          "opener": "겨울 간식 중에 좋아하는 거 있으세요?",
+          "follow": "같이 먹는다면 뭐가 좋을까요?",
+          "caution": "음식 가리는 걸 지적하지 않아요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sweet_Potatoes_in_Qingdao.jpg/1280px-Sweet_Potatoes_in_Qingdao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/9/97/Hotteok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Korea.net / Korean Culture and Information Service",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotteok.jpg"
+      }
+    }
+  ]
+}
