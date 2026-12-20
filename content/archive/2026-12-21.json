@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-21",
+  "dateLabel": "12월 21일 월요일",
+  "generatedAt": "2026-12-20T19:50:12.838Z",
+  "topics": [
+    {
+      "id": "samsung-combo",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "세탁건조기",
+      "color": "#1E5AA8",
+      "title": "삼성이 울·등산복도 되는 세탁건조기를 공개했대요",
+      "desc": "세탁하면서 발수 성능도 되살리는 스페셜 케어래요.",
+      "reason": "영하의 겨울엔 빨래 말리기가 일이라 눈길이 가요.",
+      "questions": [
+        "세탁건조기 쓰고 계세요?",
+        "겨울에 빨래는 어디에 말리세요?",
+        "등산복 빨래는 어떻게 하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "삼성이 CES에서 비스포크 AI 콤보 새 모델을 공개했대요. 보셨어요?",
+          "follow": "울이랑 등산복까지 집에서 된다던데 신기하더라고요.",
+          "caution": "제품 우열 비교는 피하세요."
+        },
+        "friend": {
+          "opener": "삼성 세탁건조기 신형 나왔대. 울도 빨 수 있대.",
+          "follow": "발수 성능도 되살린대. 너 건조기 써?",
+          "caution": "가격 단정은 하지 마."
+        },
+        "date": {
+          "opener": "요즘 집안일 중에 제일 귀찮은 게 뭐예요?",
+          "follow": "세탁건조기 얘기로 넘어가 보세요.",
+          "caution": "살림 수준 평가는 피하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Condominium_laundry_room_in_Gothenburg_Sweden_2025.jpg/1280px-Condominium_laundry_room_in_Gothenburg_Sweden_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "R. Henrik Nilsson",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Condominium_laundry_room_in_Gothenburg_Sweden_2025.jpg"
+      }
+    },
+    {
+      "id": "morning-cold-routine",
+      "cat": "일상",
+      "subtopic": "아침루틴",
+      "label": "아침",
+      "color": "#4A5568",
+      "title": "-4도 월요일 아침, 이불 밖으로 어떻게 나오세요?",
+      "desc": "오늘 서울은 최저 -5°에 맑아요.",
+      "reason": "주말이 끝난 월요일이고 해는 아침부터 떠요.",
+      "questions": [
+        "아침에 제일 먼저 하는 일이 뭐예요?",
+        "따뜻한 음료는 뭐 드세요?",
+        "알람은 몇 번 끄세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 -4도던데 아침에 일어나기 힘들지 않으셨어요?",
+          "follow": "출근 전에 꼭 하는 루틴을 물어보세요.",
+          "caution": "월요병 푸념만 늘어놓지 마세요."
+        },
+        "friend": {
+          "opener": "오늘 -4도야. 이불 밖으로 어떻게 나왔어?",
+          "follow": "아침에 뭐부터 하는지 물어봐.",
+          "caution": "늦잠 놀리지 마."
+        },
+        "date": {
+          "opener": "아침형이세요, 저녁형이세요?",
+          "follow": "쉬는 날 아침을 어떻게 보내는지 물어보세요.",
+          "caution": "생활 패턴 단정은 피하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hot_Coffee_on_a_rainy_day_-_Flickr_-_DeaPeaJay.jpg/1280px-Hot_Coffee_on_a_rainy_day_-_Flickr_-_DeaPeaJay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "David Joyce from Gray, TN, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_Coffee_on_a_rainy_day_-_Flickr_-_DeaPeaJay.jpg"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Blue%2C_pink%2C_white%2C_purple_crochet_blanket_2.jpg/1280px-Blue%2C_pink%2C_white%2C_purple_crochet_blanket_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "hyeongyu-awards",
+      "cat": "문화",
+      "subtopic": "예능",
+      "label": "핑계고",
+      "color": "#7B3FA0",
+      "title": "이동욱이 핑계고 4회 연속 수상했대요",
+      "desc": "트로피만 무려 7개라는 기록이래요.",
+      "reason": "월요일 아침, 지난 시상식 이야기가 한창이에요.",
+      "questions": [
+        "핑계고에서 제일 좋아하는 회차 있으세요?",
+        "유튜브 예능은 주로 언제 보세요?",
+        "시상식 중에 기억에 남는 장면 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "핑계고 시상식에서 이동욱이 4회 연속 받았대요. 보셨어요?",
+          "follow": "트로피가 7개나 된대요. 유튜브 예능도 시상식이 있다는 게 신기하더라고요.",
+          "caution": "출연자 평가나 품평은 피하세요."
+        },
+        "friend": {
+          "opener": "야, 핑계고 시상식 봤어? 이동욱이 4연속 수상이래.",
+          "follow": "트로피만 7개래. 너 핑계고 즐겨 봐?",
+          "caution": "특정 출연자 험담은 하지 마."
+        },
+        "date": {
+          "opener": "요즘 유튜브 예능 보세요? 핑계고 시상식 얘기가 많더라고요.",
+          "follow": "즐겨 보는 채널이 있는지 물어보세요.",
+          "caution": "출연자 사생활 이야기는 피하세요."
+        }
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/2n8dBK8wyGYN3Wf124ojxHHCkHF.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/215199"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "dongji-eve",
+      "cat": "시즌",
+      "subtopic": "연말연시",
+      "label": "성탄절",
+      "color": "#B83232",
+      "title": "사흘 뒤 크리스마스 이브인데, 계획 있으세요?",
+      "desc": "내일 동지가 지나면 이브가 바로 이어져요.",
+      "reason": "월요일이라 연말 약속이 슬슬 잡히는 주예요.",
+      "questions": [
+        "크리스마스에 꼭 하는 일 있으세요?",
+        "올해 받고 싶은 선물이 뭐예요?",
+        "이브엔 보통 뭐 드세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "이번 주 목요일이 크리스마스 이브네요. 계획 있으세요?",
+          "follow": "연휴에 쉬시는지 물어보세요.",
+          "caution": "약속 없다고 놀리지 마세요."
+        },
+        "friend": {
+          "opener": "크리스마스 이브 뭐 해? 우리 보자.",
+          "follow": "케이크 뭐 먹을지 정해 보자.",
+          "caution": "연인 유무 캐묻지 마."
+        },
+        "date": {
+          "opener": "크리스마스 이브에 보통 뭐 하세요?",
+          "follow": "좋아하는 캐럴이나 영화를 물어보세요.",
+          "caution": "이브 약속을 바로 제안하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Christmas_tree_lights_under_long_exposure.jpg/1280px-Christmas_tree_lights_under_long_exposure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/1/11/Christmas_Tree_Lights_%285325889736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Šarūnas Burdulis from USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_Lights_(5325889736).jpg"
+      }
+    },
+    {
+      "id": "exchange-rate",
+      "cat": "경제",
+      "subtopic": "환율",
+      "label": "환율",
+      "color": "#2F6F4F",
+      "title": "원/달러 환율이 오늘 0.4% 올랐다던데, 체감되세요?",
+      "desc": "1,344원이 됐고 원화 약세래요.",
+      "reason": "연말 해외여행이나 직구를 계획하는 분이 많아요.",
+      "questions": [
+        "해외 직구 자주 하세요?",
+        "연말에 해외여행 계획 있으세요?",
+        "환율 때문에 소비가 달라졌어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 환율이 1,344원으로 올랐대요. 체감되세요?",
+          "follow": "직구하시는 거 있는지 물어보세요.",
+          "caution": "전망이나 투자 조언은 피하세요."
+        },
+        "friend": {
+          "opener": "오늘 환율 1,344원이래. 직구 미뤄야겠지?",
+          "follow": "해외여행 계획 있는지 물어봐.",
+          "caution": "투자 권유는 하지 마."
+        },
+        "date": {
+          "opener": "해외여행 좋아하세요? 요즘 환율이 올랐더라고요.",
+          "follow": "가 보고 싶은 나라를 물어보세요.",
+          "caution": "재산 얘기는 피하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Travel_bag%2C_Portugal_-_2010-09-04.jpg/1280px-Travel_bag%2C_Portugal_-_2010-09-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "dirk.olbertz",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Travel_bag,_Portugal_-_2010-09-04.jpg"
+      }
+    },
+    {
+      "id": "mandarin-night",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "귤",
+      "color": "#E07A00",
+      "title": "겨울 귤, 하루에 몇 개까지 까 드세요?",
+      "desc": "귤 먹다 손이 노래졌다는 얘기도 흔해요.",
+      "reason": "영하의 월요일, 난방 켠 방에선 귤이 당겨요.",
+      "questions": [
+        "귤은 어떻게 까 드세요?",
+        "귤 말고 겨울에 꼭 먹는 과일 있으세요?",
+        "귤 맛있게 고르는 팁 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "요즘 귤이 맛있더라고요. 하루에 몇 개 드세요?",
+          "follow": "사무실에 귤 가져오는 분 있나 물어보세요.",
+          "caution": "먹는 양 평가는 피하세요."
+        },
+        "friend": {
+          "opener": "요즘 귤 맛있지 않아? 나 벌써 한 박스 깠어.",
+          "follow": "껍질 안 벗기고 먹는 사람도 있대.",
+          "caution": "취향 강요는 하지 마."
+        },
+        "date": {
+          "opener": "겨울 과일 중에 뭐 좋아하세요?",
+          "follow": "귤 까 먹으며 보내는 겨울 추억을 물어보세요.",
+          "caution": "식습관 지적은 피하세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Paul_C%C3%A9zanne_-_Fruit_on_a_Table_%28Fruits_sur_la_table%29_-_BF577_-_Barnes_Foundation.jpg/1280px-Paul_C%C3%A9zanne_-_Fruit_on_a_Table_%28Fruits_sur_la_table%29_-_BF577_-_Barnes_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Fruit_on_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Samgriff",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_on_table.jpg"
+      }
+    },
+    {
+      "id": "winter-snow-gangwon",
+      "cat": "날씨",
+      "subtopic": "추위",
+      "label": "강추위",
+      "color": "#2B6CB0",
+      "title": "서울 체감 -9도 강추위래요",
+      "desc": "강원 산간엔 30㎝ 폭설이 왔대요.",
+      "reason": "오늘 서울은 -4°에서 낮 3°까지 올라요.",
+      "questions": [
+        "추운 날 아침엔 뭐부터 하세요?",
+        "겨울 출근길 필수템이 뭐예요?",
+        "눈 오면 어디 가고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "서울 체감 -9도였다던데 출근길 괜찮으셨어요?",
+          "follow": "강원 산간엔 30㎝ 폭설이래요.",
+          "caution": "날씨 불평만 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "어제 체감 -9도였대. 안 추웠어?",
+          "follow": "강원엔 눈 엄청 왔대. 눈 보러 갈래?",
+          "caution": "무리한 약속은 잡지 마."
+        },
+        "date": {
+          "opener": "요즘 추운데 겨울엔 뭐 하는 걸 좋아하세요?",
+          "follow": "눈 오는 날 가고 싶은 곳을 물어보세요.",
+          "caution": "날씨 푸념만 하지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Snowy_Seoul_Forest.jpg/1280px-Snowy_Seoul_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "CartoonChess",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_Seoul_Forest.jpg"
+      }
+    },
+    {
+      "id": "hamilton-busan",
+      "cat": "문화",
+      "subtopic": "공연·전시",
+      "label": "해밀턴",
+      "color": "#8A2F5B",
+      "title": "뮤지컬 '해밀턴'이 부산에서 한국 초연을 시작했대요",
+      "desc": "랩 배틀처럼, K팝처럼 뮤지컬 문법을 깼다는 평이에요.",
+      "reason": "연말이라 공연 보러 가는 계획이 늘어요.",
+      "questions": [
+        "뮤지컬 좋아하세요?",
+        "연말에 공연 보러 가고 싶은 거 있어요?",
+        "랩이 나오는 뮤지컬 어떠세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "뮤지컬 해밀턴이 부산에서 한국 초연한대요. 들어보셨어요?",
+          "follow": "랩 배틀 같은 문법이라 신기하대요.",
+          "caution": "티켓 가격 얘기는 피하세요."
+        },
+        "friend": {
+          "opener": "해밀턴 한국 초연 시작했대. 봤어?",
+          "follow": "랩 배틀처럼 진행된대. 같이 갈래?",
+          "caution": "취향 강요는 하지 마."
+        },
+        "date": {
+          "opener": "뮤지컬 좋아하세요? 해밀턴 한국 초연이 화제더라고요.",
+          "follow": "가장 인상 깊었던 공연을 물어보세요.",
+          "caution": "티켓 약속은 서두르지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Musical-Theater_an_der_Elbe.jpg/1280px-Musical-Theater_an_der_Elbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Stage_42_June_2026_3.jpg/1280px-Stage_42_June_2026_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Casey \"Poppins\" Nedelka",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stage_42_June_2026_3.jpg"
+      }
+    }
+  ]
+}

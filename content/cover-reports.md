@@ -2,10 +2,11 @@
 
 Readers' "cover doesn't match the topic" reports from the app (last 180 days), one row per reported cover, newest first (max 50). Rewritten by scripts/generate.mjs on every run — don't edit by hand. Every file listed here is blocklisted: the generator never picks it again.
 
-Updated 2026-12-19T19:50:18.612Z. 24 reported cover(s).
+Updated 2026-12-20T19:50:12.838Z. 25 reported cover(s).
 
 | date | topic | file | reporters | notes |
 |---|---|---|---|---|
+| 2026-12-20 | 동지 팥죽, 새알심은 몇 개나 넣어 드세요? | [A bowl of Zenzai in Takamatsu.jpg](https://commons.wikimedia.org/wiki/File:A_bowl_of_Zenzai_in_Takamatsu.jpg) | 1 | — |
 | 2026-12-09 | 쌍둥이 판다 루이·후이바오 환송식이 15일이래요 | [Korea-Yongin-Everland-04.jpg](https://commons.wikimedia.org/wiki/File:Korea-Yongin-Everland-04.jpg) | 1 | — |
 | 2026-12-08 | 카리나의 산타걸 드레스가 17만원에 예약 판매 중이래요 | [Aespa 01.jpg](https://commons.wikimedia.org/wiki/File:Aespa_01.jpg) | 1 | — |
 | 2026-12-05 | 이마트 고래잇 페스타에서 딸기 500g이 8,990원이래요 | [DZ6 1708 Fresh trays of ripe red fruit on display at a bustling night market as ](https://commons.wikimedia.org/wiki/File:DZ6_1708_Fresh_trays_of_ripe_red_fruit_on_display_at_a_bustling_night_market_as_vendors_attend_to_customers.jpg) | 1 | — |
