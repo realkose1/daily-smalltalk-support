@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-22",
+  "dateLabel": "12월 22일 화요일",
+  "generatedAt": "2026-12-21T19:50:19.298Z",
+  "topics": [
+    {
+      "id": "dongji-redbean-porridge",
+      "cat": "시즌",
+      "subtopic": "절기",
+      "label": "동지",
+      "color": "#8B2E2E",
+      "title": "오늘 동지, 1년 중 밤이 가장 길대요",
+      "desc": "서울은 최고 6°, 최저 -3°에 하루 종일 맑아요.",
+      "reason": "오늘이 동지라 저녁 메뉴 고민이 자연스럽게 따라와요.",
+      "special": true,
+      "questions": [
+        "어릴 때 동지에 먹던 팥죽 기억 있으세요?",
+        "팥죽은 단팥 쪽이세요, 짭짤한 쪽이세요?",
+        "긴 밤에는 뭐 하면서 보내고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 동지래요. 점심에 팥죽 드시는 분 계세요?",
+          "follow": "저녁엔 어디 팥죽집이 괜찮은지 같이 찾아볼까요?",
+          "caution": "팥을 싫어하는 사람 취향을 놀리지 않기."
+        },
+        "friend": {
+          "opener": "오늘 동지래. 팥죽 먹을래?",
+          "follow": "어릴 때 집에서 팥죽 끓이던 거 기억나?",
+          "caution": "새알심 개수 같은 걸로 내기하듯 몰아가지 않기."
+        },
+        "date": {
+          "opener": "오늘이 동지라는데, 팥죽 좋아하세요?",
+          "follow": "겨울밤이 긴데 어떤 따뜻한 음식이 생각나세요?",
+          "caution": "음식 취향을 평가하지 않기."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Seoul_Winter_Night_%28192266123%29.jpeg/1280px-Seoul_Winter_Night_%28192266123%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Mathew Schwartz",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul_Winter_Night_(192266123).jpeg"
+      }
+    },
+    {
+      "id": "kia-ces-pbv",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "CES",
+      "color": "#1F3A5F",
+      "title": "기아가 CES에서 PBV·로보틱스 비전을 공개했대요",
+      "desc": "전기차·로보택시·AI차로 완성차 업체들이 CES에 돌아왔대요.",
+      "reason": "연말이라 다음 달 열리는 CES 소식이 하나둘 나오고 있어요.",
+      "questions": [
+        "미래 자동차에 꼭 있었으면 하는 기능 있으세요?",
+        "로보택시가 생기면 타 보실래요?",
+        "차 안에서 가장 하고 싶은 건 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "기아가 CES에서 PBV랑 로보틱스 결합한 비전 공개한대요.",
+          "follow": "완성차 업체들이 CES에 돌아왔다던데 신기하더라고요.",
+          "caution": "특정 회사 주가 전망으로 번지지 않게 하기."
+        },
+        "friend": {
+          "opener": "기아가 CES에서 미래 모빌리티 공개했대, 봤어?",
+          "follow": "로보택시 나오면 타 볼 거야?",
+          "caution": "차 브랜드 우열 논쟁은 피하기."
+        },
+        "date": {
+          "opener": "요즘 자동차가 로봇이랑 합쳐진다는데 신기하죠?",
+          "follow": "미래에 차 안에서 뭘 하고 싶으세요?",
+          "caution": "차 가격이나 연봉 얘기로 흐르지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/KIA_EV9.jpg/1280px-KIA_EV9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kia_EV9_IAA_2023_1X7A0694.jpg/1280px-Kia_EV9_IAA_2023_1X7A0694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kia_EV9_IAA_2023_1X7A0694.jpg"
+      }
+    },
+    {
+      "id": "park-dongwon-doosan",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "박동원",
+      "color": "#1A237E",
+      "title": "박동원이 두산과 4년 최대 50억에 계약했대요",
+      "desc": "LG 팬들에게 삐뚤빼뚤 자필 편지로 작별 인사를 남겼대요.",
+      "reason": "스토브리그가 한창인 연말이에요.",
+      "questions": [
+        "응원하는 야구팀 있으세요?",
+        "FA 소식 챙겨 보세요?",
+        "겨울 야구 비시즌엔 뭐 하세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "박동원이 두산 갔대요. 4년 최대 50억이래요.",
+          "follow": "LG 팬들한테 자필 편지 남긴 것도 화제더라고요.",
+          "caution": "응원팀 놀리기는 피하기."
+        },
+        "friend": {
+          "opener": "박동원 두산 간 거 봤어? 4년 50억이래.",
+          "follow": "편지 쓴 건 봤어?",
+          "caution": "팀 비하 금지."
+        },
+        "date": {
+          "opener": "야구 좋아하세요? 박동원이 두산 갔다던데요.",
+          "follow": "응원하는 팀 있으세요?",
+          "caution": "야구 모르는 상대에게 용어 쏟아내지 않기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/US_Navy_111213-N-YU572-103_Miami_Marlins_catcher_Brett_Hayes_shows_the_son_of_Naval_Aircrewman_1st_Class_Scott_Barrow_how_to_hold_a_baseball_mitt.jpg/1280px-US_Navy_111213-N-YU572-103_Miami_Marlins_catcher_Brett_Hayes_shows_the_son_of_Naval_Aircrewman_1st_Class_Scott_Barrow_how_to_hold_a_baseball_mitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Doosan_Bears_vs_LG_Twins_%282%29.jpg/1280px-Doosan_Bears_vs_LG_Twins_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Christophe95",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doosan_Bears_vs_LG_Twins_(2).jpg"
+      }
+    },
+    {
+      "id": "hyundai-hydrogen-bus",
+      "cat": "여행",
+      "subtopic": "국내여행",
+      "label": "수소버스",
+      "color": "#0B6E6E",
+      "title": "현대차가 수소전기 저상 광역버스를 출시했대요",
+      "desc": "한 번 충전에 1130km를 달린다는 국내 첫 모델이에요.",
+      "reason": "연말이라 먼 길 이동할 일이 많아지는 때예요.",
+      "questions": [
+        "광역버스 타고 멀리 가 본 적 있으세요?",
+        "버스 타고 가기 좋았던 여행지 있어요?",
+        "출퇴근길에 가장 편한 교통수단은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "현대차가 수소전기 저상 광역버스 출시했대요.",
+          "follow": "한 번 충전에 1130km라니 신기하더라고요.",
+          "caution": "회사 주가 얘기로 번지지 않게."
+        },
+        "friend": {
+          "opener": "현대차가 수소 광역버스 냈대, 충전 한 번에 1130km래.",
+          "follow": "너 버스 타고 멀리 가 본 적 있어?",
+          "caution": "정치적 교통 정책 논쟁은 피하기."
+        },
+        "date": {
+          "opener": "수소버스가 나왔다는데, 버스 여행 좋아하세요?",
+          "follow": "기억에 남는 장거리 이동 있으세요?",
+          "caution": "차량 가격 얘기는 피하기."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/20251016_133903_Charging_an_electric_city_bus._Dmowskiego_Street_in_Piotrk%C3%B3w_Trybunalski%2C_Poland.jpg/1280px-20251016_133903_Charging_an_electric_city_bus._Dmowskiego_Street_in_Piotrk%C3%B3w_Trybunalski%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hyundai_Elec-city_in_Busan_Motor_Show.jpg/1280px-Hyundai_Elec-city_in_Busan_Motor_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Trainholic",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Elec-city_in_Busan_Motor_Show.jpg"
+      }
+    },
+    {
+      "id": "tangerine-night",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "귤",
+      "color": "#E65100",
+      "title": "긴 겨울밤 군것질로 뭐가 제일 당기세요?",
+      "desc": "동지 이후로 해가 조금씩 길어져요.",
+      "reason": "저녁이 일찍 어두워지는 한겨울이에요.",
+      "questions": [
+        "겨울밤 야식으로 뭐 드세요?",
+        "어릴 때 겨울 간식 기억나세요?",
+        "따뜻한 음료는 뭐 즐기세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "요즘 밤이 길어서 저녁에 군것질 생각나지 않으세요?",
+          "follow": "어떤 간식 좋아하세요?",
+          "caution": "다이어트 지적하지 않기."
+        },
+        "friend": {
+          "opener": "요즘 밤에 뭐 먹고 싶어?",
+          "follow": "같이 먹으러 갈까?",
+          "caution": "식단 참견 금지."
+        },
+        "date": {
+          "opener": "겨울밤에 어떤 간식 좋아하세요?",
+          "follow": "추억의 겨울 간식 있으세요?",
+          "caution": "취향 평가 금지."
+        }
+      },
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hangwa_street_vendor_at_Insadong%2C_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Debs from Portsmouth, NH, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangwa_street_vendor_at_Insadong,_Seoul.jpg"
+      }
+    },
+    {
+      "id": "cold-wave-xmas",
+      "cat": "날씨",
+      "subtopic": "추위",
+      "label": "한파",
+      "color": "#37474F",
+      "title": "성탄절 밤부터 강한 한파가 온대요",
+      "desc": "주말엔 영하 10도 최강 한파 예보도 있어요.",
+      "reason": "오늘 서울은 -2°에 맑지만 며칠 뒤 더 추워져요.",
+      "questions": [
+        "추위 심할 때 꼭 챙기는 방한템 있으세요?",
+        "화이트 크리스마스 기대하세요?",
+        "한파에 겨울 음식은 뭐 드세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "성탄절 밤부터 한파 온대요. 주말엔 영하 10도래요.",
+          "follow": "서해안엔 눈도 온다던데요.",
+          "caution": "날씨 불평만 하지 않기."
+        },
+        "friend": {
+          "opener": "크리스마스 밤부터 엄청 추워진대, 영하 10도래.",
+          "follow": "화이트 크리스마스 올까?",
+          "caution": "약속 취소 압박 금지."
+        },
+        "date": {
+          "opener": "크리스마스 뒤에 한파 온다는데 눈 좋아하세요?",
+          "follow": "추운 날 뭐 먹고 싶으세요?",
+          "caution": "추위 불평만 늘어놓지 않기."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Snowy_path_in_Seoul_Forest.jpg/1280px-Snowy_path_in_Seoul_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "CartoonChess",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_path_in_Seoul_Forest.jpg"
+      }
+    },
+    {
+      "id": "samsung-tv-first-look",
+      "cat": "문화",
+      "subtopic": "예능",
+      "label": "삼성TV",
+      "color": "#2B3A67",
+      "title": "삼성이 새달 CES 전에 차세대 TV를 공개한대요",
+      "desc": "'더 퍼스트 룩 2027' 예고 영상이 먼저 나왔대요.",
+      "reason": "연말 집콕 시즌이라 TV 앞에 앉는 시간이 늘어요.",
+      "questions": [
+        "TV로 요즘 뭐 보세요?",
+        "연말에 정주행하고 싶은 게 있으세요?",
+        "TV 크기는 몇 인치가 좋으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "삼성이 CES 직전에 차세대 TV 공개한대요.",
+          "follow": "AI 기반 TV라는데 어떤 모습일지 궁금하더라고요.",
+          "caution": "제품 우열 비교는 피하기."
+        },
+        "friend": {
+          "opener": "삼성이 차세대 TV 공개한대, 예고 영상 나왔어.",
+          "follow": "넌 집에서 TV 많이 봐?",
+          "caution": "브랜드 싸움으로 번지지 않게."
+        },
+        "date": {
+          "opener": "요즘 TV로 뭐 보세요?",
+          "follow": "연말에 몰아보고 싶은 작품 있으세요?",
+          "caution": "가격 얘기는 피하기."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/DSC_8584_Cozy_living_room_with_plush_gray_sofa_facing_a_TV_on_an_ornate_console_warm_floor_lamps_and_floor-to-ceiling_curtains_opening_to_a_sunlit_patio.jpg/1280px-DSC_8584_Cozy_living_room_with_plush_gray_sofa_facing_a_TV_on_an_ornate_console_warm_floor_lamps_and_floor-to-ceiling_curtains_opening_to_a_sunlit_patio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_8584_Cozy_living_room_with_plush_gray_sofa_facing_a_TV_on_an_ornate_console_warm_floor_lamps_and_floor-to-ceiling_curtains_opening_to_a_sunlit_patio.jpg"
+      }
+    },
+    {
+      "id": "bitcoin-drop",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "비트코인",
+      "color": "#B26A00",
+      "title": "비트코인이 어제 3.4% 내렸다던데, 하세요?",
+      "desc": "어제 종가는 44,835달러였어요.",
+      "reason": "연말 정산 앞두고 자산 얘기가 오가는 때예요.",
+      "questions": [
+        "요즘 재테크 뭐 하고 계세요?",
+        "연말에 가계부 정리하세요?",
+        "올해 가장 잘한 소비는 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "비트코인이 어제 3.4% 내렸다던데요.",
+          "follow": "요즘 재테크 얘기 많이 하시던데 어떠세요?",
+          "caution": "종목 추천은 하지 않기."
+        },
+        "friend": {
+          "opener": "비트코인 어제 3.4% 내렸대, 너 해?",
+          "follow": "올해 재테크 어땠어?",
+          "caution": "수익 자랑이나 손실 캐묻기 금지."
+        },
+        "date": {
+          "opener": "요즘 재테크 관심 있으세요?",
+          "follow": "연말에 소비 정리 하세요?",
+          "caution": "자산 규모 묻지 않기."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Stock_market_Image_public_domain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+  ]
+}
