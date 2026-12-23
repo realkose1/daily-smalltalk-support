@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-24",
+  "dateLabel": "12월 24일 목요일",
+  "generatedAt": "2026-12-23T19:50:22.511Z",
+  "topics": [
+    {
+      "id": "d1224-xmas-eve",
+      "cat": "시즌",
+      "subtopic": "기념일",
+      "label": "이브",
+      "color": "#B3202A",
+      "title": "오늘이 크리스마스 이브인데, 저녁 어떻게 보내세요?",
+      "desc": "서울은 맑고 낮 최고 4°, 한낮에도 쌀쌀해요.",
+      "reason": "내일이 크리스마스 공휴일이라 오늘 저녁이 연휴의 시작이에요.",
+      "special": true,
+      "questions": [
+        "이브 저녁엔 보통 뭐 드세요?",
+        "어릴 때 크리스마스에 받은 선물 중 기억나는 거 있어요?",
+        "올해 이브는 밖에서 보내세요, 집에서 보내세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 이브인데 퇴근하고 뭐 하세요?",
+          "follow": "내일 쉬니까 오늘 저녁은 좀 여유롭겠네요. 연휴 계획은 따로 있으세요?",
+          "caution": "연인 유무를 캐묻는 말은 피하세요."
+        },
+        "friend": {
+          "opener": "야 오늘 이브인데 저녁에 뭐 해?",
+          "follow": "치킨 시킬까 케이크만 사 갈까? 메뉴부터 정하자.",
+          "caution": "약속 없는 친구를 놀리는 말은 하지 마."
+        },
+        "date": {
+          "opener": "크리스마스 이브엔 보통 어떻게 보내세요?",
+          "follow": "어릴 때 기억에 남는 크리스마스가 있으세요?",
+          "caution": "올해 계획을 너무 캐묻지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/White_Christmas_Tree_Lights_at_Night.jpg/1280px-White_Christmas_Tree_Lights_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/73rd_Street_between_2nd_and_3rd_Avenue_by_night%2C_Christmas_lights_in_the_trees%2C_Upper_East_Side%2C_Manhattan%2C_2019.jpg/1280px-73rd_Street_between_2nd_and_3rd_Avenue_by_night%2C_Christmas_lights_in_the_trees%2C_Upper_East_Side%2C_Manhattan%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Deansfa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:73rd_Street_between_2nd_and_3rd_Avenue_by_night,_Christmas_lights_in_the_trees,_Upper_East_Side,_Manhattan,_2019.jpg"
+      }
+    },
+    {
+      "id": "d1224-hyundai",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "로보택시",
+      "color": "#1F3A5F",
+      "title": "현대차그룹이 아틀라스·로보택시 티저를 공개했대요",
+      "desc": "휴머노이드 아틀라스와 모셔널 로보택시를 함께 담았대요.",
+      "reason": "연말 하루 앞두고 내년 기술 소식이 하나둘 나오고 있어요.",
+      "questions": [
+        "로보택시가 오면 타 보고 싶으세요?",
+        "사람 모양 로봇이 일하는 모습, 어디서 보고 싶어요?",
+        "자율주행차 타 본 적 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "현대차그룹이 아틀라스랑 로보택시 티저 냈대요. 보셨어요?",
+          "follow": "마케팅 캠페인도 한다던데 어떤 모습일지 궁금하네요.",
+          "caution": "특정 회사 주가 얘기로 넘어가지 마세요."
+        },
+        "friend": {
+          "opener": "현대차가 로봇이랑 로보택시 티저 냈대",
+          "follow": "너 로보택시 타 볼래? 난 좀 궁금해.",
+          "caution": "기술 용어를 길게 늘어놓지 마."
+        },
+        "date": {
+          "opener": "현대차가 로보택시 티저를 냈다던데 보셨어요?",
+          "follow": "자율주행차 타 보고 싶으세요?",
+          "caution": "차 가격이나 스펙 자랑은 피하세요."
+        }
+      },
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/0/0c/20110201_hyundai_motor_group.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Chu",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20110201_hyundai_motor_group.JPG"
+      }
+    },
+    {
+      "id": "d1224-gift",
+      "cat": "관계",
+      "subtopic": "친구",
+      "label": "선물",
+      "color": "#7B3FA0",
+      "title": "올해 크리스마스 선물, 누구에게 뭘 주세요?",
+      "desc": "연말에는 장갑, 머플러 같은 방한용품 선물도 많아요.",
+      "reason": "내일이 크리스마스라 오늘이 마지막 선물 준비일이에요.",
+      "questions": [
+        "받아 본 선물 중 최고는 뭐였어요?",
+        "선물 고를 때 기준이 있어요?",
+        "올해는 누구한테 주고 싶어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "선물 준비하셨어요?",
+          "follow": "어떤 걸 주로 고르세요?",
+          "caution": "가격 비교는 피하세요."
+        },
+        "friend": {
+          "opener": "올해 선물 뭐 준비했어?",
+          "follow": "받았던 선물 중에 제일 좋았던 건?",
+          "caution": "선물 평가하지 마."
+        },
+        "date": {
+          "opener": "선물 받는 거 좋아하세요?",
+          "follow": "기억에 남는 선물 있으세요?",
+          "caution": "기대를 부추기지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gift_Exchange_%286900967%29.jpg/1280px-Gift_Exchange_%286900967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Portland_Seminary_Christmas_gift_exchange_2022.jpg/1280px-Portland_Seminary_Christmas_gift_exchange_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Portland Seminary",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portland_Seminary_Christmas_gift_exchange_2022.jpg"
+      }
+    },
+    {
+      "id": "d1224-samsungtv",
+      "cat": "문화",
+      "subtopic": "예능",
+      "label": "캐럴",
+      "color": "#2E7D5B",
+      "title": "가장 짜증 나는 캐럴을 과학적으로 뽑았대요",
+      "desc": "비욘세와 머라이어 캐리 곡도 순위에 들었대요.",
+      "reason": "이브 저녁이라 어디를 가도 캐럴이 흘러나오는 날이에요.",
+      "questions": [
+        "캐럴 중에 제일 좋아하는 곡이 뭐예요?",
+        "올해 캐럴 어디서 제일 많이 들었어요?",
+        "질리는 캐럴 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "가장 짜증 나는 캐럴을 과학적으로 뽑았대요. 보셨어요?",
+          "follow": "머라이어 캐리 곡도 들어갔다던데 맞는 것 같아요?",
+          "caution": "가수 평가는 하지 마세요."
+        },
+        "friend": {
+          "opener": "짜증 나는 캐럴 순위 나왔대 ㅋㅋ",
+          "follow": "넌 어떤 캐럴 제일 지겨워?",
+          "caution": "취향 무시하지 마."
+        },
+        "date": {
+          "opener": "좋아하는 캐럴 있으세요?",
+          "follow": "올해는 어디서 제일 많이 들으셨어요?",
+          "caution": "취향을 평가하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Girl_in_headphones_%28cropped%29.jpg/1280px-Girl_in_headphones_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Mariah_Carey_WBLS_2018_Interview_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "WBLS",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mariah_Carey_WBLS_2018_Interview_4.jpg"
+      }
+    },
+    {
+      "id": "d1224-mandarin",
+      "cat": "음식",
+      "subtopic": "디저트",
+      "label": "케이크",
+      "color": "#C2185B",
+      "title": "이브 케이크, 올해는 어떤 걸로 사세요?",
+      "desc": "생크림, 초콜릿, 과일 케이크가 보통 오르내려요.",
+      "reason": "오늘 저녁 케이크를 찾는 사람들로 가게가 붐벼요.",
+      "questions": [
+        "케이크는 어떤 맛으로 골라요?",
+        "직접 만들어 본 적 있어요?",
+        "케이크 위에 올라간 딸기부터 먹어요, 아껴 먹어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 케이크 사 가세요?",
+          "follow": "어떤 맛이 제일 인기던가요?",
+          "caution": "가격 비교는 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "케이크 뭘로 살 거야?",
+          "follow": "딸기 올라간 거 vs 초코, 너는?",
+          "caution": "취향 우기지 마."
+        },
+        "date": {
+          "opener": "케이크 좋아하세요?",
+          "follow": "어떤 맛을 제일 좋아하세요?",
+          "caution": "다이어트 얘기는 피하세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/191224_Christmas_cake_of_Piyorin.jpg/1280px-191224_Christmas_cake_of_Piyorin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "d1224-panda",
+      "cat": "일상",
+      "subtopic": "동물",
+      "label": "판다",
+      "color": "#555555",
+      "title": "푸바오 동생 쌍둥이 판다가 중국에서 적응 중이래요",
+      "desc": "죽순에 찐빵까지 먹으며 식욕이 늘었대요.",
+      "reason": "연말이라 따뜻한 동물 소식이 반가운 때예요.",
+      "questions": [
+        "판다 영상 보면 어떤 장면이 제일 좋아요?",
+        "동물원 마지막으로 간 게 언제예요?",
+        "좋아하는 동물 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "푸바오 동생들 중국에서 잘 적응 중이래요.",
+          "follow": "죽순에 찐빵도 먹는대요. 보셨어요?",
+          "caution": "긴 이야기는 피하세요."
+        },
+        "friend": {
+          "opener": "푸바오 동생들 찐빵까지 먹는대 ㅋㅋ",
+          "follow": "너 판다 영상 자주 봐?",
+          "caution": "동물 취향 비교하지 마."
+        },
+        "date": {
+          "opener": "쌍둥이 판다 소식 들으셨어요?",
+          "follow": "좋아하는 동물 있으세요?",
+          "caution": "가벼운 톤을 유지하세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Fu_bao_20240115.jpg/1280px-Fu_bao_20240115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Youngjin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fu_bao_20240115.jpg"
+      }
+    },
+    {
+      "id": "d1224-fx",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "반도체",
+      "color": "#0F4C81",
+      "title": "SK하이닉스가 화요일에 5.2% 내렸다던데, 주식 하세요?",
+      "desc": "종가는 118만 2천 원이고, 삼성전자도 3.6% 내렸어요.",
+      "reason": "코스피는 월요일에 2.7% 올라 5,290이었어요.",
+      "questions": [
+        "요즘 주식 얘기 주변에서 많이 들으세요?",
+        "반도체 종목 들고 계신 분 주변에 있어요?",
+        "올해 투자하면서 제일 크게 느낀 게 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "SK하이닉스가 화요일에 5.2% 내렸다던데요.",
+          "follow": "삼성전자도 3.6% 내렸대요. 주변에 하는 분 많죠?",
+          "caution": "종목 추천은 하지 마세요."
+        },
+        "friend": {
+          "opener": "하이닉스 화요일에 5.2% 내렸대",
+          "follow": "너 주식 해? 요즘 많이들 하더라.",
+          "caution": "수익률 캐묻지 마."
+        },
+        "date": {
+          "opener": "요즘 주식이나 재테크 관심 있으세요?",
+          "follow": "주변에서 많이 하던가요?",
+          "caution": "손익 이야기는 피하세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Stock_Market_April_5_2025_3_Months.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "d1224-cold",
+      "cat": "날씨",
+      "subtopic": "추위",
+      "label": "한파",
+      "color": "#3B6FA0",
+      "title": "성탄절 오후부터 한파가 온대요",
+      "desc": "토요일 서울 체감온도가 영하 18도까지 내려간대요.",
+      "reason": "오늘은 맑고 낮 최고 4°로 아직 버틸 만해요.",
+      "questions": [
+        "한파 때 꼭 챙기는 방한템 있어요?",
+        "연휴에 추우면 집에서 뭐 하세요?",
+        "추운 날 먹는 음식 중 제일 좋아하는 게 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "25일 오후부터 한파 온다던데요.",
+          "follow": "토요일 체감 영하 18도래요. 연휴 계획 있으세요?",
+          "caution": "날씨 걱정을 부추기지 마세요."
+        },
+        "friend": {
+          "opener": "토요일 체감 영하 18도래",
+          "follow": "연휴에 어디 나갈 거야?",
+          "caution": "약속을 취소하자고 몰아가지 마."
+        },
+        "date": {
+          "opener": "연휴에 한파 온다던데 어디 가세요?",
+          "follow": "추운 날엔 어떻게 보내세요?",
+          "caution": "일정 캐묻지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Snowy_shopping_street_in_Seongsu-dong.jpg/1280px-Snowy_shopping_street_in_Seongsu-dong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "CartoonChess",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_shopping_street_in_Seongsu-dong.jpg"
+      }
+    }
+  ]
+}
