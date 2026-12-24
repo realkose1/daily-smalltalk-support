@@ -77,6 +77,11 @@ import {
   COVER_POOL_PATH, loadCoverPool, poolMatches, poolFallbacks,
   isSoccerCard, soccerQuery, offTopicFor,
 } from './cover-reports.mjs';
+import {
+  isClosedDay, yahooMetaClose, yahooCandles, naverIndexCloses, naverDerivedPrevCloses,
+  koreanCalendar, pickKoreanPair, btcQuote, fxQuote,
+} from './market-freshness.mjs';
+import { cleanLink, marketNamesIn, resolveSource, sanitizeSource } from './source-links.mjs';
 
 const MODEL = 'claude-sonnet-5-5'; // reliable "exactly 5 + concise"; bump to opus for max quality
 
@@ -412,6 +417,9 @@ async function fetchFeed(label, url) {
       return {
         title: stripOutlet(xmlField(item, 'title'), source),
         source,
+        // The article's own <link> (a Google News redirect), entities decoded:
+        // the card's "related article" button. See source-links.mjs.
+        link: cleanLink(xmlField(item, 'link')),
         pub: Number.isFinite(pub) ? pub : null,
         related: (item.match(/&lt;li&gt;|<li>/g) || []).length,
         alts,
@@ -548,7 +556,7 @@ async function getNews() {
       // Best-covered, then newest, becomes the story's representative.
       .sort((a, b) => b.related - a.related || b.pub - a.pub);
     for (const it of pool) {
-      const me = { title: it.title, sh: shingles(it.title), kw: keyWords(it.title), qt: quotedTitles(it.title)[0], alts: it.alts };
+      const me = { title: it.title, source: it.source, link: it.link, sh: shingles(it.title), kw: keyWords(it.title), qt: quotedTitles(it.title)[0], alts: it.alts };
       const story = stories.find((st) => st.members.some((m) => sameStory(m, me)));
       if (story) {
         story.members.push(me);
@@ -651,26 +659,82 @@ function kstDayLabel(epochSec) {
   return `${m}월 ${day}일(${wd})`;
 }
 
+// Korean symbols are paired by completed trading day (market-freshness.mjs):
+// Yahoo's newest daily candles are still null at 04:50 KST, so the close is
+// filled from Yahoo's meta and Naver, and a line whose latest session or the
+// one before it has no close is left out instead of quoting an old one.
+const getJson = async (url) => {
+  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(8000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.json();
+};
+const dayLabelOf = (isoDate) => {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  return kstDayLabel(Date.UTC(y, m - 1, d, 3) / 1000); // 12:00 KST that day
+};
+
 async function getMarkets() {
+  const nowSec = Math.floor(now.getTime() / 1000);
   const lines = [];
+  let naverIdx = [];
+  try {
+    const rows = await getJson('https://m.stock.naver.com/api/index/KOSPI/price?pageSize=8&page=1');
+    naverIdx = Array.isArray(rows) ? rows : [];
+  } catch (e) {
+    console.log(`markets: naver KOSPI unavailable (${e.message})`);
+  }
   for (const [sym, name, unit] of MARKET_SYMBOLS) {
     try {
-      const r = await fetch(
-        `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=1d`,
-        { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(8000) },
-      );
-      if (!r.ok) continue;
-      const j = await r.json();
-      const res = j.chart?.result?.[0];
-      const ts = res?.timestamp || [];
-      // Pair each close with its own timestamp BEFORE dropping nulls, so the
-      // date we report belongs to the close we report.
-      const pts = (res?.indicators?.quote?.[0]?.close || [])
-        .map((c, i) => ({ c, t: ts[i] }))
-        .filter((p) => p.c != null && p.t != null);
-      if (pts.length < 2) continue;
-      const prev = pts[pts.length - 2];
-      const last = pts[pts.length - 1];
+      let yres = null;
+      const interval = sym === 'BTC-USD' ? '1h' : '1d';
+      try {
+        yres = (await getJson(
+          `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=${interval}`,
+        )).chart?.result?.[0];
+      } catch (e) {
+        console.log(`markets: ${sym} yahoo unavailable (${e.message})`);
+      }
+      const candles = yahooCandles(yres);
+      let last, prev, lead;
+      if (sym.endsWith('.KS') || sym === '^KS11') {
+        let stockRows = [];
+        if (sym.endsWith('.KS')) {
+          try {
+            const rows = await getJson(`https://m.stock.naver.com/api/stock/${sym.slice(0, -3)}/price?pageSize=8&page=1`);
+            stockRows = Array.isArray(rows) ? rows : [];
+          } catch (e) {
+            console.log(`markets: ${sym} naver unavailable (${e.message})`);
+          }
+        }
+        const calendar = koreanCalendar(nowSec, naverIdx.map((r) => r.localTradedAt), candles.map((c) => c.date));
+        const meta = yahooMetaClose(yres?.meta);
+        const pair = pickKoreanPair(nowSec, calendar, [
+          ...(sym === '^KS11' ? naverIndexCloses(naverIdx) : []),
+          ...candles.filter((c) => c.close != null).map((c) => ({ date: c.date, close: c.close, src: 'yahoo' })),
+          ...(meta ? [meta] : []),
+          // Past stock rows' closePrice is not the KRX close; only the derived previous close is used.
+          ...naverDerivedPrevCloses(stockRows.filter((r) => isClosedDay(r.localTradedAt, nowSec))),
+        ]);
+        if (pair.skip) {
+          console.log(`markets: ${sym} omitted — ${pair.skip}`);
+          continue;
+        }
+        console.log(`markets: ${sym} ${pair.last.date} ${pair.last.close} (${pair.last.src}) vs ${pair.prev.date} ${pair.prev.close} (${pair.prev.src})`);
+        last = { c: pair.last.close };
+        prev = { c: pair.prev.close };
+        lead = `${dayLabelOf(pair.last.date)} 종가 기준, 직전 거래일(${dayLabelOf(pair.prev.date)}) 대비`;
+      } else {
+        // 24h / weekday markets: the latest price (Yahoo meta), never a "종가".
+        const q = sym === 'BTC-USD' ? btcQuote(nowSec, yres?.meta, candles) : fxQuote(nowSec, yres?.meta, candles);
+        if (q.skip) {
+          console.log(`markets: ${sym} omitted — ${q.skip}`);
+          continue;
+        }
+        console.log(`markets: ${sym} ${new Date(q.asOf * 1000).toISOString()} ${q.price} (yahoo-meta) vs ${q.ref} (${sym === 'BTC-USD' ? '24h earlier' : q.refLabel + ' close'}) → "${q.label}"`);
+        last = { c: q.price };
+        prev = { c: q.ref };
+        lead = sym === 'BTC-USD' ? `${q.label} 기준, 하루 전 대비` : `${q.label} 기준, 직전 거래일(${q.refLabel}) 종가 대비`;
+      }
       const pct = ((last.c - prev.c) / prev.c) * 100;
       const big = Math.abs(pct) >= (sym === '^KS11' ? 1.5 : sym === 'KRW=X' ? 1 : 3);
       // Spell the direction out in Korean and quote the size unsigned. Handing
@@ -688,10 +752,10 @@ async function getMarkets() {
               : ''
           : '';
       lines.push(
-        `${name}: ${marketValue(unit, last.c)} — ${kstDayLabel(last.t)} 종가 기준, 직전 거래일(${kstDayLabel(prev.t)}) 대비 ${Math.abs(pct).toFixed(1)}% ${dir}${note}${big ? ' ★큰 변동' : ''}`,
+        `${name}: ${marketValue(unit, last.c)} — ${lead} ${Math.abs(pct).toFixed(1)}% ${dir}${note}${big ? ' ★큰 변동' : ''}`,
       );
-    } catch {
-      // skip symbol on failure
+    } catch (e) {
+      console.log(`markets: ${sym} skipped (${e.message})`);
     }
   }
   return lines.length ? lines : null;
@@ -803,7 +867,7 @@ const brief =
     : '\n[한국의 특별한 날] 오늘~3일 내 없음. ★주의: 이 목록에 없는 날을 초복·명절·절기라고 지어내지 마세요(과거에 아닌 날을 초복이라고 쓴 사고 있음).\n') +
   (markets ? `\n[시장 시그널 — 실제 수치. ★각 줄에 적힌 기준일을 그대로 쓰세요]\n- ${markets.join('\n- ')}\n` : '') +
   (news
-    ? `\n[오늘의 화제 뉴스 후보 — 실제 헤드라인. ★줄 앞 (…기사)는 기사가 나온 날이라, 헤드라인 속 '오늘·오늘 밤·내일'은 오늘이 아니라 그 발행일 기준이에요. '관련 N'(같은 소식을 다룬 기사 수, 클수록 많이 보도됨)과 ★(여러 매체·분야가 함께 다뤄 오늘 가장 많이 들어 봤을 소식)는 고를 때만 쓰고 카드 문구에는 쓰지 마세요. [ ]는 분야, '· 같은 소식'은 같은 사건을 다른 매체가 쓴 제목이라 카드에 쓸 사실을 여기서 골라도 돼요. [경제] 줄은 경제 카드용 참고 자료. 무거운 정치·범죄·재난·사망 소식은 무시하세요]\n- ${news.map((n) => n.line).join('\n- ')}\n`
+    ? `\n[오늘의 화제 뉴스 후보 — 실제 헤드라인. ★줄 앞 (…기사)는 기사가 나온 날이라, 헤드라인 속 '오늘·오늘 밤·내일'은 오늘이 아니라 그 발행일 기준이에요. '관련 N'(같은 소식을 다룬 기사 수, 클수록 많이 보도됨)과 ★(여러 매체·분야가 함께 다뤄 오늘 가장 많이 들어 봤을 소식)는 고를 때만 쓰고 카드 문구에는 쓰지 마세요. [ ]는 분야, '· 같은 소식'은 같은 사건을 다른 매체가 쓴 제목이라 카드에 쓸 사실을 여기서 골라도 돼요. [경제] 줄은 경제 카드용 참고 자료. 무거운 정치·범죄·재난·사망 소식은 무시하세요]\n- ${news.map((n, i) => `#${i + 1} ${n.line}`).join('\n- ')}\n`
     : '') +
   (recent.length ? `\n[최근 며칠간 이미 나간 주제 — 소재·질문·문구가 겹치면 안 됩니다]\n${recent.join('\n')}\n` : '');
 // How many 오늘의 화제 cards to ask for. Most of the deck when the brief has
@@ -1158,6 +1222,10 @@ const topic = {
     // news cards, so the code can put the strongest one first (it becomes the
     // 09:00 push headline) — the deck is shuffled after generation.
     news: { type: 'string', enum: ['none', 'first', 'second', 'more'] },
+    // Internal (dropped before writing): the # of the headline in the brief the
+    // card's facts came from, 0 = none. The code checks the card really matches
+    // that headline before attaching its article as `source` (source-links.mjs).
+    src: { type: 'integer' },
     // Internal (dropped before writing): the film / TV programme a 화제 card is
     // about, so the code can look up its official poster on TMDB.
     media: {
@@ -1199,7 +1267,7 @@ const topic = {
     // The one place the image-query rules live (the prompt only points here).
     imageQueries: { type: 'array', items: { type: 'string' }, description: 'EXACTLY 3 DIFFERENT concrete, photographable scenes for this topic\'s cover photo search, each 2-5 generic English words — a real object, food, weather phenomenon, or visible action/place a stock photographer could literally shoot. Vary the subject across the 3 (e.g. for sleeping in: "cat sleeping blanket", "unmade bed pillows", "alarm clock nightstand"). Never an abstract mood, time-of-day, or feeling. Good: "chicken soup bowl", "rainy street umbrella", "person relaxing sofa blanket". Bad (too abstract, will fail): "weekend afternoon", "cozy feeling". No Korean, no brand/proper nouns; Korean dishes and places in generic English (삼계탕 → "korean chicken soup bowl", 냉면 → "korean cold noodles bowl"). A brand or service whose name is also an ordinary word is never translated literally — 멜론 is a music app, not the fruit ("phone earphones music app"); likewise 애플, 당근, 배민, 쿠팡: shoot someone using the service. A domestic topic (Korean weather, 수능, 국내 여행, Korean food, local news) puts "korea", "seoul" or "korean" — the only proper nouns allowed — in at least 2 of the 3 ("snowy street seoul", "korean students exam hall"). For a news card, shoot the generic thing the story is about — a product launch → the product type itself ("smart glasses wearing", "red electric sports car road"), never the company, its logo or headquarters; a drama → "tv remote sofa living room"; a game → "gaming pc keyboard", "pc bang gaming room korea", never a console (PlayStation, Xbox, Switch) unless the story is about that console, never a retro console; sports → modern generic action ("baseball batter swing", "baseball stadium night crowd"), never a named event, a year or an old match; 축구 is always "soccer", never "football" (that finds American football): "soccer ball pitch", "soccer stadium crowd"; a sale at a Korean store or a product price → the product itself close up ("strawberries plastic container", "korean strawberries box"), never a market stall or a foreign shop; a home meal → "korean home dinner table", never a foreign kitchen; news about one person, idol, character or mascot → something they are actually shown with (a stage, the costume, a mascot plush), never the city, a landmark, a company building or a factory standing in for them; a company service or technology → the thing in use ("car autopilot steering wheel"), never its factory; a music record → "headphones listening music"; avoid showrooms, shops, expos and signage — they usually show another company logo; never a celebrity, athlete or any real person. Fill these on news cards with subjects too — they are the fallback when no photo of the subject is found.' },
   },
-  required: ['id', 'cat', 'subtopic', 'label', 'color', 'title', 'desc', 'reason', 'special', 'news', 'media', 'subjects', 'questions', 'tips', 'imageQueries'],
+  required: ['id', 'cat', 'subtopic', 'label', 'color', 'title', 'desc', 'reason', 'special', 'news', 'src', 'media', 'subjects', 'questions', 'tips', 'imageQueries'],
 };
 const schema = { type: 'object', additionalProperties: false, properties: { topics: { type: 'array', items: topic } }, required: ['topics'] };
 
@@ -1309,6 +1377,7 @@ const gen = await client.messages.stream({
       `  · 예: ${NEWS_GOOD.map((c) => `title "${c.title}"(${charLen(c.title)}자) / desc "${c.desc}"(${charLen(c.desc)}자) / opener "${c.opener}" / follow "${c.follow}"`).join(' ‖ ')}\n` +
       `- 카테고리: 연예·작품 → 문화(드라마/영화/음악/예능/공연·전시/웹툰·책 중 맞는 것), 신제품·가젯·자동차 공개 → 쇼핑 '신제품·테크', 스포츠 → 취미 '스포츠', 태풍 같은 날씨 사건 → 날씨 '태풍' 등 맞는 것, 동물 소식 → 일상 '동물', 해외 소식 → 일상 '해외소식', 그 밖의 가벼운 시사 → 가장 잘 맞는 카테고리.\n` +
       `- news 필드: 가장 강한 화제 카드에 "first", 두 번째에 "second"(각각 1장만), 나머지 화제 카드는 "more", 그 밖의 카드(시장 시그널·[경제] 줄로 만든 경제 카드 포함)는 모두 "none". 특별한 날 카드가 있으면 그게 덱 맨 앞, 없으면 "first" 카드가 맨 앞에 놓이고 그 제목이 아침 9시 알림 문구가 되니, 알림으로 받았을 때 가장 눌러 보고 싶을 소식을 "first"로 고르세요.\n` +
+      `- src 필드: 카드의 사실을 가져온 [오늘의 화제 뉴스 후보] 줄의 번호(#뒤 숫자, 예: #7이면 7). '같은 소식'에서 가져왔으면 그 줄 번호예요. 헤드라인에서 가져온 사실이 없는 카드(날씨·음식·일상 질문, [시장 시그널]로 만든 경제 카드)는 0. 번호는 코드가 카드 문구와 맞는지 확인해서 맞을 때만 쓰니, 확실하지 않으면 0.\n` +
       `- media 필드: 화제 카드(news가 "none"이 아닌 카드) 중 헤드라인에 제목이 나온 영화 한 편이나 TV 프로그램(드라마·예능) 하나를 다루는 카드만 채우세요 — 공식 포스터를 커버로 찾는 데 씁니다. 영화면 kind "movie", 드라마·예능이면 "tv". title은 헤드라인에 적힌 한국어 제목 그대로(제목을 감싼 따옴표·괄호 ' ' " " 「 」 < > 만 빼고, 철자를 바꾸거나 번역하지 말고), year는 헤드라인에서 개봉·방영 연도가 드러나면 그 연도, 아니면 올해(${kst.getUTCFullYear()}). title_en은 그 작품의 영어 제목(공식 영문 제목, 없으면 흔히 쓰이는 로마자·영어 표기)을 쓰세요 — 신작이라 TMDB에 한국어 제목이 없을 때 이걸로 다시 찾습니다. 확실하지 않으면 빈 문자열 "". 신제품·스포츠·음악(앨범·컴백·공연)·인물 소식, 여러 작품을 묶은 소식, 화제 카드가 아닌 모든 카드는 kind "none", title "", year 0, title_en "".\n` +
       `- subjects 필드: 화제 카드의 헤드라인이 실존하는 구체적인 인물·그룹·팀·기업(브랜드)·제품·장소를 다룰 때 채우세요 — 스톡 사진으로는 누구 얘긴지 알 수 없어서, 그 대상의 실제 사진을 커버로 찾는 데 씁니다. 사진으로 가장 잘 알아볼 수 있는 대상을 맨 앞에 쓰고, 헤드라인에 함께 나온 다른 구체적 대상이 있으면 두 번째로(최대 2개). 예: "BTS가 스포티파이 연간 100억 스트리밍을 넘겼다" → [방탄소년단(group), 스포티파이(brand)] / "머스크가 어린이에게 스페이스X 주식을 준다" → [일론 머스크(person), 스페이스X(brand)] / "현대차가 아반떼 N 모노크롬을 공개" → [현대 아반떼 N(product), 현대자동차(brand)] / "손흥민 해트트릭" → [손흥민(person)]. name_ko·name_en은 각 언어 위키백과 문서 제목처럼 정식 표기로 쓰세요(BTS → "방탄소년단"/"BTS", "삼성"이 아니라 "삼성전자"/"Samsung Electronics", 신차는 한정판·색상명을 뺀 모델명 → "현대 아반떼 N"/"Hyundai Elantra N"). 헤드라인에 없는 대상을 지어내지 말고, 여러 대상을 뭉뚱그린 소식과 화제 카드가 아닌 모든 카드는 빈 배열 []. 단 영화·드라마·예능 한 편이 중심인 카드(media를 채운 카드)는 포스터를 못 찾을 때의 대비로 그 작품의 주연 배우를 subjects에(kind person, 최대 2명, 주연이 두 명이면 둘 다) 쓰세요 — 포스터는 TMDB에 아직 없거나 제목이 안 맞아 못 찾는 일이 있고, 그러면 배우 사진이 커버가 됩니다. 헤드라인이나 desc에 이름이 나온 배우를 우선하고, 확실히 아는 주연만 쓰고 지어내지 마세요. 작품명 자체는 subjects에 넣지 않습니다(예: "굿파트너2" 카드 → [장나라(person), 남지현(person)]).\n` +
       `■ 이름과 날짜\n` +
@@ -1318,7 +1387,7 @@ const gen = await client.messages.stream({
       `- 요즘 주식·재테크에 관심이 많은 분위기라, '경제' 카테고리로 생활경제 주제를 하나 넣어주세요. 기본은 "요즘 주식이나 재테크 하세요?", "월급 관리 어떻게 하세요?", "물가 체감"처럼 누구나 자기 얘기로 대답할 수 있는 소재로.\n` +
       `- ★단, [시장 시그널]에 '큰 변동' 표시가 있거나 [오늘의 화제 뉴스 후보]의 [경제] 줄에 기준금리 인상/인하 같은 굵직한 경제 뉴스가 있으면, 그날의 경제 주제는 두루뭉술한 물가 얘기 대신 그 사실을 구체적으로 다루세요. 수치도 브리프에 있는 그대로 인용해도 좋아요(예: "${TITLE_GOOD[1]}", "기준금리가 0.25%p 올랐다는데, 적금 드세요?"). 브리프에 없는 수치·날짜를 지어내는 건 금지.\n` +
       `- ★★오르내림은 [시장 시그널]에 적힌 '올랐어요/내렸어요'를 그대로 쓰세요. 숫자만 보고 방향을 추측하지 마세요 — 환율이 크게 내렸는데 "올랐다"고 쓴 사고가 있었습니다. 환율은 숫자가 내려가면 원화 강세(해외여행·직구에 유리), 올라가면 원화 약세예요. 브리프에 '→ 원화 강세/약세'가 적혀 있으면 그 해석을 따르세요.\n` +
-      `- ★★title·desc에서 시장 수치를 언급할 땐 [시장 시그널] 각 줄에 적힌 기준일 표현을 그대로 쓰세요. 주식·코스피는 주말·공휴일에 쉬기 때문에, 기준일이 "8월 15일(금)"인데 "어제"라고 쓰면 날짜가 틀립니다(일요일 주제에 금요일 등락을 "어제"라고 쓴 사고 있음). 기준일이 '어제'라고 적혀 있을 때만 "어제", 아니면 "지난 금요일" 같은 실제 요일이나 "최근"으로 쓰세요.\n` +
+      `- ★★title·desc에서 시장 수치를 언급할 땐 [시장 시그널] 각 줄에 적힌 기준일 표현을 그대로 쓰세요. 주식·코스피는 주말·공휴일에 쉬기 때문에, 기준일이 "8월 15일(금)"인데 "어제"라고 쓰면 날짜가 틀립니다(일요일 주제에 금요일 등락을 "어제"라고 쓴 사고 있음). 기준일이 '어제'라고 적혀 있을 때만 "어제", 아니면 "지난 금요일" 같은 실제 요일이나 "최근"으로 쓰세요. 비트코인·환율 줄의 "오늘 새벽 기준"·"12월 26일(금) 기준"은 그 시각의 시세지 종가가 아니에요. "오늘 새벽 기준 하루 전보다 1.2% 올랐대요"처럼 줄에 적힌 시점 표현을 그대로 쓰고, 종가라고 쓰거나 "22일 종가 기준"처럼 날짜를 붙여 제목을 만들지 마세요. 제목은 "코스피가 어제 1.0% 올랐대요"처럼 줄에 적힌 '어제'·'오늘 새벽'·요일 표현만 쓰세요.\n` +
       `- 매수/매도 추천·목표가·시황분석·전망은 절대 금지 — "다들 얘기하더라"며 화제로 나누는 톤만. 삼성전자·SK하이닉스·코스피·환율·비트코인처럼 다들 아는 것만 다루고, 소수만 아는 종목은 피하세요.\n` +
       `■ 나머지 필드\n` +
       `- label: 커버용 1~4글자 핵심 단어. color: 진한 hex.\n` +
@@ -1400,6 +1469,27 @@ for (const t of data.topics) if (!t.special) delete t.special;
   }
 }
 
+// The card's "related article" button: `source` {title, outlet, url}. The model
+// only numbers the headline it used (`src`, internal); here the card's own
+// text — draft + final, since a repair can drop a headline term — must really
+// carry that headline (headlineScore, no `loose`) and not lose clearly to
+// another one, else the card gets no source: a button to the WRONG article is
+// worse than none. 경제 cards from getMarkets numbers link to the instrument's
+// page instead. Runs after every rewrite of title/desc (repairCopy,
+// fixSpelling) and after the reorder (the objects are the same), and `src`
+// never reaches the deck.
+{
+  const marketNames = marketNamesIn(markets);
+  for (const t of data.topics) {
+    const text = [draftCopy.get(t), t.title, t.desc].join(' ').toLowerCase().replace(/\s+/g, '');
+    const r = resolveSource(t, { candidates: news || [], score: (n, x) => headlineScore(n, x), text, marketNames });
+    const source = sanitizeSource(r.source);
+    if (source) t.source = source;
+    else delete t.source;
+    console.log(`source: ${t.id} → ${source ? r.why : r.source ? 'no source — failed final check' : r.why}${t.src ? ` [model said #${t.src}]` : ''}`);
+    delete t.src; // internal only — not part of the app's Topic shape
+  }
+}
 // One line per run saying which cards really came from the news candidates —
 // matched on distinctive headline terms (a quoted title, two key words, or one
 // key word of 3+ characters found in the card's text), independently of the
@@ -1452,6 +1542,7 @@ if (DRY_RUN) {
     console.log(
       `\n[${i + 1}] ${t.id} · ${t.cat}/${t.subtopic} · "${t.label}" · news=${t.news}${t.special ? ' · SPECIAL' : ''}${media}${subj}\n` +
       `  title  ${n(t.title)} ${t.title}\n  desc   ${n(t.desc)} ${t.desc}\n  reason ${n(t.reason)} ${t.reason}\n` +
+      (t.source ? `  source ${t.source.outlet} · ${t.source.title} · ${t.source.url}\n` : '  source (none)\n') +
       `  q      ${(t.questions || []).join(' | ')}\n` +
       ['work', 'friend', 'date'].map((m) => `  ${m.padEnd(6)} ${t.tips?.[m]?.opener} → ${t.tips?.[m]?.follow} (× ${t.tips?.[m]?.caution})`).join('\n') +
       `\n  images ${(t.imageQueries || []).join(' / ')}` +
