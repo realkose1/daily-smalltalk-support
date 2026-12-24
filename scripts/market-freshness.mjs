@@ -116,10 +116,68 @@ export function pickKoreanPair(nowSec, calendar, candidates) {
   return { last, prev };
 }
 
-// 24h markets (BTC, USD/KRW) are not on the Korean calendar. A daily candle is
-// a close only once its day is over; the newest candle at 04:50 KST is still
-// moving. Returns the last two finished candles, [] when fewer than two.
-export function finishedCandles(candles, nowSec) {
-  const done = candles.filter((c) => c.close != null && c.t != null && c.t + 86400 <= nowSec);
-  return done.length >= 2 ? done.slice(-2) : [];
+// "오늘"/"어제"/"12월 22일(화)" for an instant, relative to nowSec (KST dates).
+export function dayLabel(epochSec, nowSec) {
+  const d = new Date(epochSec * 1000 + KST_MS);
+  const wd = ['일', '월', '화', '수', '목', '금', '토'][d.getUTCDay()];
+  const key = kstDate(epochSec);
+  if (key === kstDate(nowSec)) return '오늘';
+  if (key === kstDate(nowSec - 86400)) return '어제';
+  return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일(${wd})`;
+}
+
+// Time-of-day word for an instant, in KST ("새벽" for 00-05h, ...).
+export function timeWord(epochSec) {
+  const h = Math.floor(kstMinuteOfDay(epochSec) / 60);
+  return h < 6 ? '새벽' : h < 12 ? '오전' : h < 18 ? '오후' : '저녁';
+}
+
+const BTC_MAX_AGE = 3 * 3600; // BTC trades around the clock: a price older than this is stale
+const FX_FRESH_AGE = 6 * 3600; // FX on a weekday
+const FX_TIME_WORD_AGE = 12 * 3600; // older than this → quote by date, not "오늘 새벽"
+
+// Bitcoin: the latest price against the price 24h earlier (hourly candles).
+// Never a "종가". Returns {price, label, ref} or {skip}.
+export function btcQuote(nowSec, meta, hourly) {
+  const price = meta?.regularMarketPrice;
+  const t = meta?.regularMarketTime;
+  if (!(price > 0) || !t) return { skip: 'no latest price' };
+  if (nowSec - t > BTC_MAX_AGE) return { skip: `latest price is ${Math.round((nowSec - t) / 3600)}h old` };
+  // The hourly candle whose end (t+1h) is nearest to 24h before the latest
+  // tick, within 2h; its close is the price at that moment.
+  let best = null;
+  for (const c of hourly) {
+    if (c.close == null || c.t == null) continue;
+    const gap = Math.abs(c.t + 3600 - (t - 86400));
+    if (gap <= 7200 && (!best || gap < best.gap)) best = { gap, close: c.close, t: c.t + 3600 };
+  }
+  if (!best) return { skip: 'no hourly price 24h earlier' };
+  return { price, ref: best.close, label: `${dayLabel(t, nowSec)} ${timeWord(t)}`, asOf: t, refAt: best.t };
+}
+
+// USD/KRW trades Mon-Fri. Latest price against the close of the previous daily
+// candle. Labelled "오늘 새벽" when fresh, by the candle's own date (e.g.
+// "12월 26일(금)") when the market is shut. Returns {price, label, ref, refLabel} or {skip}.
+export function fxQuote(nowSec, meta, candles) {
+  const price = meta?.regularMarketPrice;
+  const t = meta?.regularMarketTime;
+  if (!(price > 0) || !t) return { skip: 'no latest price' };
+  const age = nowSec - t;
+  if (age < -600) return { skip: 'latest price is in the future' };
+  // A newer candle than the latest price means the price is stale.
+  if (candles.some((c) => c.t > t && c.t <= nowSec)) return { skip: 'a newer daily candle exists than the latest price' };
+  if (age > FX_FRESH_AGE) {
+    // Only acceptable across the weekly close: last tick Friday night (UTC) or
+    // the weekend, and no more than ~3 days old.
+    const d = new Date(t * 1000);
+    const dow = d.getUTCDay();
+    const weekendClose = (dow === 5 && d.getUTCHours() >= 19) || dow === 6 || dow === 0;
+    if (!weekendClose || age > 3.5 * 86400) return { skip: `latest price is ${Math.round(age / 3600)}h old on a trading day` };
+  }
+  const cur = [...candles].reverse().find((c) => c.t <= t);
+  if (!cur) return { skip: 'no daily candle for the latest price' };
+  const prev = [...candles].reverse().find((c) => c.t < cur.t && c.close != null);
+  if (!prev) return { skip: 'no previous daily close' };
+  const label = age <= FX_TIME_WORD_AGE ? `${dayLabel(t, nowSec)} ${timeWord(t)}` : dayLabel(cur.t, nowSec);
+  return { price, ref: prev.close, label, refLabel: dayLabel(prev.t, nowSec), asOf: t };
 }

@@ -79,7 +79,7 @@ import {
 } from './cover-reports.mjs';
 import {
   isClosedDay, yahooMetaClose, yahooCandles, naverIndexCloses, naverDerivedPrevCloses,
-  koreanCalendar, pickKoreanPair, finishedCandles,
+  koreanCalendar, pickKoreanPair, btcQuote, fxQuote,
 } from './market-freshness.mjs';
 
 const MODEL = 'claude-sonnet-5-5'; // reliable "exactly 5 + concise"; bump to opus for max quality
@@ -682,15 +682,16 @@ async function getMarkets() {
   for (const [sym, name, unit] of MARKET_SYMBOLS) {
     try {
       let yres = null;
+      const interval = sym === 'BTC-USD' ? '1h' : '1d';
       try {
         yres = (await getJson(
-          `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=1d`,
+          `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=${interval}`,
         )).chart?.result?.[0];
       } catch (e) {
         console.log(`markets: ${sym} yahoo unavailable (${e.message})`);
       }
       const candles = yahooCandles(yres);
-      let last, prev;
+      let last, prev, lead;
       if (sym.endsWith('.KS') || sym === '^KS11') {
         let stockRows = [];
         if (sym.endsWith('.KS')) {
@@ -714,20 +715,21 @@ async function getMarkets() {
           console.log(`markets: ${sym} omitted — ${pair.skip}`);
           continue;
         }
-        ({ last, prev } = pair);
-        console.log(`markets: ${sym} ${last.date} ${last.close} (${last.src}) vs ${prev.date} ${prev.close} (${prev.src})`);
-        last = { c: last.close, label: dayLabelOf(last.date) };
-        prev = { c: prev.close, label: dayLabelOf(prev.date) };
+        console.log(`markets: ${sym} ${pair.last.date} ${pair.last.close} (${pair.last.src}) vs ${pair.prev.date} ${pair.prev.close} (${pair.prev.src})`);
+        last = { c: pair.last.close };
+        prev = { c: pair.prev.close };
+        lead = `${dayLabelOf(pair.last.date)} 종가 기준, 직전 거래일(${dayLabelOf(pair.prev.date)}) 대비`;
       } else {
-        // 24h markets: only finished daily candles count as a close.
-        const two = finishedCandles(candles, nowSec);
-        if (!two.length) {
-          console.log(`markets: ${sym} omitted — fewer than two finished daily candles`);
+        // 24h / weekday markets: the latest price (Yahoo meta), never a "종가".
+        const q = sym === 'BTC-USD' ? btcQuote(nowSec, yres?.meta, candles) : fxQuote(nowSec, yres?.meta, candles);
+        if (q.skip) {
+          console.log(`markets: ${sym} omitted — ${q.skip}`);
           continue;
         }
-        console.log(`markets: ${sym} ${two[1].date} ${two[1].close} (yahoo) vs ${two[0].date} ${two[0].close} (yahoo)`);
-        prev = { c: two[0].close, label: kstDayLabel(two[0].t) };
-        last = { c: two[1].close, label: kstDayLabel(two[1].t) };
+        console.log(`markets: ${sym} ${new Date(q.asOf * 1000).toISOString()} ${q.price} (yahoo-meta) vs ${q.ref} (${sym === 'BTC-USD' ? '24h earlier' : q.refLabel + ' close'}) → "${q.label}"`);
+        last = { c: q.price };
+        prev = { c: q.ref };
+        lead = sym === 'BTC-USD' ? `${q.label} 기준, 하루 전 대비` : `${q.label} 기준, 직전 거래일(${q.refLabel}) 종가 대비`;
       }
       const pct = ((last.c - prev.c) / prev.c) * 100;
       const big = Math.abs(pct) >= (sym === '^KS11' ? 1.5 : sym === 'KRW=X' ? 1 : 3);
@@ -746,7 +748,7 @@ async function getMarkets() {
               : ''
           : '';
       lines.push(
-        `${name}: ${marketValue(unit, last.c)} — ${last.label} 종가 기준, 직전 거래일(${prev.label}) 대비 ${Math.abs(pct).toFixed(1)}% ${dir}${note}${big ? ' ★큰 변동' : ''}`,
+        `${name}: ${marketValue(unit, last.c)} — ${lead} ${Math.abs(pct).toFixed(1)}% ${dir}${note}${big ? ' ★큰 변동' : ''}`,
       );
     } catch (e) {
       console.log(`markets: ${sym} skipped (${e.message})`);
@@ -1376,7 +1378,7 @@ const gen = await client.messages.stream({
       `- 요즘 주식·재테크에 관심이 많은 분위기라, '경제' 카테고리로 생활경제 주제를 하나 넣어주세요. 기본은 "요즘 주식이나 재테크 하세요?", "월급 관리 어떻게 하세요?", "물가 체감"처럼 누구나 자기 얘기로 대답할 수 있는 소재로.\n` +
       `- ★단, [시장 시그널]에 '큰 변동' 표시가 있거나 [오늘의 화제 뉴스 후보]의 [경제] 줄에 기준금리 인상/인하 같은 굵직한 경제 뉴스가 있으면, 그날의 경제 주제는 두루뭉술한 물가 얘기 대신 그 사실을 구체적으로 다루세요. 수치도 브리프에 있는 그대로 인용해도 좋아요(예: "${TITLE_GOOD[1]}", "기준금리가 0.25%p 올랐다는데, 적금 드세요?"). 브리프에 없는 수치·날짜를 지어내는 건 금지.\n` +
       `- ★★오르내림은 [시장 시그널]에 적힌 '올랐어요/내렸어요'를 그대로 쓰세요. 숫자만 보고 방향을 추측하지 마세요 — 환율이 크게 내렸는데 "올랐다"고 쓴 사고가 있었습니다. 환율은 숫자가 내려가면 원화 강세(해외여행·직구에 유리), 올라가면 원화 약세예요. 브리프에 '→ 원화 강세/약세'가 적혀 있으면 그 해석을 따르세요.\n` +
-      `- ★★title·desc에서 시장 수치를 언급할 땐 [시장 시그널] 각 줄에 적힌 기준일 표현을 그대로 쓰세요. 주식·코스피는 주말·공휴일에 쉬기 때문에, 기준일이 "8월 15일(금)"인데 "어제"라고 쓰면 날짜가 틀립니다(일요일 주제에 금요일 등락을 "어제"라고 쓴 사고 있음). 기준일이 '어제'라고 적혀 있을 때만 "어제", 아니면 "지난 금요일" 같은 실제 요일이나 "최근"으로 쓰세요.\n` +
+      `- ★★title·desc에서 시장 수치를 언급할 땐 [시장 시그널] 각 줄에 적힌 기준일 표현을 그대로 쓰세요. 주식·코스피는 주말·공휴일에 쉬기 때문에, 기준일이 "8월 15일(금)"인데 "어제"라고 쓰면 날짜가 틀립니다(일요일 주제에 금요일 등락을 "어제"라고 쓴 사고 있음). 기준일이 '어제'라고 적혀 있을 때만 "어제", 아니면 "지난 금요일" 같은 실제 요일이나 "최근"으로 쓰세요. 비트코인·환율 줄의 "오늘 새벽 기준"·"12월 26일(금) 기준"은 그 시각의 시세지 종가가 아니에요. "오늘 새벽 기준 하루 전보다 1.2% 올랐대요"처럼 줄에 적힌 시점 표현을 그대로 쓰고, 종가라고 쓰거나 "22일 종가 기준"처럼 날짜를 붙여 제목을 만들지 마세요. 제목은 "코스피가 어제 1.0% 올랐대요"처럼 줄에 적힌 '어제'·'오늘 새벽'·요일 표현만 쓰세요.\n` +
       `- 매수/매도 추천·목표가·시황분석·전망은 절대 금지 — "다들 얘기하더라"며 화제로 나누는 톤만. 삼성전자·SK하이닉스·코스피·환율·비트코인처럼 다들 아는 것만 다루고, 소수만 아는 종목은 피하세요.\n` +
       `■ 나머지 필드\n` +
       `- label: 커버용 1~4글자 핵심 단어. color: 진한 hex.\n` +

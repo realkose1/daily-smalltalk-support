@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   kstDate, isClosedDay, closedTradingDays, yahooMetaClose, yahooCandles, naverIndexCloses,
-  naverDerivedPrevCloses, koreanCalendar, pickKoreanPair, finishedCandles,
+  naverDerivedPrevCloses, koreanCalendar, pickKoreanPair, btcQuote, fxQuote, dayLabel, timeWord,
 } from './market-freshness.mjs';
 
 const kst = (s) => Date.parse(`${s}+09:00`) / 1000; // 'YYYY-MM-DDTHH:MM' KST → epoch sec
@@ -153,18 +153,71 @@ test('derived previous close handles a falling row by sign or code', () => {
   assert.equal(unsigned[0].close, 1247000);
 });
 
-test('24h assets: the still-moving newest candle is not a close', () => {
-  const now = kst('2026-12-24T04:50');
-  const btc = yahooCandles({
-    timestamp: [utc('2026-12-21T00:00'), utc('2026-12-22T00:00'), utc('2026-12-23T00:00'), utc('2026-12-24T00:00')],
-    indicators: { quote: [{ close: [44984, 47983, null, 47043] }] },
-  });
-  // 12-24 is moving and 12-23 is not over yet (it ends 09:00 KST): last two finished are 12-21 and 12-22.
-  assert.deepEqual(finishedCandles(btc, now).map((c) => c.close), [44984, 47983]);
-  assert.deepEqual(finishedCandles(btc.slice(2), now), []);
-  const fx = yahooCandles({
-    timestamp: [utc('2026-12-21T00:00'), utc('2026-12-22T00:00'), utc('2026-12-23T00:00'), utc('2026-12-24T00:00')],
-    indicators: { quote: [{ close: [1342.4, 1331.5, 1336.3, 1334.9] }] },
-  });
-  assert.deepEqual(finishedCandles(fx, now).map((c) => c.close), [1342.4, 1331.5]);
+// Simulated 04:50 KST runs for the 24h / weekday markets.
+const NOW_THU = kst('2026-12-24T04:50');
+const NOW_SUN = kst('2026-12-27T04:50');
+const NOW_MON = kst('2026-12-28T04:50');
+const hourlyAround = (endSec, price) => // hourly candles for the 5 days before endSec, close = price + hour index
+  Array.from({ length: 120 }, (_, i) => ({ t: endSec - (120 - i) * 3600, close: price + i }));
+
+test('BTC 04:50 Thursday: latest price vs 24h earlier, worded 오늘 새벽, never 종가', () => {
+  const metaT = NOW_THU - 120; // two minutes old
+  const q = btcQuote(NOW_THU, { regularMarketPrice: 47043.82, regularMarketTime: metaT }, hourlyAround(metaT, 46000));
+  assert.equal(q.label, '오늘 새벽');
+  assert.equal(q.price, 47043.82);
+  assert.ok(Math.abs(q.refAt - (metaT - 86400)) <= 7200);
+  assert.ok(q.ref > 46000 && q.ref < 46120);
+});
+
+test('BTC on Sunday and Monday 04:50 is the same shape; a stale BTC price is omitted', () => {
+  for (const now of [NOW_SUN, NOW_MON]) {
+    const t = now - 600;
+    assert.equal(btcQuote(now, { regularMarketPrice: 1, regularMarketTime: t }, hourlyAround(t, 100)).label, '오늘 새벽');
+  }
+  const old = NOW_THU - 5 * 3600;
+  assert.match(btcQuote(NOW_THU, { regularMarketPrice: 1, regularMarketTime: old }, hourlyAround(old, 100)).skip, /old/);
+  assert.match(btcQuote(NOW_THU, { regularMarketPrice: 1, regularMarketTime: NOW_THU - 60 }, []).skip, /24h earlier/);
+});
+
+const fxCandles = (dates, closes) => dates.map((d, i) => ({ t: utc(`${d}T00:00`), close: closes[i] }));
+
+test('FX 04:50 Thursday: latest price vs Wed 12-22 close, labelled 오늘 새벽', () => {
+  const candles = fxCandles(['2026-12-21', '2026-12-22', '2026-12-23'], [1342.4, 1331.5, null]);
+  const q = fxQuote(NOW_THU, { regularMarketPrice: 1334.9, regularMarketTime: NOW_THU - 60 }, candles);
+  assert.equal(q.label, '오늘 새벽');
+  assert.equal(q.ref, 1331.5);
+  assert.equal(q.refLabel, '12월 22일(화)');
+});
+
+test('FX Sunday 04:50: Friday date, no "오늘"/"어제"; Monday 04:50 likewise', () => {
+  const candles = fxCandles(['2026-12-23', '2026-12-24', '2026-12-25'], [1336, 1335, null]);
+  const lastTick = utc('2026-12-25T21:58'); // Friday night UTC
+  for (const now of [NOW_SUN, NOW_MON]) {
+    const q = fxQuote(now, { regularMarketPrice: 1338, regularMarketTime: lastTick }, candles);
+    assert.equal(q.label, '12월 25일(금)');
+    assert.equal(q.ref, 1335);
+  }
+});
+
+test('FX: a stale price is omitted (newer candle exists, or old on a weekday)', () => {
+  const candles = fxCandles(['2026-12-22', '2026-12-23'], [1331, null]);
+  assert.match(fxQuote(NOW_THU, { regularMarketPrice: 1, regularMarketTime: utc('2026-12-22T20:00') }, candles).skip, /newer daily candle/);
+  const weekday = fxCandles(['2026-12-21', '2026-12-22'], [1342, null]);
+  assert.match(fxQuote(NOW_THU, { regularMarketPrice: 1, regularMarketTime: utc('2026-12-22T09:00') }, weekday).skip, /old on a trading day/);
+});
+
+test('labels: dayLabel and timeWord at a simulated 04:50 KST Thursday', () => {
+  assert.equal(dayLabel(kst('2026-12-23T15:30'), NOW_THU), '어제');
+  assert.equal(dayLabel(kst('2026-12-22T15:30'), NOW_THU), '12월 22일(화)');
+  assert.deepEqual([4, 8, 14, 21].map((h) => timeWord(kst(`2026-12-24T${String(h).padStart(2, '0')}:00`))), ['새벽', '오전', '오후', '저녁']);
+});
+
+test('Korean stocks at a simulated 04:50 KST with null candles quote 어제(Wed) vs Tue', () => {
+  const cal = koreanCalendar(NOW_THU, NAVER_KOSPI.map((r) => r.localTradedAt), []);
+  const r = pickKoreanPair(NOW_THU, cal, [
+    { date: '2026-12-23', close: 1177000, src: 'yahoo-meta' },
+    ...naverDerivedPrevCloses(NAVER_HYNIX.slice(1)),
+  ]);
+  assert.equal(dayLabel(kst(`${r.last.date}T12:00`), NOW_THU), '어제');
+  assert.equal(dayLabel(kst(`${r.prev.date}T12:00`), NOW_THU), '12월 22일(화)');
 });
