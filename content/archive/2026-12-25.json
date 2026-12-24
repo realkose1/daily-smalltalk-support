@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-25",
+  "dateLabel": "12월 25일 금요일",
+  "generatedAt": "2026-12-24T19:50:36.206Z",
+  "topics": [
+    {
+      "id": "xmas-day",
+      "cat": "시즌",
+      "subtopic": "기념일",
+      "label": "성탄절",
+      "color": "#B71C1C",
+      "title": "메리 크리스마스, 오늘 하루 어떻게 보내세요?",
+      "desc": "서울은 대체로 맑고 낮 최고가 1°예요.",
+      "reason": "금요일에 겹친 공휴일이라 사흘 연휴가 시작돼요.",
+      "special": true,
+      "questions": [
+        "올해 크리스마스엔 주로 뭐 하면서 보내세요?",
+        "어릴 때 크리스마스 아침에 기억나는 장면 있어요?",
+        "크리스마스에 꼭 먹는 음식이 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "메리 크리스마스예요! 연휴 첫날인데 뭐 하실 계획이세요?",
+          "follow": "저는 연휴 끝나고 뭐 했는지 듣는 것도 재밌더라고요. 연말엔 어떻게 보내실 거예요?",
+          "caution": "종교나 연애 유무를 캐묻는 말은 피하세요."
+        },
+        "friend": {
+          "opener": "메리 크리스마스! 오늘 뭐 해?",
+          "follow": "어릴 때 크리스마스 선물로 제일 좋았던 거 뭐였어?",
+          "caution": "혼자 보내는 친구에게 왜 약속 없냐고 묻지 마."
+        },
+        "date": {
+          "opener": "메리 크리스마스예요. 오늘 같은 날 보통 뭐 하며 보내세요?",
+          "follow": "어릴 때 크리스마스 기억 중에 제일 남는 게 있어요?",
+          "caution": "크리스마스 약속 여부나 연애사를 파고들지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Christmas_Eve_dinner_table_with_Christmas_food_01.jpg/1280px-Christmas_Eve_dinner_table_with_Christmas_food_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_dinner_table_with_Christmas_food_01.jpg"
+      }
+    },
+    {
+      "id": "snow-xmas",
+      "cat": "날씨",
+      "subtopic": "눈",
+      "label": "폭설",
+      "color": "#1565C0",
+      "title": "성탄절에 충청·호남에 최대 30㎝ 폭설이 온대요",
+      "desc": "서해안엔 오늘 오후부터 한파도 같이 온대요.",
+      "reason": "서울은 맑지만 연휴 이동 계획에 영향이 있을 수 있어요.",
+      "questions": [
+        "눈 오는 날엔 어떤 노래가 떠오르세요?",
+        "눈 많이 온 날 기억나는 에피소드 있으세요?",
+        "화이트 크리스마스 하면 어디서 보고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "성탄절에 호남엔 30㎝ 폭설이 온다던데요. 연휴 이동은 괜찮으세요?",
+          "follow": "서울은 맑은데 지방은 눈이 많이 온대요.",
+          "caution": "지역 피해 얘기를 가볍게 다루지 마세요."
+        },
+        "friend": {
+          "opener": "호남엔 성탄절에 눈이 30㎝ 온대. 화이트 크리스마스 맞네.",
+          "follow": "눈 오면 제일 먼저 뭐 하고 싶어?",
+          "caution": "운전 갈 친구에게 겁주지 마."
+        },
+        "date": {
+          "opener": "성탄절에 눈이 많이 온다던데, 눈 좋아하세요?",
+          "follow": "눈 오는 날 가보고 싶은 데 있어요?",
+          "caution": "날씨 불평만 늘어놓지 마세요."
+        }
+      },
+      "source": {
+        "title": "[오늘 날씨] 곳곳 '화이트 크리스마스'…충청·호남 최대 30㎝ '폭설'",
+        "outlet": "청년일보",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55VHBKNWFPU3VsQ2swMVBJeG9MM1czdW1RMVBHcUJMZjdPekcxT050TnVPTkNwdnJJbmF6M2c3Nm11bkR1X0xXMGhXQ1hRMGtTWHFyV203Q0JIejJGVS1PYTh2ZkFiMnM?oc=5"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Korea_2004-03-07_NASA_MODIS_Terra_1km.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg/1280px-Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "LERK",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul-metro-425-Hoehyeon-station-entrance-2-20181124-080908.jpg"
+      }
+    },
+    {
+      "id": "ai-singer",
+      "cat": "문화",
+      "subtopic": "음악",
+      "label": "AI가수",
+      "color": "#6A1B9A",
+      "title": "AI 가수가 저작권료를 받는다는데, 들어 보셨어요?",
+      "desc": "'머무르'가 1위를 하며 창작 기여도 문제가 나왔대요.",
+      "reason": "연말 음악 결산과 시상 얘기가 나오는 시기예요.",
+      "questions": [
+        "AI가 만든 노래 들어 보신 적 있어요?",
+        "AI 노래도 저작권료를 받는 게 맞다고 보세요?",
+        "요즘 자주 듣는 노래는 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "AI 가수가 저작권료를 받는대요. 들어 보셨어요?",
+          "follow": "사람 창작 기여도를 어떻게 재야 하는지가 쟁점이래요.",
+          "caution": "특정 가수를 깎아내리지 마세요."
+        },
+        "friend": {
+          "opener": "AI 가수가 저작권료 받는대. 들어 봤어?",
+          "follow": "'머무르'가 1위까지 했대. 노래 어때?",
+          "caution": "취향 무시하는 말은 하지 마."
+        },
+        "date": {
+          "opener": "요즘 AI가 만든 노래도 있다는데 들어 보셨어요?",
+          "follow": "평소 어떤 음악 즐겨 들으세요?",
+          "caution": "기술 논쟁으로 빠지지 마세요."
+        }
+      },
+      "source": {
+        "title": "저작권료 받는 ‘AI 가수’… “사람의 창작 기여도 측정 중요해져”",
+        "outlet": "서울신문",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0hOUmtmNVR1Y0JOZm9FZmtjUjRYRXpzQ28zdmlDMGEyS0liZE9qQ1h4SGt0V0tEM2RlOEFPZ2J1NTFEc3hLUjZvS0d3a2hMYWxKekRXRVNGVnh5cFRhTXowMGpNWjIyQko3bHd3SUFzVnJ3ZmhOYUw1ZjNaTWZLNg?oc=5"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Girl_in_headphones_%28cropped%29.jpg/1280px-Girl_in_headphones_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "xmas-movie",
+      "cat": "문화",
+      "subtopic": "영화",
+      "label": "성탄영화",
+      "color": "#AD1457",
+      "title": "크리스마스에 보기 좋은 넷플릭스 영화 5편이 나왔대요",
+      "desc": "20년 넘게 사랑받은 단골 영화들도 있대요.",
+      "reason": "연휴 첫날이라 집에서 영화 한 편 볼 시간이 있어요.",
+      "questions": [
+        "매년 크리스마스에 다시 보는 영화 있으세요?",
+        "연휴에 정주행할 작품 정하셨어요?",
+        "영화는 집이 좋아요, 극장이 좋아요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "크리스마스 영화 추천 5편이 올라왔더라고요. 보세요?",
+          "follow": "20년 넘은 단골 영화도 있대요.",
+          "caution": "스포일러는 조심하세요."
+        },
+        "friend": {
+          "opener": "크리스마스 영화 추천 떴더라. 오늘 뭐 볼래?",
+          "follow": "매년 다시 보는 영화 있어?",
+          "caution": "영화 취향 비웃지 마."
+        },
+        "date": {
+          "opener": "크리스마스엔 영화 보세요?",
+          "follow": "좋아하는 영화 장르가 뭐예요?",
+          "caution": "영화 취향을 평가하지 마세요."
+        }
+      },
+      "source": {
+        "title": "크리스마스를 ‘적당히’ 즐기고 싶은 이들을 위한 넷플릭스 영화 5",
+        "outlet": "보그 코리아 (Vogue Korea)",
+        "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOazVGZTd3T0lRd3hJOTkwb0licXFSMW9OcF9KOUpYY2Y4aUhzWUFTWGtRc3otOGlvSk1ucTZ0RC1ZSEJnR2ZNS3o1VUxVUGxmanFjR095M3pVOW9QVEdlZWxHV0lmN2M1OWtadVZDNjZEV2kzZWtSamlRVHhoSzQ3NG43NG4yTkV4NzZWdkR2RTRURWdYam1rLTVUZDFDb29ER04taThEaDFiejBlYjRDaFF3WFpISzBXSWlTTUMwU003N3ZROTZ2bHNSaGFtS3ctU0RGNkxoeG9kWUNGMTJKMl9odEZpamhIS0Z4dHRuVGN4cVBxWGxERFdaQmUxeHZyV2x1MWxUaGxORkZTWkF5QWZzTWhsbzJJbllZdHMzVlFrTU10Z2hnd285OGtfNzVlQ3FlazVsNDJkMmFFY2dQLUhKcGtmdGV5ZEFjZHJyR2g?oc=5"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Snowy_Sainte-Famille_Street_in_Quebec_City.jpg/1280px-Snowy_Sainte-Famille_Street_in_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "tangerine-night",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "군귤",
+      "color": "#E65100",
+      "title": "연휴 첫날 저녁엔 뭐 드실 거예요?",
+      "desc": "서울은 낮에도 최고 1°로 영하권이에요.",
+      "reason": "금요일부터 사흘 연휴가 시작돼요.",
+      "questions": [
+        "추운 날엔 어떤 따뜻한 음식이 당기세요?",
+        "연휴 동안 꼭 해 먹고 싶은 요리 있어요?",
+        "겨울에만 먹는 음식 중 최애는요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "연휴 첫날 저녁엔 뭐 드실 거예요?",
+          "follow": "이렇게 추우면 뜨끈한 국물이 당기지 않아요?",
+          "caution": "식성이나 다이어트를 지적하지 마세요."
+        },
+        "friend": {
+          "opener": "오늘 저녁 뭐 먹을래?",
+          "follow": "겨울에 제일 좋아하는 음식 뭐야?",
+          "caution": "메뉴 고를 때 결정을 떠넘기지 마."
+        },
+        "date": {
+          "opener": "추운 날엔 어떤 음식이 당기세요?",
+          "follow": "겨울에만 먹는 최애 음식이 있어요?",
+          "caution": "음식 취향을 평가하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Caserma_Del_Din_Warrior_Restaurant_hosts_Thanksgiving_meal_%288136023%29.jpg/1280px-Caserma_Del_Din_Warrior_Restaurant_hosts_Thanksgiving_meal_%288136023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Meal_in_a_restaurant_%288532812694%29.jpg/1280px-Meal_in_a_restaurant_%288532812694%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Guillaume Speurt from Vilnius, Lithuania",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meal_in_a_restaurant_(8532812694).jpg"
+      }
+    },
+    {
+      "id": "cybercab",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "사이버캡",
+      "color": "#C62828",
+      "title": "테슬라 사이버캡이 개인에게 처음 인도됐대요",
+      "desc": "운전대도 페달도 없이 혼자 집을 찾아갔대요.",
+      "reason": "연휴 드라이브 계획 세우는 분들이 많은 때예요.",
+      "questions": [
+        "운전대 없는 차 타 보실래요?",
+        "자율주행 차에서 뭐 하고 싶으세요?",
+        "차가 집까지 알아서 오면 뭐가 제일 편할까요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "테슬라 사이버캡이 개인에게 첫 인도됐대요. 보셨어요?",
+          "follow": "운전대도 페달도 없대요.",
+          "caution": "테슬라 주가 전망은 피하세요."
+        },
+        "friend": {
+          "opener": "테슬라 사이버캡이 개인한테 처음 인도됐대. 운전대도 없다더라.",
+          "follow": "너라면 타 볼래?",
+          "caution": "사고 걱정을 과장하지 마."
+        },
+        "date": {
+          "opener": "운전대 없는 자율주행차가 개인에게 인도됐대요. 타 보고 싶으세요?",
+          "follow": "차 타고 가고 싶은 드라이브 코스 있어요?",
+          "caution": "차 가격을 캐묻지 마세요."
+        }
+      },
+      "source": {
+        "title": "“집까지 보낼테니 알아서 받으세요”…테슬라 자율주행 사이버캡, 개인에 첫 판매",
+        "outlet": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iYU5HSHZjV013QTZCWTd3UGlmLXFVNXlvZGw4M2NqWl9HanFtTzRsbVVWQWM1TFE3dVYwTTdhV0szODExWk1oMEwzbVdMdw?oc=5"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tesla_Cybercab_001.jpg/1280px-Tesla_Cybercab_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "dessert-kbs",
+      "cat": "경제",
+      "subtopic": "주식·투자",
+      "label": "코스피",
+      "color": "#1A237E",
+      "title": "코스피가 어제 0.4% 올랐다던데, 주식 하세요?",
+      "desc": "종가는 5,246이고 삼성전자는 1.6% 올랐어요.",
+      "reason": "연말 마지막 장을 앞두고 있어요.",
+      "questions": [
+        "올해 투자 성적은 어떠셨어요?",
+        "주식 말고 재테크 뭐 하세요?",
+        "내년엔 어떤 소비 습관을 바꿔 보고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "코스피가 어제 0.4% 올랐대요. 주식 하세요?",
+          "follow": "삼성전자도 1.6% 올랐다더라고요.",
+          "caution": "종목 추천은 하지 마세요."
+        },
+        "friend": {
+          "opener": "코스피 어제 0.4% 올랐대. 너 주식 해?",
+          "follow": "올해 수익 어땠어?",
+          "caution": "손익 금액 캐묻지 마."
+        },
+        "date": {
+          "opener": "요즘 재테크 하세요?",
+          "follow": "적금이나 투자 중에 관심 가는 게 있어요?",
+          "caution": "수익 자랑이나 추천은 피하세요."
+        }
+      },
+      "source": {
+        "title": "코스피 지수",
+        "outlet": "네이버 증권",
+        "url": "https://m.stock.naver.com/domestic/index/KOSPI/total"
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "hyolee2",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG"
+      }
+    },
+    {
+      "id": "birdy",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "AI비서",
+      "color": "#2E7D32",
+      "title": "네이버 AI 비서 '버드'가 일주일 만에 앱 1위래요",
+      "desc": "구글 생산성 앱 부문에서 챗GPT도 제쳤다고 해요.",
+      "reason": "연휴에 새 앱 깔아 보기 좋은 시간이 생겼어요.",
+      "questions": [
+        "AI 비서 앱 써 보신 거 있어요?",
+        "AI한테 제일 자주 시키는 일이 뭐예요?",
+        "AI 비서가 대신해 줬으면 하는 일은요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "네이버 AI 비서 '버드'가 출시 일주일 만에 1위래요. 써 보셨어요?",
+          "follow": "챗GPT도 제쳤다더라고요.",
+          "caution": "특정 회사 우열을 단정하지 마세요."
+        },
+        "friend": {
+          "opener": "네이버 '버드' 앱 1위래. 써 봤어?",
+          "follow": "AI한테 뭐 시켜 봤어?",
+          "caution": "개인정보 입력 얘기는 가볍게 하지 마."
+        },
+        "date": {
+          "opener": "요즘 AI 비서 앱 쓰세요?",
+          "follow": "어떤 걸 제일 자주 시키세요?",
+          "caution": "기술 용어를 늘어놓지 마세요."
+        }
+      },
+      "source": {
+        "title": "네이버 AI 비서 ‘버드’, 출시 일주일 만에 구글 생산성 앱 1위",
+        "outlet": "매일일보",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04ZllTZ3RNbzFmZmJMYVlVN3Ntalc1SDNXQWMtNmpQZnc4TkRXMEJZUkpkbENHZmRxU1RzZGFfdXNDT1d4dDQwckxDNUNjTzJNQkl0NmJDTjBZckRkMkZyTjE4cEQ?oc=5"
+      }
+    }
+  ]
+}
