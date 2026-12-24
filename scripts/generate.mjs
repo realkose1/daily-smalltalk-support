@@ -77,6 +77,10 @@ import {
   COVER_POOL_PATH, loadCoverPool, poolMatches, poolFallbacks,
   isSoccerCard, soccerQuery, offTopicFor,
 } from './cover-reports.mjs';
+import {
+  isClosedDay, yahooMetaClose, yahooCandles, naverIndexCloses, naverDerivedPrevCloses,
+  koreanCalendar, pickKoreanPair, finishedCandles,
+} from './market-freshness.mjs';
 
 const MODEL = 'claude-sonnet-5-5'; // reliable "exactly 5 + concise"; bump to opus for max quality
 
@@ -651,26 +655,80 @@ function kstDayLabel(epochSec) {
   return `${m}월 ${day}일(${wd})`;
 }
 
+// Korean symbols are paired by completed trading day (market-freshness.mjs):
+// Yahoo's newest daily candles are still null at 04:50 KST, so the close is
+// filled from Yahoo's meta and Naver, and a line whose latest session or the
+// one before it has no close is left out instead of quoting an old one.
+const getJson = async (url) => {
+  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(8000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.json();
+};
+const dayLabelOf = (isoDate) => {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  return kstDayLabel(Date.UTC(y, m - 1, d, 3) / 1000); // 12:00 KST that day
+};
+
 async function getMarkets() {
+  const nowSec = Math.floor(now.getTime() / 1000);
   const lines = [];
+  let naverIdx = [];
+  try {
+    const rows = await getJson('https://m.stock.naver.com/api/index/KOSPI/price?pageSize=8&page=1');
+    naverIdx = Array.isArray(rows) ? rows : [];
+  } catch (e) {
+    console.log(`markets: naver KOSPI unavailable (${e.message})`);
+  }
   for (const [sym, name, unit] of MARKET_SYMBOLS) {
     try {
-      const r = await fetch(
-        `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=1d`,
-        { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(8000) },
-      );
-      if (!r.ok) continue;
-      const j = await r.json();
-      const res = j.chart?.result?.[0];
-      const ts = res?.timestamp || [];
-      // Pair each close with its own timestamp BEFORE dropping nulls, so the
-      // date we report belongs to the close we report.
-      const pts = (res?.indicators?.quote?.[0]?.close || [])
-        .map((c, i) => ({ c, t: ts[i] }))
-        .filter((p) => p.c != null && p.t != null);
-      if (pts.length < 2) continue;
-      const prev = pts[pts.length - 2];
-      const last = pts[pts.length - 1];
+      let yres = null;
+      try {
+        yres = (await getJson(
+          `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=1d`,
+        )).chart?.result?.[0];
+      } catch (e) {
+        console.log(`markets: ${sym} yahoo unavailable (${e.message})`);
+      }
+      const candles = yahooCandles(yres);
+      let last, prev;
+      if (sym.endsWith('.KS') || sym === '^KS11') {
+        let stockRows = [];
+        if (sym.endsWith('.KS')) {
+          try {
+            const rows = await getJson(`https://m.stock.naver.com/api/stock/${sym.slice(0, -3)}/price?pageSize=8&page=1`);
+            stockRows = Array.isArray(rows) ? rows : [];
+          } catch (e) {
+            console.log(`markets: ${sym} naver unavailable (${e.message})`);
+          }
+        }
+        const calendar = koreanCalendar(nowSec, naverIdx.map((r) => r.localTradedAt), candles.map((c) => c.date));
+        const meta = yahooMetaClose(yres?.meta);
+        const pair = pickKoreanPair(nowSec, calendar, [
+          ...(sym === '^KS11' ? naverIndexCloses(naverIdx) : []),
+          ...candles.filter((c) => c.close != null).map((c) => ({ date: c.date, close: c.close, src: 'yahoo' })),
+          ...(meta ? [meta] : []),
+          // Past stock rows' closePrice is not the KRX close; only the derived previous close is used.
+          ...naverDerivedPrevCloses(stockRows.filter((r) => isClosedDay(r.localTradedAt, nowSec))),
+        ]);
+        if (pair.skip) {
+          console.log(`markets: ${sym} omitted — ${pair.skip}`);
+          continue;
+        }
+        ({ last, prev } = pair);
+        console.log(`markets: ${sym} ${last.date} ${last.close} (${last.src}) vs ${prev.date} ${prev.close} (${prev.src})`);
+        last = { c: last.close, label: dayLabelOf(last.date) };
+        prev = { c: prev.close, label: dayLabelOf(prev.date) };
+      } else {
+        // 24h markets: only finished daily candles count as a close.
+        const two = finishedCandles(candles, nowSec);
+        if (!two.length) {
+          console.log(`markets: ${sym} omitted — fewer than two finished daily candles`);
+          continue;
+        }
+        console.log(`markets: ${sym} ${two[1].date} ${two[1].close} (yahoo) vs ${two[0].date} ${two[0].close} (yahoo)`);
+        prev = { c: two[0].close, label: kstDayLabel(two[0].t) };
+        last = { c: two[1].close, label: kstDayLabel(two[1].t) };
+      }
       const pct = ((last.c - prev.c) / prev.c) * 100;
       const big = Math.abs(pct) >= (sym === '^KS11' ? 1.5 : sym === 'KRW=X' ? 1 : 3);
       // Spell the direction out in Korean and quote the size unsigned. Handing
@@ -688,10 +746,10 @@ async function getMarkets() {
               : ''
           : '';
       lines.push(
-        `${name}: ${marketValue(unit, last.c)} — ${kstDayLabel(last.t)} 종가 기준, 직전 거래일(${kstDayLabel(prev.t)}) 대비 ${Math.abs(pct).toFixed(1)}% ${dir}${note}${big ? ' ★큰 변동' : ''}`,
+        `${name}: ${marketValue(unit, last.c)} — ${last.label} 종가 기준, 직전 거래일(${prev.label}) 대비 ${Math.abs(pct).toFixed(1)}% ${dir}${note}${big ? ' ★큰 변동' : ''}`,
       );
-    } catch {
-      // skip symbol on failure
+    } catch (e) {
+      console.log(`markets: ${sym} skipped (${e.message})`);
     }
   }
   return lines.length ? lines : null;
