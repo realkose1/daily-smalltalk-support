@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-26",
+  "dateLabel": "12월 26일 토요일",
+  "generatedAt": "2026-12-25T19:50:15.449Z",
+  "topics": [
+    {
+      "id": "gayo-daejeon-30",
+      "cat": "문화",
+      "subtopic": "음악",
+      "label": "가요대전",
+      "color": "#6A1B4D",
+      "title": "SBS 가요대전이 30주년 무대를 열었대요",
+      "desc": "샤이니와 스트레이 키즈가 총출동했대요.",
+      "reason": "쉬는 토요일이라 놓친 무대를 돌려 볼 시간이 있어요.",
+      "questions": [
+        "가요대전에서 다시 보고 싶은 무대 있으세요?",
+        "연말 가요 무대 중에 아직도 기억나는 건 뭐예요?",
+        "올해 제일 많이 들은 노래는 뭐였어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "SBS 가요대전이 벌써 30주년이래요. 보셨어요?",
+          "follow": "샤이니랑 스트레이 키즈도 나왔대요. 연말 무대는 챙겨 보시는 편이에요?",
+          "caution": "특정 가수의 외모나 실력을 깎아내리는 말은 피하세요."
+        },
+        "friend": {
+          "opener": "가요대전 30주년이래. 너 봤어?",
+          "follow": "샤이니랑 스키즈 다 나왔대. 무대 영상 뭐부터 볼래?",
+          "caution": "친구가 좋아하는 팀을 다른 팀과 비교하지 마세요."
+        },
+        "date": {
+          "opener": "SBS 가요대전이 30주년이라던데, 연말 무대 좋아하세요?",
+          "follow": "예전 연말 무대 중에 기억에 남는 노래 있으세요?",
+          "caution": "아이돌 좋아하는 취향을 가볍게 넘겨짚지 마세요."
+        }
+      },
+      "source": {
+        "title": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
+        "outlet": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hUHlwdk5uekk5WC00bGFpT2Z6MnVYV0F1SDFIV21LYVdZQnI0a0IwZ1hQa1RJcGFNZFFpckFWVzl6WlgwWDlWejRyQkRIYll1MEZySU05aURDdG8?oc=5"
+      },
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/1/10/%28Marie_Claire_Korea%29_We%2C_SHINee_-_Video_46s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageCredit": {
+        "author": "Marie Claire Korea",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Marie_Claire_Korea)_We,_SHINee_-_Video_46s.jpg"
+      }
+    },
+    {
+      "id": "best-spending",
+      "cat": "경제",
+      "subtopic": "소비습관",
+      "label": "올해소비",
+      "color": "#4A2C2A",
+      "title": "올해 쓴 돈 중에 제일 안 아까운 건 뭐예요?",
+      "desc": "성탄 선물에 송년회까지 지출이 겹치는 연말이에요.",
+      "reason": "12월 끝자락이라 한 해 씀씀이가 거의 다 나왔어요.",
+      "questions": [
+        "올해 산 것 중에 제일 잘 산 건 뭐예요?",
+        "돈을 아끼지 않는 분야가 있으세요?",
+        "내년에는 어디에 쓰는 돈을 줄이고 싶으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "올해 산 것 중에 제일 만족한 거 있으세요?",
+          "follow": "업무할 때 쓰는 물건 중에도 잘 샀다 싶은 게 있어요?",
+          "caution": "가격이나 연봉, 저축액은 묻지 마세요."
+        },
+        "friend": {
+          "opener": "너 올해 돈 쓴 것 중에 뭐가 제일 안 아까웠어?",
+          "follow": "반대로 사 놓고 안 쓰는 것도 있어?",
+          "caution": "친구의 소비를 낭비라고 평가하지 마세요."
+        },
+        "date": {
+          "opener": "올해 '이건 정말 잘 샀다' 싶은 게 있으셨어요?",
+          "follow": "물건보다 경험에 쓰는 편이세요? 기억나는 게 있으면 궁금해요.",
+          "caution": "재산이나 씀씀이 규모를 떠보는 질문은 피하세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Workers_installing_Christmas_illuminations_in_Hiroo_main_shopping_street.jpg/1280px-Workers_installing_Christmas_illuminations_in_Hiroo_main_shopping_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%C3%9Ajbuda%2C_Allee_Shopping_Center%2C_interior%2C_Christmas_tree_2025.jpg/1280px-%C3%9Ajbuda%2C_Allee_Shopping_Center%2C_interior%2C_Christmas_tree_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Elekes Andor",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%9Ajbuda,_Allee_Shopping_Center,_interior,_Christmas_tree_2025.jpg"
+      }
+    },
+    {
+      "id": "white-panda",
+      "cat": "일상",
+      "subtopic": "동물",
+      "label": "흰 판다",
+      "color": "#2F4F4F",
+      "title": "온몸이 새하얀 판다가 야생에서 어른이 됐대요",
+      "desc": "중국 쓰촨에서 7년 동안 추적한 기록이래요.",
+      "reason": "한파에 집에 머문다면 사진을 찾아볼 틈이 있는 주말이에요.",
+      "questions": [
+        "흰 판다 사진 보셨어요?",
+        "실제로 한 번 보고 싶은 동물이 있으세요?",
+        "요즘 자주 찾아보는 동물 영상 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "온몸이 하얀 판다가 있대요. 신기하더라고요.",
+          "follow": "야생에서 9살까지 살아 있는 게 확인됐대요.",
+          "caution": "동물 얘기에 관심이 없어 보이면 길게 끌지 마세요."
+        },
+        "friend": {
+          "opener": "새하얀 판다 얘기 들었어? 눈 주변 검은 무늬도 없나 봐.",
+          "follow": "7년이나 지켜봤대. 너는 직접 보고 싶은 동물 뭐야?",
+          "caution": "사진을 안 본 친구에게 생김새를 단정해서 말하지 마세요."
+        },
+        "date": {
+          "opener": "야생에서 새하얀 판다가 어른으로 자랐대요. 동물 좋아하세요?",
+          "follow": "동물원이나 수족관에 가면 제일 먼저 보러 가는 동물이 있으세요?",
+          "caution": "상대의 반려동물 유무를 꼬치꼬치 묻지 마세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Giant_Panda_at_Chengdu_Panda_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg/1280px-Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg"
+      }
+    },
+    {
+      "id": "vitamin-d",
+      "cat": "건강",
+      "subtopic": "컨디션·피로",
+      "label": "비타민D",
+      "color": "#A65A00",
+      "title": "성인 10명 중 4명이 비타민D 부족이래요",
+      "desc": "청년층에서는 그 비율이 68.7%나 된대요.",
+      "reason": "낮에도 영하권이라 햇볕 쬐러 나가기 쉽지 않아요.",
+      "questions": [
+        "하루에 햇볕 쬐는 시간이 얼마나 되세요?",
+        "꾸준히 챙겨 먹는 영양제 있으세요?",
+        "겨울에 컨디션 관리하는 방법이 있어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "성인 10명 중 4명이 비타민D가 부족하대요.",
+          "follow": "청년층은 비율이 더 높대요. 점심에 잠깐이라도 걸으세요?",
+          "caution": "동료의 건강 상태나 검진 결과는 묻지 마세요."
+        },
+        "friend": {
+          "opener": "비타민D 부족한 사람이 그렇게 많대. 너 영양제 먹어?",
+          "follow": "청년층은 68.7%래. 우리 낮에 좀 나가야겠다.",
+          "caution": "특정 영양제를 꼭 먹으라고 권하지 마세요."
+        },
+        "date": {
+          "opener": "겨울엔 햇볕 볼 일이 적네요. 낮에 산책하는 거 좋아하세요?",
+          "follow": "날 풀리면 걷고 싶은 동네가 있으세요?",
+          "caution": "상대의 몸 상태나 생활 습관을 평가하지 마세요."
+        }
+      },
+      "source": {
+        "title": "성인 10명 중 4명 비타민D 부족…청년층 68.7%",
+        "outlet": "전남일보|진일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WWC10bDVZY2NZVVZQcE5zdzEyM3JVU2xFT0dWNVZwZDlNeTc0dW9ib0dJZUhud2p5bkFHMmU0X3d4NVhsZlN1R29tTXBuN2I5WlZCNWpCM0VMUk1kTW5ncjQ3NVhMOVg3aFpmOE9tNA?oc=5"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Healthy_Vegetables_%28Unsplash%29.jpg/1280px-Healthy_Vegetables_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg/1280px-Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "formulatehealth",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg"
+      }
+    },
+    {
+      "id": "openai-device",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "AI 기기",
+      "color": "#1F3A5F",
+      "title": "오픈AI의 첫 AI 기기가 곧 나온대요",
+      "desc": "애플 출신 디자이너와 손잡고 만든대요.",
+      "reason": "성탄절 다음 날이라 선물로 받은 새 기기 얘기도 나와요.",
+      "questions": [
+        "AI 기기가 생기면 뭘 제일 먼저 시켜 보고 싶으세요?",
+        "요즘 AI는 주로 어디에 쓰세요?",
+        "최근에 산 전자기기 중에 잘 쓰는 건 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오픈AI가 첫 AI 기기를 곧 내놓는대요.",
+          "follow": "애플 출신 디자이너랑 같이 한대요. 어떤 모양일지 궁금하더라고요.",
+          "caution": "아직 안 나온 제품의 가격이나 기능을 단정하지 마세요."
+        },
+        "friend": {
+          "opener": "챗GPT 만든 데서 기기도 낸대. 들었어?",
+          "follow": "나오면 살 거야, 아니면 남들 후기 보고 살 거야?",
+          "caution": "친구가 쓰는 기기를 낮춰 말하지 마세요."
+        },
+        "date": {
+          "opener": "오픈AI가 AI 기기를 낸다던데, 새 기기에 관심 있으세요?",
+          "follow": "평소에 제일 손이 자주 가는 물건은 뭐예요?",
+          "caution": "사양 얘기를 혼자 길게 늘어놓지 마세요."
+        }
+      },
+      "source": {
+        "title": "오픈AI, 첫 AI 기기 출시 임박…애플 출신 디자이너와 손잡고 하드웨어 도전",
+        "outlet": "이코노미스트",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fcUhwQUo3ZlR6OVRoTXJxZTdrNExlUFBvWGRKRURUdDA0Yk9mZWJKd2ZQZ0VleFZaUThJWUNYSG5Md1VrUk5ORFdlRTE3REtPY090ckJwbWVWOWNtZGRPRXpR?oc=5"
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg/1280px-OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Jernej Furman from Slovenia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg"
+      }
+    },
+    {
+      "id": "oh-hyeongyu-goal",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "9호골",
+      "color": "#8B0000",
+      "title": "오현규가 시즌 9호골을 터뜨렸대요",
+      "desc": "소속팀 베식타시는 튀르키예컵 16강에 올랐대요.",
+      "reason": "두 자릿수 득점까지 딱 한 골이 남았어요.",
+      "questions": [
+        "오현규 9호골 장면 보셨어요?",
+        "해외파 경기는 챙겨 보시는 편이에요?",
+        "직접 경기장에서 보고 싶은 종목 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오현규 선수가 시즌 9호골을 넣었대요.",
+          "follow": "3시즌 연속 두 자릿수 득점까지 한 골 남았대요.",
+          "caution": "축구를 안 보는 동료에게 전술 얘기를 길게 하지 마세요."
+        },
+        "friend": {
+          "opener": "오현규 또 넣었대. 벌써 9호골이야.",
+          "follow": "한 골만 더 넣으면 두 자릿수래. 너 요즘 축구 챙겨 봐?",
+          "caution": "이적설은 확정된 것처럼 말하지 마세요."
+        },
+        "date": {
+          "opener": "오현규 선수가 골을 넣었다던데, 축구 보세요?",
+          "follow": "경기장에 직접 가 본 종목 있으세요?",
+          "caution": "스포츠를 잘 모른다고 가르치려 들지 마세요."
+        }
+      },
+      "source": {
+        "title": "\"K팝 스타처럼 등장\" 오현규 9호골…‘토트넘 영입’ 추진설까지",
+        "outlet": "JTBC",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jcmt6YlVIRDc1TUpIaUNBYjZUaUtaN1MxMGYtRDZwQ2JPWkJ5dzZUWWpNR1Fyc05BM0lOZnMwaGxJY2dhOGRWWTVVRUxIdUVKU01SdQ?oc=5"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Be%C5%9Fikta%C5%9F_footballteam_photo_%28November_2017%29.jpg/1280px-Be%C5%9Fikta%C5%9F_footballteam_photo_%28November_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "cold-gear",
+      "cat": "날씨",
+      "subtopic": "추위",
+      "label": "보온템",
+      "color": "#0B3D91",
+      "title": "영하 14도인데, 나갈 때 뭐부터 챙기세요?",
+      "desc": "맑은 하늘에도 낮 최고가 영하 8도에 그쳐요.",
+      "reason": "송년 약속이 있는 연말이라 밤길에 나설 일도 생겨요.",
+      "questions": [
+        "겨울에 이것만큼은 꼭 챙기는 보온템이 뭐예요?",
+        "추위 타는 편이세요, 더위 타는 편이세요?",
+        "지금까지 겪은 제일 추웠던 기억은 언제예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 서울이 영하 14도까지 내려갔대요. 추위 많이 타세요?",
+          "follow": "사무실에서 쓰는 보온템 중에 괜찮은 거 있으세요?",
+          "caution": "옷차림이나 체형을 두고 말하지 마세요."
+        },
+        "friend": {
+          "opener": "밖에 영하 14도래. 너 오늘 나가?",
+          "follow": "핫팩파야, 내복파야? 하나만 고르면?",
+          "caution": "추위 타는 걸 유난스럽다고 놀리지 마세요."
+        },
+        "date": {
+          "opener": "오늘 정말 춥네요. 오시는 길 괜찮으셨어요?",
+          "follow": "이런 날 몸 녹일 때 찾는 음료가 있으세요?",
+          "caution": "추운 데서 오래 걷는 일정을 고집하지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Snowy_Sainte-Famille_Street_in_Quebec_City.jpg/1280px-Snowy_Sainte-Famille_Street_in_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "year-end-last-weekend",
+      "cat": "시즌",
+      "subtopic": "연말연시",
+      "label": "막주말",
+      "color": "#14532D",
+      "title": "올해 마지막 주말, 뭘 하고 넘기고 싶으세요?",
+      "desc": "오늘이 지나면 2026년은 닷새 남아요.",
+      "reason": "다음 주 금요일이면 벌써 새해 첫날이에요.",
+      "questions": [
+        "올해가 가기 전에 꼭 하고 싶은 일이 있으세요?",
+        "올해 제일 기억에 남는 하루는 언제였어요?",
+        "새해 첫날은 어떻게 보내는 편이세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "올해도 며칠 안 남았네요. 연말에 계획 있으세요?",
+          "follow": "새해 첫날은 주로 어떻게 보내세요?",
+          "caution": "올해 업무 성과를 따져 묻는 흐름은 피하세요."
+        },
+        "friend": {
+          "opener": "올해 마지막 주말이래. 너 뭐 하고 넘길 거야?",
+          "follow": "올해 제일 잘한 일 하나만 꼽으면 뭐야?",
+          "caution": "못 이룬 새해 목표를 들추지 마세요."
+        },
+        "date": {
+          "opener": "올해 마지막 주말이네요. 올해 제일 즐거웠던 일은 뭐였어요?",
+          "follow": "내년에 새로 해 보고 싶은 게 있으세요?",
+          "caution": "나이를 앞세운 새해 얘기는 꺼내지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/New_Year_2009_at_Zojoji.jpg/1280px-New_Year_2009_at_Zojoji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Myeongdong_Crowd_at_Christmas%2C_Seoul.jpg/1280px-Myeongdong_Crowd_at_Christmas%2C_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Ken Eckert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myeongdong_Crowd_at_Christmas,_Seoul.jpg"
+      }
+    }
+  ]
+}
