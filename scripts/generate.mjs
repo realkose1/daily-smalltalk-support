@@ -33,7 +33,7 @@
 //     content/cover-reports.md lists them — see scripts/cover-reports.mjs.
 //     content/cover-blocklist.json (covers pulled by hand) joins the same blocklist.
 //   - Cover judge: every photo search above picks by keyword overlap on file
-//     names, so before a deck ships one cheap Haiku call LOOKS at the top few
+//     names, so before a deck ships one Sonnet call LOOKS at the top few
 //     candidates of every card (330px thumbnails) next to its Korean title and
 //     rates each good / ok / wrong; the best good, else ok, ships — only a card
 //     where everything is clearly wrong loses its photo. TMDB posters are not
@@ -107,10 +107,11 @@ if (EFFORT && !EFFORTS.includes(EFFORT)) {
 const PRICE = { in: 2, cacheWrite: 2.5, cacheRead: 0.2, out: 10 };
 const costOf = (u, p = PRICE) => ((u?.input_tokens || 0) * p.in + (u?.cache_creation_input_tokens || 0) * p.cacheWrite
   + (u?.cache_read_input_tokens || 0) * p.cacheRead + (u?.output_tokens || 0) * p.out) / 1e6;
-// The cover judge (see "cover judge" near the bottom): claude-haiku-5-5, $ per
+// The cover judge (see "cover judge" near the bottom): claude-sonnet-5-6 since
+// 2026-12-25 (claude-haiku-5-5 before, ~20x cheaper but a weaker eye), $ per
 // 1M tokens for prompts of ≤100K tokens (the judge's is ~10K).
-const JUDGE_MODEL = 'claude-haiku-5-5';
-const JUDGE_PRICE = { in: 0.1, cacheWrite: 0.125, cacheRead: 0.01, out: 0.5 };
+const JUDGE_MODEL = 'claude-sonnet-5-6';
+const JUDGE_PRICE = PRICE;
 const spend = { main: 0, repair: 0, judge: 0, judge2: 0 };
 const spendLine = () =>
   `main $${spend.main.toFixed(4)} + repair $${spend.repair.toFixed(4)} + cover judge $${spend.judge.toFixed(4)} + judge round 2 $${spend.judge2.toFixed(4)} = $${(spend.main + spend.repair + spend.judge + spend.judge2).toFixed(4)}`;
@@ -2747,12 +2748,12 @@ async function findPosterOnce(media, { token, today, season = null, language = '
   for (const t of data.topics) delete t.media; // internal only — not part of the app's Topic shape
 }
 
-// --- cover judge: a cheap vision model LOOKS at the covers before they ship ---
+// --- cover judge: a vision model LOOKS at the covers before they ship ---
 // Every search above picks by keyword overlap on file names and descriptions;
 // nothing ever looked at a picture. That is how 멜론 (the music service) got a
 // photo of melons, a 수능 cold-snap card a Norwegian fjord, Samsung's smart
 // glasses the Samsung HQ building and GTA 6 a 1972 console (2026-11). So before
-// the deck ships, ONE batched call shows claude-haiku-5-5 up to four distinct
+// the deck ships, ONE batched call shows claude-sonnet-5-6 up to four distinct
 // candidates per card — today's picks first, then the next best of the same
 // search, with reserved slots for matching hand-vetted pool photos — as 330px
 // thumbnails, downloaded here (Wikimedia through the shared pacing clock) and
@@ -2770,7 +2771,7 @@ async function findPosterOnce(media, { token, today, season = null, language = '
 // worse than the plain gradient.
 // FAIL-SOFT: an API error, timeout, refusal or unreadable answer keeps today's
 // keyword picks on every card; a card whose picks could not be downloaded, or
-// that the answer skips, keeps them too. ~5-8K input tokens ≈ $0.002 a run.
+// that the answer skips, keeps them too. ~5-8K input tokens ≈ $0.04 a run.
 //
 // Round 2 (retryCovers, below), only for cards with no good or ok photo. The
 // judge has just seen why the candidates failed, so for those cards it also
@@ -2783,7 +2784,7 @@ async function findPosterOnce(media, { token, today, season = null, language = '
 // exactly like round 1 (applyCoverSlots); all wrong → gradient. Bounded:
 // searches for ≤ RETRY_MAX_CARDS cards, ≤ 2 each (the second only when the
 // first found too few), ≤ JUDGE_RETRY_MAX_IMAGES thumbnails in all — about a
-// minute of Commons pacing and ~$0.001. Any error keeps round 1's result.
+// minute of Commons pacing and ~$0.02. Any error keeps round 1's result.
 const JUDGE_MAX_CANDS = 4;
 const JUDGE_POOL_SLOTS = 2; // of JUDGE_MAX_CANDS, reserved for pool matches (slotCandidates)
 const JUDGE_MAX_IMAGES = 40; // well under the API's per-request image limit
@@ -2995,10 +2996,10 @@ async function askJudge(content, label) {
   try {
     res = await client.messages.create({
       model: JUDGE_MODEL,
-      max_tokens: 6000, // thinking included; the answer itself is ~400 tokens
+      max_tokens: 12000, // thinking included; the answer itself is ~400 tokens
       output_config: { effort: 'medium', format: { type: 'json_schema', schema: judgeSchema } },
       messages: [{ role: 'user', content }],
-    }, { timeout: 120000, maxRetries: 1 });
+    }, { timeout: 180000, maxRetries: 1 });
   } catch (e) {
     return { ok: false, cost: 0, why: `API error: ${e.message}` };
   }
