@@ -83,16 +83,16 @@ import {
 } from './market-freshness.mjs';
 import { cleanLink, marketNamesIn, resolveSource, sanitizeSource } from './source-links.mjs';
 
-const MODEL = 'claude-sonnet-5-5'; // reliable "exactly 5 + concise"; bump to opus for max quality
+const MODEL = 'claude-sonnet-5-6'; // reliable "exactly 5 + concise"; bump to opus for max quality
 
 const BRIEF_ONLY = process.argv.includes('--brief-only');
 const FORCE = process.env.FORCE === '1';
 const DRY_RUN = process.env.DRY_RUN === '1';
 
-// Thinking depth of the main call. Thinking is always on for claude-sonnet-5-5
+// Thinking depth of the main call. Thinking is always on for claude-sonnet-5-6
 // ({type:'disabled'} and budget_tokens both 400), so output_config.effort is the
-// dial; max_tokens only cuts the answer off. '' = send none (API default 'high').
-// Dry runs on 2026-10-26, same brief, de-burdened prompt: 'high' 18.1k in /
+// dial; max_tokens only cuts the answer off. '' = send none (API default 'medium').
+// Dry runs on 2026-10-26 (on Sonnet 5.5), same brief, de-burdened prompt: 'high' 18.1k in /
 // 20.5k out = $0.24; 'medium' 18.2k / 4.8k = $0.085 — the deck's visible JSON
 // is ~4.5k tokens, so 'medium' thinks very little and 'low' could save at
 // most ~$0.005 more. The copy lint + repair catch what the thinking used to.
@@ -103,7 +103,7 @@ if (EFFORT && !EFFORTS.includes(EFFORT)) {
   console.error(`EFFORT="${EFFORT}" is not one of ${EFFORTS.join('|')}`);
   process.exit(1);
 }
-// claude-sonnet-5-5, $ per 1M tokens. Output includes thinking.
+// claude-sonnet-5-6, $ per 1M tokens. Output includes thinking.
 const PRICE = { in: 2, cacheWrite: 2.5, cacheRead: 0.2, out: 10 };
 const costOf = (u, p = PRICE) => ((u?.input_tokens || 0) * p.in + (u?.cache_creation_input_tokens || 0) * p.cacheWrite
   + (u?.cache_read_input_tokens || 0) * p.cacheRead + (u?.output_tokens || 0) * p.out) / 1e6;
@@ -1136,7 +1136,7 @@ async function repairCopy(client, topics, { known = '', today = '' } = {}) {
     const u = res.usage;
     spend.repair = costOf(u);
     if (u) console.log(`copy fix tokens: in ${u.input_tokens} / out ${u.output_tokens} (stop=${res.stop_reason}) → ~$${spend.repair.toFixed(4)}`);
-    if (res.stop_reason === 'max_tokens' || res.stop_reason === 'refusal') throw new Error(`stop_reason ${res.stop_reason}`);
+    if (['max_tokens', 'refusal', 'schema_enforcement_failed'].includes(res.stop_reason)) throw new Error(`stop_reason ${res.stop_reason}`);
     const text = res.content.filter((b) => b.type === 'text').map((b) => b.text).join('').trim();
     const done = [];
     const seen = new Set();
@@ -1410,6 +1410,11 @@ if (gen.stop_reason === 'max_tokens') {
   throw new Error(
     `model hit max_tokens (${gen.usage.output_tokens} out) and the JSON is cut off — raise max_tokens`,
   );
+}
+// Sonnet 5.6 can also end with output that never matched the schema (HTTP 200).
+// Nothing is written, so the next scheduled try generates the deck again.
+if (gen.stop_reason === 'refusal' || gen.stop_reason === 'schema_enforcement_failed') {
+  throw new Error(`model stopped with ${gen.stop_reason} — no usable deck this run`);
 }
 const data = JSON.parse(raw);
 data.topics = (data.topics || []).filter((t) => Array.isArray(t.questions) && t.questions.length === 3).slice(0, 8);
