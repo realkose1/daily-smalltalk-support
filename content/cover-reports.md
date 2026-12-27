@@ -2,10 +2,12 @@
 
 Readers' "cover doesn't match the topic" reports from the app (last 180 days), one row per reported cover, newest first (max 50). Rewritten by scripts/generate.mjs on every run — don't edit by hand. Every file listed here is blocklisted: the generator never picks it again.
 
-Updated 2026-12-26T19:50:14.908Z. 27 reported cover(s).
+Updated 2026-12-27T19:50:14.131Z. 29 reported cover(s).
 
 | date | topic | file | reporters | notes |
 |---|---|---|---|---|
+| 2026-12-27 | 말자쇼 김영희가 KBS 첫 연예대상을 받았대요 | [Shure SM7.jpg](https://commons.wikimedia.org/wiki/File:Shure_SM7.jpg) | 1 | — |
+| 2026-12-27 | 유재석과 유연석, 접는 폰 다루는 법이 다르대요 | [Samsung Galaxy Z Fold8 and Fold8 Ultra.jpg](https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Fold8_and_Fold8_Ultra.jpg) | 1 | — |
 | 2026-12-21 | 삼성이 울·등산복도 되는 세탁건조기를 공개했대요 | [Condominium laundry room in Gothenburg Sweden 2025.jpg](https://commons.wikimedia.org/wiki/File:Condominium_laundry_room_in_Gothenburg_Sweden_2025.jpg) | 1 | — |
 | 2026-12-21 | 뮤지컬 해밀턴 이 부산에서 한국 초연을 시작했대요 | [Stage 42 June 2026 3.jpg](https://commons.wikimedia.org/wiki/File:Stage_42_June_2026_3.jpg) | 1 | — |
 | 2026-12-20 | 동지 팥죽, 새알심은 몇 개나 넣어 드세요? | [A bowl of Zenzai in Takamatsu.jpg](https://commons.wikimedia.org/wiki/File:A_bowl_of_Zenzai_in_Takamatsu.jpg) | 1 | — |

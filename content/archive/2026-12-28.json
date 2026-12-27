@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-28",
+  "dateLabel": "12월 28일 월요일",
+  "generatedAt": "2026-12-27T19:50:14.131Z",
+  "topics": [
+    {
+      "id": "drama-slowly-intensely",
+      "cat": "문화",
+      "subtopic": "드라마",
+      "label": "천강",
+      "color": "#7A2E4D",
+      "title": "김설현이 '천천히 강렬하게'에 민희 역으로 나왔대요",
+      "desc": "'천강'은 하루 만에 멜론 '핫100'에 들었대요.",
+      "reason": "주말이 끝난 월요일, 퇴근 후 볼거리가 필요한 날이에요.",
+      "questions": [
+        "'천천히 강렬하게' 보셨어요?",
+        "김설현 나온 작품 중에 기억나는 거 있으세요?",
+        "요즘 퇴근하고 챙겨 보는 드라마는 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "김설현이 '천천히 강렬하게'에 민희 역으로 나온대요. 보셨어요?",
+          "follow": "'천강'이 하루 만에 멜론 '핫100'에도 들었대요.",
+          "caution": "안 본 사람 앞에서 줄거리를 길게 말하지 마세요."
+        },
+        "friend": {
+          "opener": "'천천히 강렬하게' 봤어? 김설현이 민희 역이래.",
+          "follow": "너는 드라마 몰아 봐, 한 편씩 아껴 봐?",
+          "caution": "스포일러는 먼저 물어보고 하세요."
+        },
+        "date": {
+          "opener": "'천천히 강렬하게'라는 드라마가 나왔던데, 드라마 좋아하세요?",
+          "follow": "인생 드라마 하나만 꼽는다면 뭐예요?",
+          "caution": "배우 외모를 평가하는 말은 피하세요."
+        }
+      },
+      "source": {
+        "title": "'천천히 강렬하게' 김설현, 민희 역으로 '인생캐' 만났다",
+        "outlet": "뉴스1",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51SEN4UTNUS3c0OTdXdVktNlZRWHNjY285bUF4TW05RHVIcERmWnVxOE9ob2NxT1VkM0hzTzAwY3piQ0xZT0xLY1dabjFGRjVJUjZmMkd4alBBZkE1dnRXSTlyaVk?oc=5"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/SM_Cinema_Theatre%2C_SM_City_Bacolod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/256726"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "yearend-worklist",
+      "cat": "커리어",
+      "subtopic": "업무방식",
+      "label": "마무리",
+      "color": "#45366B",
+      "title": "해 넘기기 전에 꼭 끝내고 싶은 일이 뭐예요?",
+      "desc": "달력을 넘기면 금요일이 바로 새해 첫날이에요.",
+      "reason": "올해 마지막 월요일이라 할 일 목록을 정리하게 돼요.",
+      "questions": [
+        "할 일은 앱에 적으세요, 종이에 적으세요?",
+        "올해 일하면서 제일 쓸모 있었던 도구는 뭐예요?",
+        "새해에 바꿔 보고 싶은 일하는 습관 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "올해 마지막 월요일이네요. 이번 주에 꼭 끝낼 일 있으세요?",
+          "follow": "할 일 정리할 때 쓰는 방법 있으면 알려 주세요.",
+          "caution": "남의 업무 진척을 확인하는 말투는 피하세요."
+        },
+        "friend": {
+          "opener": "올해 가기 전에 꼭 해치울 거 하나만 말해 봐.",
+          "follow": "끝내면 뭐로 자축할 거야?",
+          "caution": "못 끝낸 일을 타박하지 마세요."
+        },
+        "date": {
+          "opener": "해 넘기기 전에 해 보고 싶은 거 있으세요?",
+          "follow": "새해에 처음으로 해 보고 싶은 건 뭐예요?",
+          "caution": "회사나 업무 얘기로 흐르지 않게 하세요."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/NOAA%27s_SOS_Explorer_application_on_computer_monitors.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/HP_laptop_keyboard.jpg/1280px-HP_laptop_keyboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Gugalcrom123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HP_laptop_keyboard.jpg"
+      }
+    },
+    {
+      "id": "samsung-ehs-heatpump",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "히트펌프",
+      "color": "#1F4E8C",
+      "title": "삼성전자가 냉난방에 온수까지 되는 기기를 냈대요",
+      "desc": "실외기 한 대로 돌아가는 가정용 히트펌프래요.",
+      "reason": "서울 최저 -2°라 난방과 온수를 찾게 되는 날이에요.",
+      "questions": [
+        "겨울에 난방비 아끼는 방법 있으세요?",
+        "에어컨이랑 보일러가 하나라면 써 보실래요?",
+        "집에 하나만 새로 들인다면 어떤 가전이 좋아요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "삼성전자에서 에어컨이랑 보일러를 합친 기기가 나왔대요.",
+          "follow": "실외기 한 대로 온수까지 된대요. 댁은 겨울 난방 어떻게 하세요?",
+          "caution": "난방비 액수나 집 형편을 캐묻지 마세요."
+        },
+        "friend": {
+          "opener": "실외기 하나로 냉난방에 온수까지 된대. 신기하지 않아?",
+          "follow": "너희 집은 보일러 몇 도로 해 놔?",
+          "caution": "제품 사양을 아는 척 덧붙이지 마세요."
+        },
+        "date": {
+          "opener": "요즘은 에어컨이랑 보일러를 합친 것도 나온대요. 추위 많이 타세요?",
+          "follow": "겨울에 집에서 제일 아끼는 물건은 뭐예요?",
+          "caution": "사는 집의 크기나 가격은 묻지 마세요."
+        }
+      },
+      "source": {
+        "title": "삼성전자 EHS 올인원 출시…냉방·난방·급탕 한 번에",
+        "outlet": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPaGVmQTBOd21kU1VjTFh0S19WZjJZUHl3anFsUHZWSjdMcXhQUFozMGhlS1dzTTJfcXJZSUVaZ0g4ZWU2c0gzWmt3NA?oc=5"
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Temperature_control_device_showing_room_temperature_in_Celsius_at_23_degrees_during_evening_time.jpg/1280px-Temperature_control_device_showing_room_temperature_in_Celsius_at_23_degrees_during_evening_time.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temperature_control_device_showing_room_temperature_in_Celsius_at_23_degrees_during_evening_time.jpg"
+      }
+    },
+    {
+      "id": "lastday-dinner",
+      "cat": "음식",
+      "subtopic": "집밥·요리",
+      "label": "끝밥",
+      "color": "#9A4F14",
+      "title": "올해 마지막 날 저녁, 뭘 먹고 싶으세요?",
+      "desc": "12월 31일까지 이제 사흘 남았어요.",
+      "reason": "송년회와 연말 약속에 메뉴를 고를 일이 많은 주예요.",
+      "questions": [
+        "해 바뀌는 날 꼭 먹는 음식 있으세요?",
+        "직접 만든다면 자신 있는 메뉴는 뭐예요?",
+        "올해 먹은 것 중 다시 먹고 싶은 건 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "올해도 사흘 남았네요. 마지막 날 저녁 메뉴 정하셨어요?",
+          "follow": "올해 드신 것 중에 추천할 만한 메뉴 있어요?",
+          "caution": "누구와 보내는지는 캐묻지 마세요."
+        },
+        "friend": {
+          "opener": "31일 저녁에 뭐 먹을 거야?",
+          "follow": "시켜 먹을까, 하나씩 만들어 올까?",
+          "caution": "약속이 없는지 놀리지 마세요."
+        },
+        "date": {
+          "opener": "올해 마지막 날엔 어떤 음식이 당기세요?",
+          "follow": "새해 첫날 떡국은 챙겨 드시는 편이에요?",
+          "caution": "31일 약속을 바로 잡으려고 밀어붙이지 마세요."
+        }
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Meal_of_prepared_sablefish.jpg/1280px-Meal_of_prepared_sablefish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Whoisjohngalt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meal_of_prepared_sablefish.jpg"
+      }
+    },
+    {
+      "id": "andreeva-thesix",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "테니스",
+      "color": "#2F6B3A",
+      "title": "19세 안드레예바가 사발렌카를 꺾고 우승했대요",
+      "desc": "'더 식스' 대회에서 2-0으로 이겼대요.",
+      "reason": "영하의 한겨울이라 라켓 운동은 실내를 찾게 돼요.",
+      "questions": [
+        "'더 식스' 경기 보셨어요?",
+        "직접 배워 보고 싶은 라켓 운동 있으세요?",
+        "직관해 본 경기 중에 뭐가 제일 기억나요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "19세 안드레예바가 사발렌카를 이기고 '더 식스'에서 우승했대요.",
+          "follow": "서브가 시속 190㎞였대요. 테니스 쳐 보신 적 있어요?",
+          "caution": "상대가 스포츠에 관심 없으면 기록 얘기는 짧게 하세요."
+        },
+        "friend": {
+          "opener": "안드레예바가 사발렌카 2-0으로 잡았대. 19살이래.",
+          "follow": "우승 상금이 50만 달러라던데, 우리도 라켓 잡아 볼까?",
+          "caution": "진 선수를 깎아내리지 마세요."
+        },
+        "date": {
+          "opener": "19세 선수가 테니스 대회에서 우승했대요. 운동 경기 보는 거 좋아하세요?",
+          "follow": "같이 배운다면 테니스랑 탁구 중에 뭐가 끌려요?",
+          "caution": "운동 실력이나 체형 얘기는 피하세요."
+        }
+      },
+      "source": {
+        "title": "‘호랑이’ 사발렌카 잡고 ‘더 식스’ 우승…19세 테니스 신동 안드레예바",
+        "outlet": "동아일보",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOFliVWNhc3UxWXNLRTdUNUh3MDQtTjJiaUkySHVIQks5VWdiNXYwNDhqQ0RIYjRPWHFJNWoxd2phTm1PY04wc3ZQZC0xVlpfMEp4amV3dHZNZ2lqNjBhUlNzZ05ZYzBWZ2ZHc3lzVnBzUm410gFmQVVfeXFMUGFSREZXekpfaXlDc0RLQWkyVkZ5S1c4ODQ1S0sybVBmZGRrZHNJRWZhRU1iRTh6c0pUdEluZmxWOGQzWTBSVlRDc1J6QlBKWldGcC1MLUprR00zbnRyVVB4ZG80T0JR?oc=5"
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Andreeva_M._WMQ23_%2853062105200%29.jpg/1280px-Andreeva_M._WMQ23_%2853062105200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "si.robi",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andreeva_M._WMQ23_(53062105200).jpg"
+      }
+    },
+    {
+      "id": "hpylori-vaccine",
+      "cat": "건강",
+      "subtopic": "건강검진",
+      "label": "검진",
+      "color": "#8A3B2E",
+      "title": "헬리코박터 백신이 동물실험에서 가능성을 보였대요",
+      "desc": "균이 달라붙는 걸 막아 위암을 예방하는 방식이래요.",
+      "reason": "올해 건강검진을 챙길 수 있는 날이 며칠 안 남았어요.",
+      "questions": [
+        "올해 건강검진은 받으셨어요?",
+        "위에 부담될 때 찾는 음식 있으세요?",
+        "새해에 꼭 고치고 싶은 식습관이 있다면요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "헬리코박터 백신이 동물실험에서 위암 예방 가능성을 보였대요.",
+          "follow": "스웨덴 연구팀 결과래요. 올해 검진은 다 챙기셨어요?",
+          "caution": "검진 결과나 병력은 묻지 마세요."
+        },
+        "friend": {
+          "opener": "헬리코박터 막는 백신 연구가 나왔대. 아직 동물실험이긴 해.",
+          "follow": "너 올해 검진 받았어? 안 받았으면 며칠 안 남았어.",
+          "caution": "겁주는 말은 하지 마세요."
+        },
+        "date": {
+          "opener": "헬리코박터 백신 연구 소식이 있던데, 건강 챙기는 편이세요?",
+          "follow": "몸 생각해서 꾸준히 먹는 음식 있어요?",
+          "caution": "가족력이나 지병은 묻지 마세요."
+        }
+      },
+      "source": {
+        "title": "스웨덴 우메오대 보렌 교수팀, 헬리코박터 부착 차단 백신 동물실험서 위암 예방 가능성 확인",
+        "outlet": "메디포뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUF9MeDdqQXJoM0l0bTdJTGdoNHE4b1NjZFctSGlobmdTTXFrZ1dTMURINzcwdzBjVkg3TEpLRE83MmhkcnJnVDRYWUVad1RLLTNITTc2bHBWcXlEOWVRem9MVjA?oc=5"
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ume%C3%A5_University_Campus_pond-2012-06-06.jpg/1280px-Ume%C3%A5_University_Campus_pond-2012-06-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "MikaelLindmark",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ume%C3%A5_University_Campus_pond-2012-06-06.jpg"
+      }
+    },
+    {
+      "id": "snow-commute",
+      "cat": "날씨",
+      "subtopic": "눈",
+      "label": "빙판",
+      "color": "#3B5A72",
+      "title": "눈 온 출근길, 빙판에서 아찔했던 적 있으세요?",
+      "desc": "낮부터는 한파가 누그러진다는 예보예요.",
+      "reason": "아침까지 곳곳에 눈이 내려 길이 얼 수 있어요.",
+      "questions": [
+        "빙판길에서 안 넘어지는 요령 있으세요?",
+        "눈 오는 날엔 출근길을 어떻게 바꾸세요?",
+        "눈 하면 떠오르는 기억은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "아침에 눈 때문에 길이 미끄럽더라고요. 오시는 데 괜찮으셨어요?",
+          "follow": "눈 오는 날엔 지하철 타세요, 버스 타세요?",
+          "caution": "늦게 온 사람에게 눈치 주는 말은 하지 마세요."
+        },
+        "friend": {
+          "opener": "오늘 길 미끄럽던데, 넘어질 뻔 안 했어?",
+          "follow": "너 눈길에서 제일 크게 넘어진 게 언제야?",
+          "caution": "다친 적이 있다면 웃어넘기지 마세요."
+        },
+        "date": {
+          "opener": "오늘 눈길 조심조심 걷게 되더라고요. 눈 좋아하세요?",
+          "follow": "눈 쌓이면 나가서 노는 편이에요, 창밖으로 보는 편이에요?",
+          "caution": "사는 동네를 자세히 캐묻지 마세요."
+        }
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg/1280px-Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "exchange-rate-1333",
+      "cat": "경제",
+      "subtopic": "환율",
+      "label": "환율",
+      "color": "#2B4C3F",
+      "title": "환율이 오늘 새벽 1,333원이래요, 직구하세요?",
+      "desc": "직전 거래일 종가보다 0.3% 내려 원화 강세예요.",
+      "reason": "새해 여행이나 직구를 앞뒀다면 결제액에 닿는 숫자예요.",
+      "questions": [
+        "직구로 사 본 것 중에 제일 만족한 건 뭐예요?",
+        "환전은 미리 해 두는 편이세요?",
+        "환율 볼 때 제일 먼저 떠오르는 지출은 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "오늘 새벽 환율이 1,333원이래요. 직구 자주 하세요?",
+          "follow": "해외 결제할 때 카드 쓰세요, 환전해 가세요?",
+          "caution": "앞으로 오를지 내릴지 단정해서 말하지 마세요."
+        },
+        "friend": {
+          "opener": "환율 내렸대. 너 장바구니에 담아 둔 직구템 있어?",
+          "follow": "여행 간다면 어디부터 갈 거야?",
+          "caution": "환전이나 투자를 권하지 마세요."
+        },
+        "date": {
+          "opener": "환율이 조금 내렸다던데, 해외여행 좋아하세요?",
+          "follow": "여행 가면 꼭 사 오는 물건 있어요?",
+          "caution": "씀씀이나 수입을 묻지 마세요."
+        }
+      },
+      "source": {
+        "title": "원/달러 환율",
+        "outlet": "네이버 증권",
+        "url": "https://m.stock.naver.com/marketindex/exchange/FX_USDKRW"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Stock_market_decline.jpg/1280px-Stock_market_decline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/SK_Korea_tour_%E9%A6%96%E7%88%BE_%E6%9C%80%E4%BD%B3%E8%A5%BF%E6%96%B9_%E9%A6%96%E7%88%BE%E8%8A%B1%E5%9C%92%E9%85%92%E5%BA%97_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG/1280px-SK_Korea_tour_%E9%A6%96%E7%88%BE_%E6%9C%80%E4%BD%B3%E8%A5%BF%E6%96%B9_%E9%A6%96%E7%88%BE%E8%8A%B1%E5%9C%92%E9%85%92%E5%BA%97_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "Woodarelaisku",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SK_Korea_tour_首爾_最佳西方_首爾花園酒店_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG"
+      }
+    }
+  ]
+}
