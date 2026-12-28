@@ -1,342 +1,341 @@
 {
-  "date": "2026-12-28",
-  "dateLabel": "12월 28일 월요일",
-  "generatedAt": "2026-12-27T19:50:14.131Z",
+  "date": "2026-12-29",
+  "dateLabel": "12월 29일 화요일",
+  "generatedAt": "2026-12-28T19:50:15.831Z",
   "topics": [
     {
-      "id": "drama-slowly-intensely",
+      "id": "avengers-doomsday",
       "cat": "문화",
-      "subtopic": "드라마",
-      "label": "천강",
-      "color": "#7A2E4D",
-      "title": "김설현이 '천천히 강렬하게'에 민희 역으로 나왔대요",
-      "desc": "'천강'은 하루 만에 멜론 '핫100'에 들었대요.",
-      "reason": "주말이 끝난 월요일, 퇴근 후 볼거리가 필요한 날이에요.",
+      "subtopic": "영화",
+      "label": "어벤져스",
+      "color": "#1F3A5F",
+      "title": "'어벤져스: 둠스데이'가 500만 관객을 앞뒀대요",
+      "desc": "2주 연속 주말 박스오피스 1위에 올랐대요.",
+      "reason": "사흘 뒤 새해 첫날이 공휴일이라 극장에 갈 틈이 생겨요.",
       "questions": [
-        "'천천히 강렬하게' 보셨어요?",
-        "김설현 나온 작품 중에 기억나는 거 있으세요?",
-        "요즘 퇴근하고 챙겨 보는 드라마는 뭐예요?"
+        "'어벤져스: 둠스데이' 보셨어요? 스포 없이 어땠는지만 알려 주세요.",
+        "마블 영화 중에 제일 여러 번 본 건 뭐예요?",
+        "영화관에 가면 팝콘은 어떤 맛으로 고르세요?"
       ],
       "tips": {
         "work": {
-          "opener": "김설현이 '천천히 강렬하게'에 민희 역으로 나온대요. 보셨어요?",
-          "follow": "'천강'이 하루 만에 멜론 '핫100'에도 들었대요.",
-          "caution": "안 본 사람 앞에서 줄거리를 길게 말하지 마세요."
+          "opener": "'어벤져스: 둠스데이'가 500만 관객을 눈앞에 뒀대요. 보셨어요?",
+          "follow": "디즈니는 올해 전 세계 박스오피스 60억 달러를 처음으로 넘긴 스튜디오가 됐대요.",
+          "caution": "아직 안 본 사람이 있을 수 있으니 결말이나 등장인물 얘기는 아껴 주세요."
         },
         "friend": {
-          "opener": "'천천히 강렬하게' 봤어? 김설현이 민희 역이래.",
-          "follow": "너는 드라마 몰아 봐, 한 편씩 아껴 봐?",
-          "caution": "스포일러는 먼저 물어보고 하세요."
+          "opener": "둠스데이 500만 다 돼 간대. 너 봤어?",
+          "follow": "안 봤으면 새해 첫날에 같이 볼래? 팝콘은 내가 살게.",
+          "caution": "본 티를 내다가 스포하지 않기."
         },
         "date": {
-          "opener": "'천천히 강렬하게'라는 드라마가 나왔던데, 드라마 좋아하세요?",
-          "follow": "인생 드라마 하나만 꼽는다면 뭐예요?",
-          "caution": "배우 외모를 평가하는 말은 피하세요."
+          "opener": "'어벤져스: 둠스데이'가 2주째 주말 1위래요. 마블 영화 좋아하세요?",
+          "follow": "좋아하는 캐릭터를 물어보고, 아니라면 어떤 장르를 즐겨 보는지 여쭤보세요.",
+          "caution": "세계관 설명을 길게 늘어놓지 않기."
         }
       },
       "source": {
-        "title": "'천천히 강렬하게' 김설현, 민희 역으로 '인생캐' 만났다",
-        "outlet": "뉴스1",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51SEN4UTNUS3c0OTdXdVktNlZRWHNjY285bUF4TW05RHVIcERmWnVxOE9ob2NxT1VkM0hzTzAwY3piQ0xZT0xLY1dabjFGRjVJUjZmMkd4alBBZkE1dnRXSTlyaVk?oc=5"
+        "title": "흥행에 힘입어 디즈니, 2026년 글로벌 박스오피스 60억 달러 돌파한 최초의 스튜디오 등극",
+        "outlet": "Hypebeast.KR",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeVM5S1lrb196ektfWUZqQUpzb3lteEFCQXlxWnpnSFNXVnN2Vk9ZVnJWWFlMU0hBTmFoR2M0VW82a0lFZU9YNEJOeDRxSWdLdXNOTjFHT3FQSFpwTDVkN0ViZ1RONmczYWNVeDdRTWpNMnVta1hFMzlYZ1VfRndqel9iMDNCaE5xSDd6bEdCZTAzckhuUE0xckRGbldJMndFNXU3Q0k2aHlaVElYanBuR2NuaU1TMk5VTFBrV01TUnppN1VNVFE?oc=5"
       },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/SM_Cinema_Theatre%2C_SM_City_Bacolod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "imageAttributed": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "imageAttributed": "https://image.tmdb.org/t/p/original/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
       "imageCredit": {
         "author": "TMDB",
         "license": "포스터",
         "text": "포스터: TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/256726"
+        "sourceUrl": "https://www.themoviedb.org/movie/1003596"
       },
       "imageKind": "poster"
     },
     {
-      "id": "yearend-worklist",
-      "cat": "커리어",
-      "subtopic": "업무방식",
-      "label": "마무리",
-      "color": "#45366B",
-      "title": "해 넘기기 전에 꼭 끝내고 싶은 일이 뭐예요?",
-      "desc": "달력을 넘기면 금요일이 바로 새해 첫날이에요.",
-      "reason": "올해 마지막 월요일이라 할 일 목록을 정리하게 돼요.",
+      "id": "first-drink",
+      "cat": "음식",
+      "subtopic": "커피·음료",
+      "label": "첫 잔",
+      "color": "#5C3A21",
+      "title": "영하의 아침, 첫 잔은 아이스예요 따뜻한 거예요?",
+      "desc": "추워도 아이스를 고집하는 사람은 꼭 있죠.",
+      "reason": "오늘 서울은 영하 5도에서 시작해 낮에도 3도에 머물러요.",
       "questions": [
-        "할 일은 앱에 적으세요, 종이에 적으세요?",
-        "올해 일하면서 제일 쓸모 있었던 도구는 뭐예요?",
-        "새해에 바꿔 보고 싶은 일하는 습관 있으세요?"
+        "겨울에도 아이스만 드세요, 아니면 갈아타세요?",
+        "추운 날 몸 녹일 때 찾는 음료는 뭐예요?",
+        "회사나 집 근처에서 제일 자주 시키는 메뉴는 뭐예요?"
       ],
       "tips": {
         "work": {
-          "opener": "올해 마지막 월요일이네요. 이번 주에 꼭 끝낼 일 있으세요?",
-          "follow": "할 일 정리할 때 쓰는 방법 있으면 알려 주세요.",
-          "caution": "남의 업무 진척을 확인하는 말투는 피하세요."
+          "opener": "오늘 영하 5도던데, 그래도 아이스 드세요?",
+          "follow": "근처에 따뜻한 음료가 맛있는 카페를 아는지 물어보세요.",
+          "caution": "커피를 안 마시는 사람에게 이유를 캐묻지 않기."
         },
         "friend": {
-          "opener": "올해 가기 전에 꼭 해치울 거 하나만 말해 봐.",
-          "follow": "끝내면 뭐로 자축할 거야?",
-          "caution": "못 끝낸 일을 타박하지 마세요."
+          "opener": "너 오늘도 얼죽아야? 영하 5도야.",
+          "follow": "이따 만나면 붕어빵에 뭐 마실지 정하자.",
+          "caution": "취향 가지고 계속 잔소리하지 않기."
         },
         "date": {
-          "opener": "해 넘기기 전에 해 보고 싶은 거 있으세요?",
-          "follow": "새해에 처음으로 해 보고 싶은 건 뭐예요?",
-          "caution": "회사나 업무 얘기로 흐르지 않게 하세요."
+          "opener": "추운 날엔 주로 어떤 음료 드세요?",
+          "follow": "좋아하는 카페 분위기나 디저트 조합까지 물어보세요.",
+          "caution": "카페인 양이나 건강 얘기로 훈수 두지 않기."
         }
       },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/NOAA%27s_SOS_Explorer_application_on_computer_monitors.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/HP_laptop_keyboard.jpg/1280px-HP_laptop_keyboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Iced_Americano.jpg/1280px-Iced_Americano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/b/be/Iced_Americano_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "imageCredit": {
-        "author": "Gugalcrom123",
+        "author": "Challapramod",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HP_laptop_keyboard.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iced_Americano_1.jpg"
       }
     },
     {
-      "id": "samsung-ehs-heatpump",
-      "cat": "쇼핑",
-      "subtopic": "신제품·테크",
-      "label": "히트펌프",
-      "color": "#1F4E8C",
-      "title": "삼성전자가 냉난방에 온수까지 되는 기기를 냈대요",
-      "desc": "실외기 한 대로 돌아가는 가정용 히트펌프래요.",
-      "reason": "서울 최저 -2°라 난방과 온수를 찾게 되는 날이에요.",
+      "id": "newyear-learning",
+      "cat": "커리어",
+      "subtopic": "자기계발",
+      "label": "배움",
+      "color": "#4B3F72",
+      "title": "새해에 하나 배운다면 뭘 고르실래요?",
+      "desc": "외국어, 요리, 악기처럼 일 밖의 것도 좋아요.",
+      "reason": "올해 마지막 화요일이라 새해 계획을 미리 그려 볼 만해요.",
       "questions": [
-        "겨울에 난방비 아끼는 방법 있으세요?",
-        "에어컨이랑 보일러가 하나라면 써 보실래요?",
-        "집에 하나만 새로 들인다면 어떤 가전이 좋아요?"
+        "새해에 배워 보고 싶은 게 있다면 뭐예요?",
+        "지금까지 배운 것 중에 제일 잘 써먹는 건 뭐예요?",
+        "작심삼일로 끝난 배움 중에 다시 해 보고 싶은 건요?"
       ],
       "tips": {
         "work": {
-          "opener": "삼성전자에서 에어컨이랑 보일러를 합친 기기가 나왔대요.",
-          "follow": "실외기 한 대로 온수까지 된대요. 댁은 겨울 난방 어떻게 하세요?",
-          "caution": "난방비 액수나 집 형편을 캐묻지 마세요."
+          "opener": "새해엔 뭐 하나 배워 볼까 하는데, 관심 있는 거 있으세요?",
+          "follow": "써 본 앱이나 강의 중에 괜찮았던 게 있는지 물어보세요.",
+          "caution": "업무 역량을 평가하는 말처럼 들리지 않게 하기."
         },
         "friend": {
-          "opener": "실외기 하나로 냉난방에 온수까지 된대. 신기하지 않아?",
-          "follow": "너희 집은 보일러 몇 도로 해 놔?",
-          "caution": "제품 사양을 아는 척 덧붙이지 마세요."
+          "opener": "내년에 뭐 하나 배운다면 뭐 할래?",
+          "follow": "겹치는 거 있으면 같이 등록하자. 서로 안 빠지게.",
+          "caution": "예전에 포기한 일을 들춰 놀리지 않기."
         },
         "date": {
-          "opener": "요즘은 에어컨이랑 보일러를 합친 것도 나온대요. 추위 많이 타세요?",
-          "follow": "겨울에 집에서 제일 아끼는 물건은 뭐예요?",
-          "caution": "사는 집의 크기나 가격은 묻지 마세요."
+          "opener": "시간이 생기면 배워 보고 싶은 게 있으세요?",
+          "follow": "그걸 왜 배우고 싶어졌는지, 다 배우면 뭘 해 보고 싶은지 물어보세요.",
+          "caution": "학력이나 자격증 얘기로 흐르지 않기."
         }
       },
-      "source": {
-        "title": "삼성전자 EHS 올인원 출시…냉방·난방·급탕 한 번에",
-        "outlet": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPaGVmQTBOd21kU1VjTFh0S19WZjJZUHl3anFsUHZWSjdMcXhQUFozMGhlS1dzTTJfcXJZSUVaZ0g4ZWU2c0gzWmt3NA?oc=5"
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Temperature_control_device_showing_room_temperature_in_Celsius_at_23_degrees_during_evening_time.jpg/1280px-Temperature_control_device_showing_room_temperature_in_Celsius_at_23_degrees_during_evening_time.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Young_woman_taking_notes_and_studying_at_desk_with_snacks_nearby_in_a_bright_workspace_setting.jpg/1280px-Young_woman_taking_notes_and_studying_at_desk_with_snacks_nearby_in_a_bright_workspace_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
         "author": "Shixart1985",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temperature_control_device_showing_room_temperature_in_Celsius_at_23_degrees_during_evening_time.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_woman_taking_notes_and_studying_at_desk_with_snacks_nearby_in_a_bright_workspace_setting.jpg"
       }
     },
     {
-      "id": "lastday-dinner",
-      "cat": "음식",
-      "subtopic": "집밥·요리",
-      "label": "끝밥",
-      "color": "#9A4F14",
-      "title": "올해 마지막 날 저녁, 뭘 먹고 싶으세요?",
-      "desc": "12월 31일까지 이제 사흘 남았어요.",
-      "reason": "송년회와 연말 약속에 메뉴를 고를 일이 많은 주예요.",
-      "questions": [
-        "해 바뀌는 날 꼭 먹는 음식 있으세요?",
-        "직접 만든다면 자신 있는 메뉴는 뭐예요?",
-        "올해 먹은 것 중 다시 먹고 싶은 건 뭐예요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "올해도 사흘 남았네요. 마지막 날 저녁 메뉴 정하셨어요?",
-          "follow": "올해 드신 것 중에 추천할 만한 메뉴 있어요?",
-          "caution": "누구와 보내는지는 캐묻지 마세요."
-        },
-        "friend": {
-          "opener": "31일 저녁에 뭐 먹을 거야?",
-          "follow": "시켜 먹을까, 하나씩 만들어 올까?",
-          "caution": "약속이 없는지 놀리지 마세요."
-        },
-        "date": {
-          "opener": "올해 마지막 날엔 어떤 음식이 당기세요?",
-          "follow": "새해 첫날 떡국은 챙겨 드시는 편이에요?",
-          "caution": "31일 약속을 바로 잡으려고 밀어붙이지 마세요."
-        }
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Meal_of_prepared_sablefish.jpg/1280px-Meal_of_prepared_sablefish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "Whoisjohngalt",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meal_of_prepared_sablefish.jpg"
-      }
-    },
-    {
-      "id": "andreeva-thesix",
+      "id": "tabletennis-team",
       "cat": "취미",
       "subtopic": "스포츠",
-      "label": "테니스",
-      "color": "#2F6B3A",
-      "title": "19세 안드레예바가 사발렌카를 꺾고 우승했대요",
-      "desc": "'더 식스' 대회에서 2-0으로 이겼대요.",
-      "reason": "영하의 한겨울이라 라켓 운동은 실내를 찾게 돼요.",
+      "label": "탁구",
+      "color": "#0B5D4B",
+      "title": "신유빈의 대한항공이 탁구 단체전 2연패를 했대요",
+      "desc": "혼합복식 4강에선 임종훈-신유빈 조가 졌대요.",
+      "reason": "낮 최고 3도라 운동 얘기도 실내 종목에 눈이 가요.",
       "questions": [
-        "'더 식스' 경기 보셨어요?",
-        "직접 배워 보고 싶은 라켓 운동 있으세요?",
-        "직관해 본 경기 중에 뭐가 제일 기억나요?"
+        "탁구 쳐 보신 적 있어요? 실력은 어느 정도예요?",
+        "직접 가서 보고 싶은 스포츠 경기는 뭐예요?",
+        "학교나 회사에서 제일 열심히 했던 내기 운동은 뭐였어요?"
       ],
       "tips": {
         "work": {
-          "opener": "19세 안드레예바가 사발렌카를 이기고 '더 식스'에서 우승했대요.",
-          "follow": "서브가 시속 190㎞였대요. 테니스 쳐 보신 적 있어요?",
-          "caution": "상대가 스포츠에 관심 없으면 기록 얘기는 짧게 하세요."
+          "opener": "신유빈 선수네 대한항공이 탁구 단체전에서 또 우승했대요.",
+          "follow": "여자 단체전 2연패래요. 혹시 탁구 좀 치세요?",
+          "caution": "회사 내기 경기를 억지로 제안하지 않기."
         },
         "friend": {
-          "opener": "안드레예바가 사발렌카 2-0으로 잡았대. 19살이래.",
-          "follow": "우승 상금이 50만 달러라던데, 우리도 라켓 잡아 볼까?",
-          "caution": "진 선수를 깎아내리지 마세요."
+          "opener": "신유빈 팀 단체전 2연패했대. 봤어?",
+          "follow": "근데 혼복은 4강에서 졌더라. 우리도 탁구장 한번 갈래?",
+          "caution": "친구의 탁구 실력을 너무 놀리지 않기."
         },
         "date": {
-          "opener": "19세 선수가 테니스 대회에서 우승했대요. 운동 경기 보는 거 좋아하세요?",
-          "follow": "같이 배운다면 테니스랑 탁구 중에 뭐가 끌려요?",
-          "caution": "운동 실력이나 체형 얘기는 피하세요."
+          "opener": "신유빈 선수 팀이 단체전 2연패를 했대요. 스포츠 경기 보세요?",
+          "follow": "직접 하는 운동과 보는 운동 중 어느 쪽이 더 좋은지 물어보세요.",
+          "caution": "경기 기록을 줄줄이 읊지 않기."
         }
       },
       "source": {
-        "title": "‘호랑이’ 사발렌카 잡고 ‘더 식스’ 우승…19세 테니스 신동 안드레예바",
-        "outlet": "동아일보",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOFliVWNhc3UxWXNLRTdUNUh3MDQtTjJiaUkySHVIQks5VWdiNXYwNDhqQ0RIYjRPWHFJNWoxd2phTm1PY04wc3ZQZC0xVlpfMEp4amV3dHZNZ2lqNjBhUlNzZ05ZYzBWZ2ZHc3lzVnBzUm410gFmQVVfeXFMUGFSREZXekpfaXlDc0RLQWkyVkZ5S1c4ODQ1S0sybVBmZGRrZHNJRWZhRU1iRTh6c0pUdEluZmxWOGQzWTBSVlRDc1J6QlBKWldGcC1MLUprR00zbnRyVVB4ZG80T0JR?oc=5"
+        "title": "신유빈 앞세운 대한항공, 종합탁구 여자 단체전 2연패",
+        "outlet": "SBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XX1hrSUN5bTNJcUtuRHY1WmphbkktOGRZRmFiQkV6RUVHMWUwczl5aVhJSUx0bThoNTd0b2ZUY0pXbkJsZ3hJc2NpNnByYkY2LVpHQ2pMdl9FcXBhSHVzMTFDYlBJbnZqRmc?oc=5"
       },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Andreeva_M._WMQ23_%2853062105200%29.jpg/1280px-Andreeva_M._WMQ23_%2853062105200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%EC%8B%A0%EC%9C%A0%EB%B9%88_%EC%84%A0%EC%88%98.jpg/1280px-%EC%8B%A0%EC%9C%A0%EB%B9%88_%EC%84%A0%EC%88%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "si.robi",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andreeva_M._WMQ23_(53062105200).jpg"
+        "author": "KTTL 한국프로탁구리그 (한국실업탁구연맹)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%8B%A0%EC%9C%A0%EB%B9%88_%EC%84%A0%EC%88%98.jpg"
       }
     },
     {
-      "id": "hpylori-vaccine",
-      "cat": "건강",
-      "subtopic": "건강검진",
-      "label": "검진",
-      "color": "#8A3B2E",
-      "title": "헬리코박터 백신이 동물실험에서 가능성을 보였대요",
-      "desc": "균이 달라붙는 걸 막아 위암을 예방하는 방식이래요.",
-      "reason": "올해 건강검진을 챙길 수 있는 날이 며칠 안 남았어요.",
+      "id": "newyear-sunrise",
+      "cat": "시즌",
+      "subtopic": "연말연시",
+      "label": "첫해",
+      "color": "#C2571A",
+      "title": "새해 첫 해는 어디서 맞을 생각이세요?",
+      "desc": "새해 첫날엔 한파까지 온다는 예보가 있어요.",
+      "reason": "사흘 뒤 1월 1일은 쉬는 날이라 새벽 나들이도 가능해요.",
       "questions": [
-        "올해 건강검진은 받으셨어요?",
-        "위에 부담될 때 찾는 음식 있으세요?",
-        "새해에 꼭 고치고 싶은 식습관이 있다면요?"
+        "해돋이 보러 갔던 곳 중에 어디가 제일 기억나요?",
+        "1월 1일 아침에 꼭 하는 일이 있으세요?",
+        "해돋이파와 늦잠파 중 어느 쪽이고, 이유는 뭐예요?"
       ],
       "tips": {
         "work": {
-          "opener": "헬리코박터 백신이 동물실험에서 위암 예방 가능성을 보였대요.",
-          "follow": "스웨덴 연구팀 결과래요. 올해 검진은 다 챙기셨어요?",
-          "caution": "검진 결과나 병력은 묻지 마세요."
+          "opener": "새해 첫날 춥다던데, 해돋이 보러 가세요?",
+          "follow": "안 가신다면 1월 1일 아침은 보통 어떻게 보내는지 물어보세요.",
+          "caution": "연휴 일정을 꼬치꼬치 묻지 않기."
         },
         "friend": {
-          "opener": "헬리코박터 막는 백신 연구가 나왔대. 아직 동물실험이긴 해.",
-          "follow": "너 올해 검진 받았어? 안 받았으면 며칠 안 남았어.",
-          "caution": "겁주는 말은 하지 마세요."
+          "opener": "새해 첫 해 보러 갈 거야, 이불 속에 있을 거야?",
+          "follow": "간다면 어디로 갈지, 끝나고 뭐 먹을지부터 정하자.",
+          "caution": "추위 싫다는 친구를 억지로 끌고 가지 않기."
         },
         "date": {
-          "opener": "헬리코박터 백신 연구 소식이 있던데, 건강 챙기는 편이세요?",
-          "follow": "몸 생각해서 꾸준히 먹는 음식 있어요?",
-          "caution": "가족력이나 지병은 묻지 마세요."
+          "opener": "해돋이 보러 가 보신 적 있으세요? 어디였는지 궁금해요.",
+          "follow": "산과 바다 중 어디서 보는 해가 더 좋은지 물어보세요.",
+          "caution": "첫 만남에서 새벽 해돋이를 같이 가자고 하지 않기."
         }
       },
-      "source": {
-        "title": "스웨덴 우메오대 보렌 교수팀, 헬리코박터 부착 차단 백신 동물실험서 위암 예방 가능성 확인",
-        "outlet": "메디포뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUF9MeDdqQXJoM0l0bTdJTGdoNHE4b1NjZFctSGlobmdTTXFrZ1dTMURINzcwdzBjVkg3TEpLRE83MmhkcnJnVDRYWUVad1RLLTNITTc2bHBWcXlEOWVRem9MVjA?oc=5"
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ume%C3%A5_University_Campus_pond-2012-06-06.jpg/1280px-Ume%C3%A5_University_Campus_pond-2012-06-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Colorful_sky_with_pink_clouds_reflecting_in_the_water_of_a_paddy_field_and_mountains_at_dusk_Vang_Vieng_Laos.jpg/1280px-Colorful_sky_with_pink_clouds_reflecting_in_the_water_of_a_paddy_field_and_mountains_at_dusk_Vang_Vieng_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "MikaelLindmark",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ume%C3%A5_University_Campus_pond-2012-06-06.jpg"
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_sky_with_pink_clouds_reflecting_in_the_water_of_a_paddy_field_and_mountains_at_dusk_Vang_Vieng_Laos.jpg"
       }
     },
     {
-      "id": "snow-commute",
-      "cat": "날씨",
-      "subtopic": "눈",
-      "label": "빙판",
-      "color": "#3B5A72",
-      "title": "눈 온 출근길, 빙판에서 아찔했던 적 있으세요?",
-      "desc": "낮부터는 한파가 누그러진다는 예보예요.",
-      "reason": "아침까지 곳곳에 눈이 내려 길이 얼 수 있어요.",
-      "questions": [
-        "빙판길에서 안 넘어지는 요령 있으세요?",
-        "눈 오는 날엔 출근길을 어떻게 바꾸세요?",
-        "눈 하면 떠오르는 기억은 뭐예요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "아침에 눈 때문에 길이 미끄럽더라고요. 오시는 데 괜찮으셨어요?",
-          "follow": "눈 오는 날엔 지하철 타세요, 버스 타세요?",
-          "caution": "늦게 온 사람에게 눈치 주는 말은 하지 마세요."
-        },
-        "friend": {
-          "opener": "오늘 길 미끄럽던데, 넘어질 뻔 안 했어?",
-          "follow": "너 눈길에서 제일 크게 넘어진 게 언제야?",
-          "caution": "다친 적이 있다면 웃어넘기지 마세요."
-        },
-        "date": {
-          "opener": "오늘 눈길 조심조심 걷게 되더라고요. 눈 좋아하세요?",
-          "follow": "눈 쌓이면 나가서 노는 편이에요, 창밖으로 보는 편이에요?",
-          "caution": "사는 동네를 자세히 캐묻지 마세요."
-        }
-      },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg/1280px-Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "id": "exchange-rate-1333",
+      "id": "kospi-drop",
       "cat": "경제",
-      "subtopic": "환율",
-      "label": "환율",
-      "color": "#2B4C3F",
-      "title": "환율이 오늘 새벽 1,333원이래요, 직구하세요?",
-      "desc": "직전 거래일 종가보다 0.3% 내려 원화 강세예요.",
-      "reason": "새해 여행이나 직구를 앞뒀다면 결제액에 닿는 숫자예요.",
+      "subtopic": "주식·투자",
+      "label": "코스피",
+      "color": "#1E4D8C",
+      "title": "코스피가 어제 2.0% 내렸대요, 주가 자주 보세요?",
+      "desc": "삼성전자는 2.7%, SK하이닉스는 3.7% 내렸어요.",
+      "reason": "올해가 이틀 남아 한 해 재테크를 돌아볼 때예요.",
       "questions": [
-        "직구로 사 본 것 중에 제일 만족한 건 뭐예요?",
-        "환전은 미리 해 두는 편이세요?",
-        "환율 볼 때 제일 먼저 떠오르는 지출은 뭐예요?"
+        "주식 앱은 하루에 몇 번쯤 열어 보세요?",
+        "올해 해 본 재테크 중에 제일 뿌듯했던 건 뭐예요?",
+        "새해에 돈 관리에서 바꿔 보고 싶은 게 있다면요?"
       ],
       "tips": {
         "work": {
-          "opener": "오늘 새벽 환율이 1,333원이래요. 직구 자주 하세요?",
-          "follow": "해외 결제할 때 카드 쓰세요, 환전해 가세요?",
-          "caution": "앞으로 오를지 내릴지 단정해서 말하지 마세요."
+          "opener": "코스피가 어제 2% 내렸다던데요. 주식 창 자주 보세요?",
+          "follow": "저축이랑 투자 중에 어느 쪽에 더 마음이 가는지 여쭤봐도 좋아요.",
+          "caution": "보유 종목이나 손익 금액은 묻지 않기."
         },
         "friend": {
-          "opener": "환율 내렸대. 너 장바구니에 담아 둔 직구템 있어?",
-          "follow": "여행 간다면 어디부터 갈 거야?",
-          "caution": "환전이나 투자를 권하지 마세요."
+          "opener": "어제 코스피 2% 빠졌대. 너 앱 열어 봤어?",
+          "follow": "올해 재테크 점수 매기면 몇 점 줄래?",
+          "caution": "사라거나 팔라는 말은 하지 않기."
         },
         "date": {
-          "opener": "환율이 조금 내렸다던데, 해외여행 좋아하세요?",
-          "follow": "여행 가면 꼭 사 오는 물건 있어요?",
-          "caution": "씀씀이나 수입을 묻지 마세요."
+          "opener": "어제 주가가 꽤 내렸다더라고요. 재테크에 관심 있으세요?",
+          "follow": "돈을 모아서 해 보고 싶은 일이 뭔지로 넘어가 보세요.",
+          "caution": "자산 규모나 투자 손실은 묻지 않기."
         }
       },
       "source": {
-        "title": "원/달러 환율",
+        "title": "코스피 지수",
         "outlet": "네이버 증권",
-        "url": "https://m.stock.naver.com/marketindex/exchange/FX_USDKRW"
+        "url": "https://m.stock.naver.com/domestic/index/KOSPI/total"
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Stock_market_decline.jpg/1280px-Stock_market_decline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/SK_Korea_tour_%E9%A6%96%E7%88%BE_%E6%9C%80%E4%BD%B3%E8%A5%BF%E6%96%B9_%E9%A6%96%E7%88%BE%E8%8A%B1%E5%9C%92%E9%85%92%E5%BA%97_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG/1280px-SK_Korea_tour_%E9%A6%96%E7%88%BE_%E6%9C%80%E4%BD%B3%E8%A5%BF%E6%96%B9_%E9%A6%96%E7%88%BE%E8%8A%B1%E5%9C%92%E9%85%92%E5%BA%97_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Austrian_stock_market_index.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg/1280px-Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageCredit": {
-        "author": "Woodarelaisku",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SK_Korea_tour_首爾_最佳西方_首爾花園酒店_Best_Western_Premier_Seoul_Garden_Hotel_money_Exchange_display_July-2013.JPG"
+        "author": "​中華民國總統府",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg"
       }
+    },
+    {
+      "id": "jangnara-shelter",
+      "cat": "관계",
+      "subtopic": "반려동물",
+      "label": "유기동물",
+      "color": "#8A5A2B",
+      "title": "장나라가 유기동물 보호소에 2000만 원을 전했대요",
+      "desc": "200억 원 기부에 이어 또 나선 거래요.",
+      "reason": "영하의 한겨울이라 보호소 동물들의 겨울나기에도 마음이 가요.",
+      "questions": [
+        "키워 본 동물 중에 제일 기억에 남는 친구는 누구예요?",
+        "동물을 키울 수 있다면 어떤 친구와 살고 싶으세요?",
+        "연말에 기부나 봉사를 한다면 어느 쪽에 마음이 가세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "장나라 씨가 유기동물 보호소에 2000만 원을 전했대요. 훈훈하더라고요.",
+          "follow": "혹시 댁에 같이 사는 동물 있으세요?",
+          "caution": "기부 여부나 금액을 상대에게 묻지 않기."
+        },
+        "friend": {
+          "opener": "장나라가 유기동물 보호소에도 2000만 원 보냈대. 대단하더라.",
+          "follow": "우리도 언제 보호소 봉사 한번 가 볼래?",
+          "caution": "안 간다고 해도 서운한 티 내지 않기."
+        },
+        "date": {
+          "opener": "장나라 씨가 유기동물 보호소를 도왔대요. 동물 좋아하세요?",
+          "follow": "강아지파인지 고양이파인지, 그렇게 된 계기가 있는지 물어보세요.",
+          "caution": "떠나보낸 반려동물 얘기를 먼저 캐묻지 않기."
+        }
+      },
+      "source": {
+        "title": "장나라, 200억 기부하고 또 선행…“좋은 집, 차 없이 베풀어”",
+        "outlet": "한겨레",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yRWg1Sm9qdVBWNzBvaVpIWlJyWGhyYXlmWDYxWjVIZE04dEc3Zmp1WmltZDYzaElhSHFmTV9DRkZpSHlraklhS3hGcVI2VVl4RXc3bmNHQ0RUTURlQWgySFlxSXBtR0hITEdGVV9GU3ZTUQ?oc=5"
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jang_Na-ra_in_July_2024.png/1280px-Jang_Na-ra_in_July_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "K-POPIT 케이팝잇",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jang_Na-ra_in_July_2024.png"
+      }
+    },
+    {
+      "id": "ringfit-joycon",
+      "cat": "건강",
+      "subtopic": "운동",
+      "label": "홈트",
+      "color": "#B23A48",
+      "title": "스위치2로 링 피트 하려면 옛 조이콘이 필요하대요",
+      "desc": "새해 운동 게임을 고를 땐 준비물부터 확인해야 해요.",
+      "reason": "아침 기온이 영하 5도라 집 안에서 하는 운동이 반가워요.",
+      "questions": [
+        "운동 게임 해 보신 것 중에 제일 힘들었던 건 뭐예요?",
+        "추운 날 집에서 하는 운동이 있다면 뭐예요?",
+        "새해에 운동을 하나 시작한다면 뭘 고르실래요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "링 피트를 스위치2로 하려면 예전 조이콘이 있어야 한대요.",
+          "follow": "추울 땐 집에서 운동하게 되던데, 따로 하시는 거 있으세요?",
+          "caution": "체중이나 몸매 얘기로 넘어가지 않기."
+        },
+        "friend": {
+          "opener": "링 피트 스위치2에서 하려면 옛날 조이콘 필요하대.",
+          "follow": "너 그거 아직 있어? 사 놓고 몇 번 했는지 솔직히 말해 봐.",
+          "caution": "작심삼일이라고 계속 놀리지 않기."
+        },
+        "date": {
+          "opener": "링 피트는 스위치2에서 하려면 예전 조이콘이 필요하대요. 게임 하세요?",
+          "follow": "몸 쓰는 게임과 앉아서 하는 게임 중 뭐가 취향인지 물어보세요.",
+          "caution": "운동을 해야 한다는 식의 권유는 피하기."
+        }
+      },
+      "source": {
+        "title": "스위치 2로 링 피트 하려면 옛 조이콘이 필요하다…새해 운동 게임 10종 준비물",
+        "outlet": "게임인",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ITnFxVlJOVEVpZEtVX2p3aUhZOUxpTEVzMmtYYmtPWGM4cTVfQU5HZUhBQ05hMmNjMVBGSWtqSUppS3h5RVFBQnpzX3Q5ZFE0c1BTZXZ6cVFzbk1wYTlOeTg0TEJ2dk5iQXc?oc=5"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Nintendo_Switch_2_console_in_handheld_mode.png/1280px-Nintendo_Switch_2_console_in_handheld_mode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     }
   ]
 }
