@@ -34,6 +34,11 @@ on:
         description: "Main call effort for this run: low | medium | high | xhigh | max (empty = the code's default)"
         type: string
         default: ''
+      # With dry_run: pick covers for archived cards instead of a new deck.
+      replay:
+        description: "Dry run only: re-pick covers of archived cards, '<date>:<n>,<n> <date>:<n>' (0-based, max 8)"
+        type: string
+        default: ''
       # Check the TMDB poster lookup live (the token only exists as a repo
       # secret): "<title>|<tv|movie>|<year>", e.g. 닥터X|tv|2026. Runs only the
       # poster search — no Claude call, nothing generated, committed or synced.
@@ -87,6 +92,7 @@ jobs:
           # Manual-only; scheduled runs get '0' / '' (= the code's default effort).
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
           EFFORT: ${{ github.event_name == 'workflow_dispatch' && inputs.effort || '' }}
+          REPLAY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && inputs.replay || '' }}
           # Manual-only: set → generate.mjs runs just the poster lookup and exits 0.
           POSTER_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.poster_test || '' }}
         run: npm run generate

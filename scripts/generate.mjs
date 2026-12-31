@@ -64,6 +64,9 @@
 //                 that title, log the result (poster URL included) and exit 0 —
 //                 no brief, no Claude call, nothing written. Needs
 //                 TMDB_READ_TOKEN. daily.yml's `poster_test` dispatch input.
+//   REPLAY="<date>:<n>,<n> <date>:<n>"  with DRY_RUN=1: instead of a new deck,
+//                 pick covers for these archived cards (n = 0-based position,
+//                 ≤ 8 cards), to compare a cover change with what shipped.
 import { writeFileSync, mkdirSync, readdirSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -75,7 +78,7 @@ import {
   LEVELS, rankByLevel, photoLevels, coverFromLevels, coverWithUnseen, slotCandidates,
   coverSlotsOf, applyCoverSlots, cleanRetryQueries, interleave, retryTargets, mergeRetryCover,
   COVER_POOL_PATH, loadCoverPool, poolMatches, poolFallbacks,
-  isSoccerCard, soccerQuery, offTopicFor,
+  isSoccerCard, soccerQuery, offTopicFor, pickByRole, replayCards,
 } from './cover-reports.mjs';
 import {
   isClosedDay, yahooMetaClose, yahooCandles, naverIndexCloses, naverDerivedPrevCloses,
@@ -88,6 +91,11 @@ const MODEL = 'claude-sonnet-5-6'; // reliable "exactly 5 + concise"; bump to op
 const BRIEF_ONLY = process.argv.includes('--brief-only');
 const FORCE = process.env.FORCE === '1';
 const DRY_RUN = process.env.DRY_RUN === '1';
+const REPLAY = (process.env.REPLAY || '').trim();
+if (REPLAY && !DRY_RUN) {
+  console.error('REPLAY needs DRY_RUN=1');
+  process.exit(1);
+}
 
 // Thinking depth of the main call. Thinking is always on for claude-sonnet-5-6
 // ({type:'disabled'} and budget_tokens both 400), so output_config.effort is the
@@ -1202,7 +1210,7 @@ function fixSpelling(topics) {
 }
 
 // What a 화제 card can be a photo OF — the keys of SUBJECT_P31 further down.
-const SUBJECT_KINDS = ['person', 'group', 'team', 'brand', 'product', 'place'];
+const SUBJECT_KINDS = ['person', 'animal', 'group', 'team', 'brand', 'product', 'place'];
 
 const moodTip = { type: 'object', additionalProperties: false, properties: { opener: { type: 'string' }, follow: { type: 'string' }, caution: { type: 'string' } }, required: ['opener', 'follow', 'caution'] };
 const topic = {
@@ -1255,9 +1263,12 @@ const topic = {
         properties: {
           name_ko: { type: 'string' },
           name_en: { type: 'string' },
-          kind: { type: 'string', enum: SUBJECT_KINDS, description: 'person=개인, group=가수·밴드 그룹, team=스포츠 팀·구단, brand=기업·브랜드·서비스, product=제품·차종·기기, place=장소·건물·관광지.' },
+          // Occupation of a person ("코미디언"), '' otherwise: tells same-named
+          // people apart on Wikidata (pickByRole).
+          role: { type: 'string' },
+          kind: { type: 'string', enum: SUBJECT_KINDS, description: 'person=개인, animal=이름 있는 동물 한 마리(푸바오), group=가수·밴드 그룹, team=스포츠 팀·구단, brand=기업·브랜드·서비스, product=제품·차종·기기, place=장소·건물·관광지.' },
         },
-        required: ['name_ko', 'name_en', 'kind'],
+        required: ['name_ko', 'name_en', 'role', 'kind'],
       },
     },
     questions: { type: 'array', items: { type: 'string' } },
@@ -1266,7 +1277,7 @@ const topic = {
     // minItems/maxItems here (a 3/3 constraint 400'd the whole run on
     // 2026-07-12). "Exactly 3" lives in the description + slice(0,3) below.
     // The one place the image-query rules live (the prompt only points here).
-    imageQueries: { type: 'array', items: { type: 'string' }, description: 'EXACTLY 3 DIFFERENT concrete, photographable scenes for this topic\'s cover photo search, each 2-5 generic English words — a real object, food, weather phenomenon, or visible action/place a stock photographer could literally shoot. Vary the subject across the 3 (e.g. for sleeping in: "cat sleeping blanket", "unmade bed pillows", "alarm clock nightstand"). Never an abstract mood, time-of-day, or feeling. Good: "chicken soup bowl", "rainy street umbrella", "person relaxing sofa blanket". Bad (too abstract, will fail): "weekend afternoon", "cozy feeling". No Korean, no brand/proper nouns; Korean dishes and places in generic English (삼계탕 → "korean chicken soup bowl", 냉면 → "korean cold noodles bowl"). A brand or service whose name is also an ordinary word is never translated literally — 멜론 is a music app, not the fruit ("phone earphones music app"); likewise 애플, 당근, 배민, 쿠팡: shoot someone using the service. A domestic topic (Korean weather, 수능, 국내 여행, Korean food, local news) puts "korea", "seoul" or "korean" — the only proper nouns allowed — in at least 2 of the 3 ("snowy street seoul", "korean students exam hall"). For a news card, shoot the generic thing the story is about — a product launch → the product type itself ("smart glasses wearing", "red electric sports car road"), never the company, its logo or headquarters; a drama → "tv remote sofa living room"; a game → "gaming pc keyboard", "pc bang gaming room korea", never a console (PlayStation, Xbox, Switch) unless the story is about that console, never a retro console; sports → modern generic action ("baseball batter swing", "baseball stadium night crowd"), never a named event, a year or an old match; 축구 is always "soccer", never "football" (that finds American football): "soccer ball pitch", "soccer stadium crowd"; a sale at a Korean store or a product price → the product itself close up ("strawberries plastic container", "korean strawberries box"), never a market stall or a foreign shop; a home meal → "korean home dinner table", never a foreign kitchen; news about one person, idol, character or mascot → something they are actually shown with (a stage, the costume, a mascot plush), never the city, a landmark, a company building or a factory standing in for them; a company service or technology → the thing in use ("car autopilot steering wheel"), never its factory; a music record → "headphones listening music"; avoid showrooms, shops, expos and signage — they usually show another company logo; never a celebrity, athlete or any real person. Fill these on news cards with subjects too — they are the fallback when no photo of the subject is found.' },
+    imageQueries: { type: 'array', items: { type: 'string' }, description: 'EXACTLY 3 DIFFERENT concrete, photographable scenes for this topic\'s cover photo search, each 1-4 generic English words — a real object, food, weather phenomenon, or visible action/place a stock photographer could literally shoot. The KEY THING of the title — the noun a reader expects to see — must be visible in every one: a card about slippery stairs needs stairs that look slippery, not a building; a card about one appliance needs that appliance, not a room or a control panel. The search matches EVERY word against file names, so the first of the 3 is the bare key thing in 1-2 words ("washer dryer", "tteokguk", "giant panda", "theatre stage", "award trophy") and the others add one detail, never two. Vary the scene, not the key thing (e.g. for sleeping in: "cat sleeping blanket", "unmade bed pillows", "alarm clock nightstand"). For a plan, wish or look back at the year, shoot the act itself ("writing checklist notebook", "december calendar page", "friends toast dinner"), never a bare computer or keyboard. Never an abstract mood, time-of-day, or feeling. Good: "chicken soup bowl", "rainy street umbrella", "person relaxing sofa blanket". Bad (too abstract, will fail): "weekend afternoon", "cozy feeling". No Korean, no brand/proper nouns; Korean dishes and places in generic English (삼계탕 → "korean chicken soup bowl", 냉면 → "korean cold noodles bowl"), and for a dish make one of the 3 its romanised name alone ("samgyetang", "naengmyeon") — photos are filed under it, and a foreign look-alike dish is wrong. A brand or service whose name is also an ordinary word is never translated literally — 멜론 is a music app, not the fruit ("phone earphones music app"); likewise 애플, 당근, 배민, 쿠팡: shoot someone using the service. A domestic topic (Korean weather, 수능, 국내 여행, Korean food, local news) puts "korea", "seoul" or "korean" — the only proper nouns allowed — in at least 2 of the 3 ("snowy street seoul", "korean students exam hall"). For a news card, shoot the generic thing the story is about — a product launch → the product type itself ("smart glasses wearing", "red electric sports car road"), never the company, its logo or headquarters; a drama → "tv remote sofa living room"; a game → "gaming pc keyboard", "pc bang gaming room korea", never a console (PlayStation, Xbox, Switch) unless the story is about that console, never a retro console; sports → modern generic action ("baseball batter swing", "baseball stadium night crowd"), never a named event, a year or an old match; 축구 is always "soccer", never "football" (that finds American football): "soccer ball pitch", "soccer stadium crowd"; a sale at a Korean store or a product price → the product itself close up ("strawberries plastic container", "korean strawberries box"), never a market stall or a foreign shop; a home meal → "korean home dinner table", never a foreign kitchen; news about one person, idol, character or mascot → the scene of that news without other recognisable people (an award → "award trophy", "award ceremony stage"; a concert → "concert stage lights"; a match → the ball and pitch) or something they are actually shown with (the costume, a mascot plush); news about a named animal → its species ("giant panda bamboo"); a play or musical → "theater stage performance", "theater curtain seats", never the outside of a theatre; never the city, a landmark, a company building or a factory standing in for them; a company service or technology → the thing in use ("car autopilot steering wheel"), never its factory; a music record → "headphones listening music"; avoid showrooms, shops, expos and signage — they usually show another company logo; never a celebrity, athlete or any real person. Fill these on news cards with subjects too — they are the fallback when no photo of the subject is found.' },
   },
   required: ['id', 'cat', 'subtopic', 'label', 'color', 'title', 'desc', 'reason', 'special', 'news', 'src', 'media', 'subjects', 'questions', 'tips', 'imageQueries'],
 };
@@ -1325,7 +1336,32 @@ if (coverReports.ok) {
 // use across the deck; lintCopy measures both after the fact and repairCopy
 // rewrites what fails, so the prompt now says the limits are targets — at
 // effort 'high' the counting showed up as ~13k thinking tokens a run.
-const gen = await client.messages.stream({
+// How the model names what a news card is about; also used by REPLAY.
+const SUBJECT_RULES =
+  `- media 필드: 화제 카드(news가 "none"이 아닌 카드) 중 헤드라인에 제목이 나온 영화 한 편이나 TV 프로그램(드라마·예능) 하나를 다루는 카드만 채우세요 — 공식 포스터를 커버로 찾는 데 씁니다. 영화면 kind "movie", 드라마·예능이면 "tv". title은 헤드라인에 적힌 한국어 제목 그대로(제목을 감싼 따옴표·괄호 ' ' " " 「 」 < > 만 빼고, 철자를 바꾸거나 번역하지 말고), year는 헤드라인에서 개봉·방영 연도가 드러나면 그 연도, 아니면 올해(${kst.getUTCFullYear()}). title_en은 그 작품의 영어 제목(공식 영문 제목, 없으면 흔히 쓰이는 로마자·영어 표기)을 쓰세요 — 신작이라 TMDB에 한국어 제목이 없을 때 이걸로 다시 찾습니다. 확실하지 않으면 빈 문자열 "". 신제품·스포츠·음악(앨범·컴백·공연)·인물 소식, 여러 작품을 묶은 소식, 화제 카드가 아닌 모든 카드는 kind "none", title "", year 0, title_en "".\n` +
+  `- subjects 필드: 화제 카드의 헤드라인이 실존하는 구체적인 인물·그룹·팀·기업(브랜드)·제품·장소를 다룰 때 채우세요 — 스톡 사진으로는 누구 얘긴지 알 수 없어서, 그 대상의 실제 사진을 커버로 찾는 데 씁니다. 제목에 사람이나 이름 있는 동물이 나오면 반드시 그 사람·동물을 맨 앞에(둘이면 둘 다, 제품·회사보다 먼저) 쓰고, 그 밖에는 사진으로 가장 잘 알아볼 수 있는 대상을 맨 앞에, 함께 나온 다른 구체적 대상을 두 번째로 쓰세요(최대 2개). 사람·동물 소식에 장소나 회사(동물원·방송국·소속사)를 대신 넣지 마세요 — 소속 팀·그룹은 괜찮아요. role은 person이면 직업("코미디언", "배우", "가수", "야구 선수"), 모르거나 person이 아니면 "". 예: "BTS가 스포티파이 연간 100억 스트리밍을 넘겼다" → [방탄소년단(group), 스포티파이(brand)] / "머스크가 어린이에게 스페이스X 주식을 준다" → [일론 머스크(person), 스페이스X(brand)] / "현대차가 아반떼 N 모노크롬을 공개" → [현대 아반떼 N(product), 현대자동차(brand)] / "손흥민 해트트릭" → [손흥민(person, 축구 선수)] / "아이유가 새 스마트워치를 써 봤다" → [아이유(person, 가수), 그 스마트워치(product)]. name_ko·name_en은 각 언어 위키백과 문서 제목처럼 정식 표기로 쓰세요(BTS → "방탄소년단"/"BTS", "삼성"이 아니라 "삼성전자"/"Samsung Electronics", 신차는 한정판·색상명을 뺀 모델명 → "현대 아반떼 N"/"Hyundai Elantra N"). 헤드라인에 없는 대상을 지어내지 말고, 여러 대상을 뭉뚱그린 소식과 화제 카드가 아닌 모든 카드는 빈 배열 []. 단 영화·드라마·예능 한 편이 중심인 카드(media를 채운 카드)는 포스터를 못 찾을 때의 대비로 그 작품의 주연 배우를 subjects에(kind person, 최대 2명, 주연이 두 명이면 둘 다) 쓰세요 — 포스터는 TMDB에 아직 없거나 제목이 안 맞아 못 찾는 일이 있고, 그러면 배우 사진이 커버가 됩니다. 헤드라인이나 desc에 이름이 나온 배우를 우선하고, 확실히 아는 주연만 쓰고 지어내지 마세요. 작품명 자체는 subjects에 넣지 않습니다(예: "굿파트너2" 카드 → [장나라(person), 남지현(person)]).\n`;
+
+// REPLAY: archived cards through today's cover code. The model only writes the
+// cover fields (the archive does not keep them) for the shipped title and desc.
+const replayed = REPLAY ? replayCards(REPLAY) : [];
+if (REPLAY && !replayed.length) throw new Error(`REPLAY="${REPLAY}" names no archived card`);
+const pick = (o, keys) => Object.fromEntries(keys.map((k) => [k, o[k]]));
+const REPLAY_FIELDS = ['id', 'news', 'media', 'subjects', 'imageQueries'];
+const replayRequest = () => ({
+  model: MODEL,
+  max_tokens: 16000,
+  output_config: { ...(EFFORT && { effort: EFFORT }), format: { type: 'json_schema', schema: {
+    type: 'object', additionalProperties: false, required: ['topics'],
+    properties: { topics: { type: 'array', items: { type: 'object', additionalProperties: false, properties: pick(topic.properties, REPLAY_FIELDS), required: REPLAY_FIELDS } } },
+  } } },
+  messages: [{
+    role: 'user',
+    content: `스몰토크 앱 카드의 커버 사진을 찾을 필드만 채우세요. 카드마다 한 항목, id는 그대로. news는 실제 뉴스 소식을 전하는 카드면 "more", 아니면 "none". 헤드라인 대신 카드의 제목·설명을 보세요.\n` +
+      SUBJECT_RULES + `- imageQueries: 스키마 설명대로 영어 검색어 3개.\n\n` +
+      replayed.map((t) => `${t.id} [${t.cat}/${t.subtopic}] ${t.title} — ${t.desc}`).join('\n'),
+  }],
+});
+const gen = await client.messages.stream(REPLAY ? replayRequest() : {
   model: MODEL,
   // 8 topics × (3 questions + 3 moods × 3 tips + imageQueries + subtopic).
   // 12k truncated once the deck grew from 5 to 8; 20k truncated again on
@@ -1379,8 +1415,7 @@ const gen = await client.messages.stream({
       `- 카테고리: 연예·작품 → 문화(드라마/영화/음악/예능/공연·전시/웹툰·책 중 맞는 것), 신제품·가젯·자동차 공개 → 쇼핑 '신제품·테크', 스포츠 → 취미 '스포츠', 태풍 같은 날씨 사건 → 날씨 '태풍' 등 맞는 것, 동물 소식 → 일상 '동물', 해외 소식 → 일상 '해외소식', 그 밖의 가벼운 시사 → 가장 잘 맞는 카테고리.\n` +
       `- news 필드: 가장 강한 화제 카드에 "first", 두 번째에 "second"(각각 1장만), 나머지 화제 카드는 "more", 그 밖의 카드(시장 시그널·[경제] 줄로 만든 경제 카드 포함)는 모두 "none". 특별한 날 카드가 있으면 그게 덱 맨 앞, 없으면 "first" 카드가 맨 앞에 놓이고 그 제목이 아침 9시 알림 문구가 되니, 알림으로 받았을 때 가장 눌러 보고 싶을 소식을 "first"로 고르세요.\n` +
       `- src 필드: 카드의 사실을 가져온 [오늘의 화제 뉴스 후보] 줄의 번호(#뒤 숫자, 예: #7이면 7). '같은 소식'에서 가져왔으면 그 줄 번호예요. 헤드라인에서 가져온 사실이 없는 카드(날씨·음식·일상 질문, [시장 시그널]로 만든 경제 카드)는 0. 번호는 코드가 카드 문구와 맞는지 확인해서 맞을 때만 쓰니, 확실하지 않으면 0.\n` +
-      `- media 필드: 화제 카드(news가 "none"이 아닌 카드) 중 헤드라인에 제목이 나온 영화 한 편이나 TV 프로그램(드라마·예능) 하나를 다루는 카드만 채우세요 — 공식 포스터를 커버로 찾는 데 씁니다. 영화면 kind "movie", 드라마·예능이면 "tv". title은 헤드라인에 적힌 한국어 제목 그대로(제목을 감싼 따옴표·괄호 ' ' " " 「 」 < > 만 빼고, 철자를 바꾸거나 번역하지 말고), year는 헤드라인에서 개봉·방영 연도가 드러나면 그 연도, 아니면 올해(${kst.getUTCFullYear()}). title_en은 그 작품의 영어 제목(공식 영문 제목, 없으면 흔히 쓰이는 로마자·영어 표기)을 쓰세요 — 신작이라 TMDB에 한국어 제목이 없을 때 이걸로 다시 찾습니다. 확실하지 않으면 빈 문자열 "". 신제품·스포츠·음악(앨범·컴백·공연)·인물 소식, 여러 작품을 묶은 소식, 화제 카드가 아닌 모든 카드는 kind "none", title "", year 0, title_en "".\n` +
-      `- subjects 필드: 화제 카드의 헤드라인이 실존하는 구체적인 인물·그룹·팀·기업(브랜드)·제품·장소를 다룰 때 채우세요 — 스톡 사진으로는 누구 얘긴지 알 수 없어서, 그 대상의 실제 사진을 커버로 찾는 데 씁니다. 사진으로 가장 잘 알아볼 수 있는 대상을 맨 앞에 쓰고, 헤드라인에 함께 나온 다른 구체적 대상이 있으면 두 번째로(최대 2개). 예: "BTS가 스포티파이 연간 100억 스트리밍을 넘겼다" → [방탄소년단(group), 스포티파이(brand)] / "머스크가 어린이에게 스페이스X 주식을 준다" → [일론 머스크(person), 스페이스X(brand)] / "현대차가 아반떼 N 모노크롬을 공개" → [현대 아반떼 N(product), 현대자동차(brand)] / "손흥민 해트트릭" → [손흥민(person)]. name_ko·name_en은 각 언어 위키백과 문서 제목처럼 정식 표기로 쓰세요(BTS → "방탄소년단"/"BTS", "삼성"이 아니라 "삼성전자"/"Samsung Electronics", 신차는 한정판·색상명을 뺀 모델명 → "현대 아반떼 N"/"Hyundai Elantra N"). 헤드라인에 없는 대상을 지어내지 말고, 여러 대상을 뭉뚱그린 소식과 화제 카드가 아닌 모든 카드는 빈 배열 []. 단 영화·드라마·예능 한 편이 중심인 카드(media를 채운 카드)는 포스터를 못 찾을 때의 대비로 그 작품의 주연 배우를 subjects에(kind person, 최대 2명, 주연이 두 명이면 둘 다) 쓰세요 — 포스터는 TMDB에 아직 없거나 제목이 안 맞아 못 찾는 일이 있고, 그러면 배우 사진이 커버가 됩니다. 헤드라인이나 desc에 이름이 나온 배우를 우선하고, 확실히 아는 주연만 쓰고 지어내지 마세요. 작품명 자체는 subjects에 넣지 않습니다(예: "굿파트너2" 카드 → [장나라(person), 남지현(person)]).\n` +
+      SUBJECT_RULES +
       `■ 이름과 날짜\n` +
       `- ★특정 작품·영화·드라마·인물을 소재로 쓸 거면 반드시 그 제목/이름을 구체적으로 밝히세요. "화제의 한국 영화가 베일을 벗었다", "여름 극장가 기대작", "뜨거운 관심을 모은 그 드라마"처럼 무엇을 말하는지 알 수 없는 두루뭉술한 표현은 금지예요 — 알맹이가 없어 대화가 안 이어져요. 브리프에 구체적 제목이 없어 무엇인지 특정할 수 없으면 그 소재는 아예 쓰지 말고 "요즘 극장에서 뭐 보셨어요?", "요새 정주행하는 드라마 있으세요?"처럼 작품을 특정하지 않는 완전 보편 질문으로 바꾸세요. 브리프에 없는 제목·이름을 지어내는 건 금지.\n` +
       `- ★★행사·공연·경기가 "오늘" 열린다고 절대 단정하지 마세요. 헤드라인의 '오늘 저녁', '오늘 밤', '1시간 뒤'는 그 기사 발행일 기준이라 오늘과 다릅니다 — 어제 끝난 불꽃축제를 오늘 아침에 "오늘 밤 열린다"고 안내한 사고가 있었습니다. 날짜가 확실한 건 [한국의 특별한 날] 표뿐이에요. 지난 행사는 "어제 ~했다던데 다녀오셨어요?"처럼 지난 일로 쓰거나, 시점을 빼고 "불꽃축제 좋아하세요?"처럼 취향 질문으로 바꾸세요. 시작 시각·남은 시간을 지어내는 것도 금지.\n` +
@@ -1418,6 +1453,9 @@ if (gen.stop_reason === 'refusal' || gen.stop_reason === 'schema_enforcement_fai
   throw new Error(`model stopped with ${gen.stop_reason} — no usable deck this run`);
 }
 const data = JSON.parse(raw);
+if (REPLAY) {
+  data.topics = replayed.map((t) => ({ ...t, ...data.topics.find((x) => x.id === t.id) }));
+}
 data.topics = (data.topics || []).filter((t) => Array.isArray(t.questions) && t.questions.length === 3).slice(0, 8);
 if (data.topics.length < 3) throw new Error('not enough valid topics');
 
@@ -1426,7 +1464,7 @@ if (data.topics.length < 3) throw new Error('not enough valid topics');
 // keeps the draft title + desc, since a repair can drop a headline term from
 // them. See repairCopy.
 const draftCopy = new Map(data.topics.map((t) => [t, `${t.title} ${t.desc}`]));
-await repairCopy(client, data.topics, {
+if (!REPLAY) await repairCopy(client, data.topics, {
   known: `${isoDate} ${dateLabel} ${weather ?? ''}`,
   today: `${dateLabel}${weather ? ` · ${weather}` : ''}`,
 });
@@ -1689,7 +1727,7 @@ function getRecentImages(days = 7) {
     return new Set();
   }
 }
-const recentImages = getRecentImages();
+const recentImages = REPLAY ? new Set() : getRecentImages(); // a replayed card's own week is in the archive
 
 // Pick with variety: drop images shown in the last few days, then choose
 // RANDOMLY among the top-scored candidates instead of always the single best —
@@ -1750,12 +1788,21 @@ function creditName(raw) {
 // `free` = attribution-free (CC0 / public domain) → safe for every app version.
 // Anything else carries `credit` and may only be shown by app builds that
 // render a credit line (see `imageAttributed` below).
+// Without an API key Openverse allows 10 searches a day per address and 20
+// results a page (its response headers, 2027-01-01). page_size=30 answered 401
+// to EVERY search, silently, for an unknown time before that: the covers came
+// from Commons alone. After a refusal the rest of the run skips it.
+let openverseOff = false;
 async function searchOpenverse(query) {
+  if (openverseOff) return [];
   try {
-    // Pull a wider page (30) so pickVaried has more distinct candidates.
-    const url = `https://api.openverse.org/v1/images/?q=${encodeURIComponent(query)}&license=cc0,pdm,by,by-sa&page_size=30`;
+    const url = `https://api.openverse.org/v1/images/?q=${encodeURIComponent(query)}&license=cc0,pdm,by,by-sa&page_size=20`;
     const r = await fetch(url, { signal: AbortSignal.timeout(8000) });
-    if (!r.ok) return [];
+    if (!r.ok) {
+      console.log(`openverse HTTP ${r.status} for "${query}"${r.status === 429 || r.status === 401 ? ' — skipped for the rest of the run' : ''}`);
+      openverseOff ||= r.status === 429 || r.status === 401;
+      return [];
+    }
     const j = await r.json();
     const results = (j.results || []).filter((it) => (it.width ?? 0) >= 600 && (it.height ?? 0) >= 400 && it.url);
     const score = relevanceScorer(query);
@@ -1965,6 +2012,7 @@ const SUBJECT_MAX_BYTES_NON_JPEG = 3 * 1024 * 1024; // PNG thumbs stay PNG — k
 // never a wrong one. Every id was checked against its English label.
 const SUBJECT_P31 = {
   person: ['Q5'], // human
+  animal: ['Q26401003'], // individual animal
   group: ['Q215380', 'Q216337', 'Q641066', 'Q2088357', 'Q5741069', 'Q16334295'], // musical group, boy band, girl group, musical ensemble, rock band, group of humans
   team: ['Q12973014', 'Q847017', 'Q476028', 'Q13027888', 'Q13393265', 'Q6979593', 'Q1194951', 'Q4438121'], // sports team/club, football club, baseball/basketball team, national (football) team, sports organization
   brand: ['Q431289', 'Q4830453', 'Q783794', 'Q167037', 'Q6881511', 'Q891723', 'Q43229', 'Q167270', 'Q15590336', 'Q620615', 'Q7397', 'Q40056'], // brand, business, company, corporation, enterprise, public company, organization, trademark, music streaming service, mobile app, software, computer program
@@ -1974,6 +2022,7 @@ const SUBJECT_P31 = {
 // When P31 has nothing from the list (items are often sparsely typed), a
 // description that reads like the kind (Korean or English) is enough.
 const SUBJECT_DESC = {
+  animal: /판다|돌고래|고래|호랑이|코끼리|동물|\bpanda\b|dolphin|\bwhale\b|tiger|elephant|\banimal\b/i,
   group: /그룹|밴드|듀오|트리오|boy band|girl group|\bband\b|\bduo\b|\btrio\b|musical group|ensemble/i,
   team: /팀|구단|클럽|축구단|야구단|농구단|배구단|\bteam\b|\bclub\b|franchise/i,
   brand: /기업|회사|브랜드|서비스|제조|플랫폼|\bcompany\b|brand|corporation|business|manufacturer|\bservice\b|platform|retailer|conglomerate/i,
@@ -2159,7 +2208,9 @@ async function subjectPhotoOf(kind, id, e) {
 
 // One name (ko or en) → { photo, qid, note } | { why }. `tried` holds item ids
 // an earlier attempt already ended on, so the English pass does not redo them.
-async function subjectByName(kind, lang, text, tried) {
+// With a `role` (a person's occupation), all 8 hits are looked at and the one
+// whose description says that occupation wins (pickByRole).
+async function subjectByName(kind, lang, text, tried, role = '') {
   const j = await wikiJson('www.wikidata.org', new URLSearchParams({
     action: 'wbsearchentities', format: 'json', origin: '*', search: text,
     language: lang, uselang: lang, strictlanguage: '1', type: 'item', limit: '8',
@@ -2171,28 +2222,30 @@ async function subjectByName(kind, lang, text, tried) {
   if (!hits.length) {
     return { why: `${lang}: ${(j.search || []).length ? `${j.search.length} result(s), none named exactly "${text}"` : `no Wikidata item "${text}"`}` };
   }
-  const ents = await wikidataEntities(hits.slice(0, 4).map((r) => r.id));
+  const top = hits.slice(0, role ? 8 : 4);
+  const ents = await wikidataEntities(top.map((r) => r.id));
   if (!ents) return { why: `${lang}: Wikidata lookup failed` };
   const typed = [];
   const rejected = [];
-  hits.slice(0, 4).forEach((r, i) => {
+  top.forEach((r, i) => {
     const e = ents[i];
     if (!e) return;
     const t = subjectType(kind, e, r.description);
-    if (t.ok) typed.push({ id: r.id, e, desc: r.description || e.descriptions?.en?.value || '', sl: Object.keys(e.sitelinks || {}).length, how: t.how });
+    if (t.ok) typed.push({ id: r.id, e, desc: [...new Set([r.description, e.descriptions?.ko?.value, e.descriptions?.en?.value].filter(Boolean))].join(' / '), sl: Object.keys(e.sitelinks || {}).length, how: t.how });
     else rejected.push(`${r.id} ${r.description || '(no description)'}: ${t.why}`);
   });
   if (!typed.length) return { why: `${lang}: ${hits.length} item(s) named "${text}", none a ${kind} (${rejected.slice(0, 3).join('; ')})` };
   typed.sort((a, b) => b.sl - a.sl);
-  if (typed.length > 1 && !(typed[0].sl >= 10 && typed[0].sl >= 4 * typed[1].sl)) {
+  const byRole = kind === 'person' && typed.length > 1 ? pickByRole(typed, role) : null;
+  if (!byRole && typed.length > 1 && !(typed[0].sl >= 10 && typed[0].sl >= 4 * typed[1].sl)) {
     return { ambiguous: true, why: `${lang}: ambiguous — ${typed.length} ${kind}s are named "${text}" (${typed.slice(0, 3).map((x) => `${x.id} ${x.desc} [${x.sl} sitelinks]`).join('; ')})` };
   }
-  const w = typed[0];
-  if (w.sl < SUBJECT_MIN_SITELINKS) return { why: `${lang}: ${w.id} ${w.desc} is too obscure (${w.sl} sitelink(s))` };
+  const w = byRole || typed[0];
+  if (!byRole && w.sl < SUBJECT_MIN_SITELINKS) return { why: `${lang}: ${w.id} ${w.desc} is too obscure (${w.sl} sitelink(s))` };
   if (tried.has(w.id)) return { why: `${lang}: ${w.id} again` };
   tried.add(w.id);
   const r = await subjectPhotoOf(kind, w.id, w.e);
-  return r.photo ? { photo: r.photo, qid: w.id, note: `${r.note || ''}${typed.length > 1 ? ` [of ${typed.length} same-named, ${w.sl} sitelinks]` : ''}` } : { why: `${lang}: ${r.why}` };
+  return r.photo ? { photo: r.photo, qid: w.id, note: `${r.note || ''}${typed.length > 1 ? ` [of ${typed.length} same-named, ${byRole ? `the ${role}` : `${w.sl} sitelinks`}]` : ''}` } : { why: `${lang}: ${r.why}` };
 }
 
 // { name_ko, name_en, kind } → { photo, qid, note } | { why }. Korean name first
@@ -2217,12 +2270,12 @@ async function resolveSubject(s) {
   if (s.name_ko) tries.push(['ko', s.name_ko]);
   if (s.name_en && normTitle(s.name_en) !== normTitle(s.name_ko)) tries.push(['en', s.name_en]);
   for (const [lang, text] of tries) {
-    const r = await subjectByName(s.kind, lang, text, tried);
+    const r = await subjectByName(s.kind, lang, text, tried, s.role);
     if (r.photo) return r;
     whys.push(r.why);
     // Many people share the name → the English spelling can't tell them apart
     // either, and its one exact hit may be somebody else. Stop.
-    if (r.ambiguous) break;
+    if (r.ambiguous) return { why: whys.join(' | '), ambiguous: true };
   }
   return { why: whys.join(' | ') };
 }
@@ -2259,11 +2312,12 @@ function cleanSubjects(raw) {
   const out = [];
   for (const s of Array.isArray(raw) ? raw : []) {
     const name_ko = String(s?.name_ko ?? '').trim().slice(0, 60);
-    const name_en = String(s?.name_en ?? '').trim().slice(0, 80);
+    // "Kim Young-hee (comedian)": no label or file name carries the note.
+    const name_en = String(s?.name_en ?? '').replace(/\s*\([^)]*\)\s*$/, '').trim().slice(0, 80);
     const key = normTitle(name_ko || name_en);
     if (!key || !Object.hasOwn(SUBJECT_P31, s?.kind)) continue;
     if (out.some((o) => normTitle(o.name_ko || o.name_en) === key)) continue;
-    out.push({ name_ko, name_en, kind: s.kind });
+    out.push({ name_ko, name_en, kind: s.kind, role: s.kind === 'person' ? String(s?.role ?? '').trim().slice(0, 20) : '' });
   }
   return out.slice(0, SUBJECT_MAX);
 }
@@ -2281,6 +2335,7 @@ async function coverFromSubject(t, isNews) {
     return null;
   }
   const misses = [];
+  const ambiguous = new Set();
   for (const s of subjects) {
     let r;
     try {
@@ -2296,13 +2351,16 @@ async function coverFromSubject(t, isNews) {
       );
       return { url: p.url, free: p.free, credit: p.credit, name: p.name, subject: names(s) };
     }
+    if (r.ambiguous) ambiguous.add(s);
     misses.push(`${names(s)} → none (${r.why})`);
   }
   // Named subjects, no Wikidata photo: the generic cascade would now give a
   // mood photo of the category (an EV charger for a Cybertruck card, 1950s men
   // for a badminton star). Try Commons files carrying the subject's own name first.
   for (const s of subjects) {
-    if (!s.name_en) continue;
+    // Several people with that name: a file named "Kim Young-hee" may be the
+    // speed skater. Never another person's photo.
+    if (!s.name_en || (s.kind === 'person' && ambiguous.has(s))) continue;
     let r;
     try {
       r = await subjectCommonsSearch(s);
@@ -2349,8 +2407,8 @@ for (const t of data.topics) {
   const soccer = isSoccerCard(t);
   const queries = (Array.isArray(t.imageQueries) ? t.imageQueries : []).filter(Boolean).slice(0, 3)
     .map((q) => (soccer ? soccerQuery(q) : q));
-  // Cascade: the model's own queries on Openverse, then on Commons, then the
-  // shuffled category fallback on both. Stop at the first query that yields
+  // Cascade: the model's first query on Openverse, then all three on Commons,
+  // then the shuffled category fallback on Commons. Stop at the first query that yields
   // candidates. Gradient only if the whole cascade misses.
   // Judge usability INSIDE the cascade. It used to break on the raw candidate
   // count and only drop artwork/museum scans afterwards, so a query that came
@@ -2366,14 +2424,14 @@ for (const t of data.topics) {
     return !why;
   });
   let usable = [];
-  for (const q of queries) { usable = usableOnly(await searchOpenverse(q)); if (usable.length) break; }
+  // One Openverse search per card: 10 a day is all there is (searchOpenverse).
+  for (const q of queries.slice(0, 1)) usable = usableOnly(await searchOpenverse(q));
   if (!usable.length) for (const q of queries) { usable = usableOnly(await searchCommons(q)); if (usable.length) break; }
   if (!usable.length && !skipFallback) {
     // At most three fallbacks per topic — a hard topic used to walk every
     // phrase on both sources and exhaust the rate budget for the topics after it.
     for (const q of shuffled(CAT_FALLBACK_QUERIES[t.cat] || ['lifestyle']).slice(0, 3)) {
-      usable = usableOnly(await searchOpenverse(q));
-      if (!usable.length) usable = usableOnly(await searchCommons(q));
+      usable = usableOnly(await searchCommons(q));
       if (usable.length) break;
     }
   }
@@ -2758,9 +2816,10 @@ async function findPosterOnce(media, { token, today, season = null, language = '
 // search, with reserved slots for matching hand-vetted pool photos — as 330px
 // thumbnails, downloaded here (Wikimedia through the shared pacing clock) and
 // sent as base64, never as URLs for the API to fetch, next to the card's Korean
-// title and desc. It rates every candidate good / ok / wrong; the best good
-// photo ships, else the best ok one (coverFromLevels), and only a card where
-// everything is wrong goes on to round 2. TMDB posters are not judged — on a
+// title and desc. It rates every candidate good / ok / weak / wrong; the best
+// good photo ships, else the best ok one (coverFromLevels). A card with neither
+// goes on to round 2, keeping its best weak photo (merely related: the title's
+// key thing is not in it) in case nothing better turns up. TMDB posters are not judged — on a
 // poster card only the CC0 `image` that older builds show is.
 // The bar (2026-11-18): every card should have a photo. From 11-15 to 11-17 a
 // yes/no "does it fit" verdict left 2–4 of 8 cards a day on the gradient (0 a
@@ -2775,46 +2834,50 @@ async function findPosterOnce(media, { token, today, season = null, language = '
 //
 // Round 2 (retryCovers, below), only for cards with no good or ok photo. The
 // judge has just seen why the candidates failed, so for those cards it also
-// writes 1–2 better English Commons queries (`retry`). Those run through the
-// same searchCommons + usableCandidates vetting (licence, provenance,
+// writes 1–2 better English queries (`retry`). Those run through the same
+// searchCommons (searchOpenverse when it finds nothing) + usableCandidates vetting (licence, provenance,
 // photoScore, blocklist) on the same pacing clock; new candidates (≥ 2 of 4
 // slots reserved for pool matches when there are any), plus up to two generic
 // pool photos for the card's category as the last resort (poolFallbacks), go
 // to ONE more batched call for just those cards. Good / ok fills the card
-// exactly like round 1 (applyCoverSlots); all wrong → gradient. Bounded:
+// exactly like round 1 (applyCoverSlots), replacing a weak photo; a weak one only
+// fills a card that has none; all wrong → round 1 stands. Bounded:
 // searches for ≤ RETRY_MAX_CARDS cards, ≤ 2 each (the second only when the
 // first found too few), ≤ JUDGE_RETRY_MAX_IMAGES thumbnails in all — about a
 // minute of Commons pacing and ~$0.02. Any error keeps round 1's result.
 const JUDGE_MAX_CANDS = 4;
 const JUDGE_POOL_SLOTS = 2; // of JUDGE_MAX_CANDS, reserved for pool matches (slotCandidates)
 const JUDGE_MAX_IMAGES = 40; // well under the API's per-request image limit
-const JUDGE_RETRY_MAX_IMAGES = 24; // round 2's new thumbnails, all cards together
+const JUDGE_RETRY_MAX_IMAGES = 36; // round 2's new thumbnails, all cards together
 const JUDGE_IMAGE_MAX_BYTES = 1.5 * 1024 * 1024; // a 330px thumb is ~20-60 KB
 const JUDGE_TYPES = new Set(['image/jpeg', 'image/png', 'image/gif', 'image/webp']);
 const JUDGE_RULES =
   `You choose cover photos for the cards of a Korean small-talk app. Each card's Korean title and description are printed over its photo. ` +
   `Every card should get a photo: only a clearly wrong photo is worse than none (the app then shows a plain colour).\n` +
-  `Rate EVERY numbered candidate of every card as good, ok or wrong:\n` +
-  `- good: shows what the title is about — the named person, group, team, brand or product (at any event, in any year), the very dish, object, place or weather.\n` +
-  `- ok: a reader would accept it as an illustration of the topic, even if generic or not this exact event. The same subject at another time or event; or the general theme: a rainy street or umbrellas for a rainy commute; students, a school or an exam hall for 수능; medicine, tea or someone resting sick for a cold or 폐렴; any protest crowd for a protest story; a Korean stew for a craving for hot food; a stock chart, trading screen or phone stock app for a stock story; a subway or bus for a commute; a gaming PC, a PC방 or an esports stage for news about a video game.\n` +
+  `First name each card's KEY THING: what a reader of the title expects to see — the named person or animal, the dish, the appliance or product type, the object, the weather or ground condition, the event. ` +
+  `Then rate EVERY numbered candidate of every card as good, ok, weak or wrong:\n` +
+  `- good: the key thing itself is plainly visible — the named person, group, team, animal or product (at any event, in any year), the very dish, object, appliance, place or weather.\n` +
+  `- ok: the key thing is there only generically, or the title has no single concrete thing (a plan, a mood, a question, a market move) and the photo shows exactly that activity or theme: a rainy street for a rain forecast; students or an exam hall for 수능; medicine or someone resting sick for a cold; any protest crowd for a protest story; a stock chart or trading screen for a stock story; a gaming PC, a PC방 or an esports stage for news about a video game; the same species for a named animal; for news about a person, the scene of that news with nobody recognisable (a trophy or award stage for an award, an empty stage for a concert, a ball on the pitch for a match).\n` +
+  `- weak: merely related, the key thing is NOT visible: a bus interior for a heatwave; a kitchen counter for a new rice cooker; an office chair for a new year's resolution; a concert hall's outside wall for a concert; the city, building, campus, park or company that is only the backdrop of the story, even when it is named in it; a product the title mentions when the title is about people. A weak photo ships only if nothing better is ever found, so do not call it ok to be kind.\n` +
   `- wrong: only when it clearly does not belong:\n` +
   `  - the wrong sense of a word: melons for 멜론 (the music app), an apple for 애플 (Apple), carrots for 당근 (the second-hand app), a delivery bike for nothing about 배민;\n` +
   `  - an unrelated subject: a different person, brand, product or event than the story's, or a random object;\n` +
+  `  - in a story about a named person: any other recognisable person — never a stand-in;\n` +
+  `  - a foreign look-alike of a Korean dish (udon for 칼국수, pho for 설렁탕, sushi for 김밥): check the file name too;\n` +
   `  - the wrong sport: American football (helmets, gridiron, college or NFL teams) for a 축구 (soccer) card;\n` +
   `  - for news about one particular game: a specific console (PlayStation, Xbox, Switch) or retro hardware — unless the story is about that console;\n` +
-  `  - a related thing standing in for the subject: a landmark, the city, a company building or factory instead of the person, character, mascot, product or service the story is about;\n` +
   `  - dated things passed off as current (a 1970s console for a new game, old event banners with a past year), black-and-white archive photos — unless the title is about the past;\n` +
   `  - sad, violent, criminal, gory or disturbing scenes, accidents, hospital emergencies, evidence or police photos;\n` +
   `  - text-heavy images (posters, documents, screenshots, charts or signs full of text), prominent watermarks or another brand's logo as the subject.\n` +
-  `A photo of a person, group, brand or product the story names is at least ok unless it is disturbing — it is the best possible cover. ` +
+  `A photo of the person, group or product the title is about is at least ok unless it is disturbing — it is the best possible cover. ` +
   `But when the card is about one specific person or character, a group photo is at most ok, and only if that person is clearly identifiable in it; otherwise wrong.\n` +
-  `Korean context is a tie-breaker, not a reason for wrong: list photos that could be in Korea first within a level, but a foreign street, crowd, campus or dish is still ok for a general theme. ` +
+  `Korean context is a tie-breaker, not a reason for wrong: list photos that could be in Korea first within a level, but a foreign street, crowd or campus is still ok for a general theme. ` +
   `Only when the card is explicitly about a Korean place, store or team (a Seoul landmark, a Korean city's festival, a sale at a Korean retailer, a Korean national team) is an obviously foreign setting wrong — foreign signage, a foreign market or kitchen, another country's team. A plain close-up of the thing itself (a box of strawberries, a bowl of stew) stays ok.\n` +
   `The file name under a photo hints at its source; it is not proof of what the photo shows.\n`;
 // Round 1 only: what to search for next. Examples deliberately NOT a day's
 // misses, so a dry run on a similar deck measures the rule rather than echoing it.
 const JUDGE_RETRY_RULE =
-  `For a card where NO photo is good or ok, also write retry: 1–2 Wikimedia Commons search queries that WOULD find a good or ok photo — plain English, 1–4 words each, the concrete subject first. ` +
+  `For a card where NO photo is good or ok (weak is not enough) also write retry: 1–2 Wikimedia Commons search queries that WOULD find a good or ok photo — plain English, 1–4 words each, the key thing first. ` +
   `Name the specific thing: a Korean food or object by its romanised Korean name ("tteokbokki", "hotteok stall", "ondol floor"), a place by its name ("han river ferry", "busan haeundae beach"), or the general theme ("students exam hall", "street protest crowd"). ` +
   `Commons matches every word against file names, so a few words beat a long phrase; no people's names. retry is [] when any photo is good or ok.\n`;
 const judgeSchema = {
@@ -2830,10 +2893,11 @@ const judgeSchema = {
           card: { type: 'string' },
           good: { type: 'array', items: { type: 'integer' } },
           ok: { type: 'array', items: { type: 'integer' } },
+          weak: { type: 'array', items: { type: 'integer' } },
           why: { type: 'string' },
           retry: { type: 'array', items: { type: 'string' } },
         },
-        required: ['card', 'good', 'ok', 'why', 'retry'],
+        required: ['card', 'good', 'ok', 'weak', 'why', 'retry'],
       },
     },
   },
@@ -2986,8 +3050,8 @@ function judgeContent(cards, { rules, intro = '', answer }) {
   return content;
 }
 const JUDGE_ANSWER = (prefix, retry) =>
-  `\nAnswer with one entry for EVERY card: card = its id ("${prefix}1"…), good = the numbers of the photos rated good, best first; ok = the numbers rated ok, best first; ` +
-  `every photo in neither list counts as wrong (both [] when all are wrong); why = at most 12 English words on what decided it; ` +
+  `\nAnswer with one entry for EVERY card: card = its id ("${prefix}1"…), good = the numbers of the photos rated good, best first (the first one ships, so do not just list them in number order: the clearest view of the key thing, and between equals the one that could be in Korea); ok = the numbers rated ok, weak = the numbers rated weak, each best first; ` +
+  `every photo in no list counts as wrong (all [] when all are wrong); why = at most 12 English words on what decided it; ` +
   (retry ? `retry = [] or 1–2 search queries as described above.` : `retry = [] (there is no third search).`);
 
 // One judge call → { ok, byId (card id → verdict), cost } | { ok: false, why, cost }. Never throws.
@@ -3055,9 +3119,13 @@ async function judgeCovers(plans) {
       continue;
     }
     const { shown, missed } = await downloadShown(p.t.id, cands, budget);
+    // A file that is gone (Openverse still lists deleted ones) is not a cover.
+    const gone = (c) => missed.some((m) => m.c.url === c.url && /HTTP (404|410)/.test(m.why));
+    if (gone({ url: p.t.image })) delete p.t.image;
+    if (gone({ url: p.t.imageAttributed })) { delete p.t.imageAttributed; delete p.t.imageCredit; }
     // A pick the judge never saw can't be rated — but the candidates it does
     // see still decide (coverWithUnseen). Nothing seen at all → keep the picks.
-    const unseen = picks.filter((c) => !shown.some((s) => s.url === c.url));
+    const unseen = picks.filter((c) => !shown.some((s) => s.url === c.url) && !gone(c));
     const unseenWhy = unseen.map((c) => `${judgeLabel(c)}: ${missed.find((m) => m.c === c)?.why || 'not a candidate'}`).join('; ');
     if (!shown.length && unseen.length) {
       p.judge = { status: 'unjudged', why: `no candidate downloaded (${unseenWhy}) — pick kept` };
@@ -3114,11 +3182,12 @@ async function retryCovers(r1) {
     return {
       c, poster: c.poster, verdict: c.verdict, retry: c.retry,
       hasCover: !!(c.p.t.imageAttributed || c.p.t.image),
+      weak: c.p.judge?.level === 'weak',
       poolCount: c.verdict && !c.poster ? poolFor(c, ex).length : 0,
       fallbackCount: c.verdict && !c.poster ? fallbacksFor(c, ex).length : 0,
     };
   }));
-  if (!targets.length) return { ok: true, cards: [], why: 'no card without a good or ok photo' };
+  if (!targets.length) return { ok: true, cards: [], why: 'every card has a good or ok photo' };
 
   const claimed = new Set(taken);
   const cards = [];
@@ -3130,10 +3199,15 @@ async function retryCovers(r1) {
     const searched = [];
     if (e.search) {
       for (const q of c.retry || []) {
-        const list = usableCandidates(await searchCommons(q), coverBlocked)
+        const usable = (l) => usableCandidates(l, coverBlocked)
           .filter((x) => !exclude.has(coverFileKey(x.url)) && !offTopicFor(c.p.t, x));
+        let list = usable(await searchCommons(q));
+        // Commons search is often down for a whole run ("cirrussearch-too-busy",
+        // 2026-12); Openverse indexes many of the same files.
+        const via = list.length ? '' : ' (openverse)';
+        if (!list.length) list = usable(await searchOpenverse(q));
         lists.push(list);
-        searched.push(`"${q}" ${list.length}`);
+        searched.push(`"${q}" ${list.length}${via}`);
         if (list.length >= JUDGE_MAX_CANDS) break; // enough to fill the card: save a Commons call
       }
     }
@@ -3174,7 +3248,7 @@ async function retryCovers(r1) {
     const merged = mergeRetryCover(coverSlotsOf(t), pick);
     if (merged.changed) applyCoverSlots(t, merged);
     const top = rankByLevel(c.shown, v)[0];
-    j.status = merged.changed ? `filled (${pick.level}${top?.c.fallback ? ', category fallback' : top?.c.pool ? ', pool' : ''})` : 'all wrong — gradient';
+    j.status = merged.changed ? `filled (${pick.level}${top?.c.fallback ? ', category fallback' : top?.c.pool ? ', pool' : ''})` : (coverSlotsOf(t).image || coverSlotsOf(t).attributed) ? 'nothing better — round 1 stays' : 'all wrong — gradient';
     j.levels = photoLevels(c.shown.length, v);
     j.level = pick.level;
     j.why = String(v.why || '').replace(/\s+/g, ' ').slice(0, 120);
@@ -3222,9 +3296,10 @@ async function retryCovers(r1) {
   }
   const bare = data.topics.filter((t) => !t.image && !t.imageAttributed).length;
   const unjudged = judgePlans.filter((p) => !p.judge?.levels).length;
+  const weak = judgePlans.filter((p) => (p.judge2?.status?.startsWith('filled') ? p.judge2.level : p.judge?.level) === 'weak').length;
   const unseenKept = judgePlans.filter((p) => p.judge?.keptUnseen).length;
   console.log(
-    `covers: ${data.topics.length - bare} of ${data.topics.length} card(s) with a photo, ${bare} on the gradient; ` +
+    `covers: ${data.topics.length - bare} of ${data.topics.length} card(s) with a photo, ${bare} on the gradient, ${weak} on a weak one; ` +
     `${unjudged} card(s) not judged, ${unseenKept} kept an unseen pick; thumbnails rate-limited ${thumbPace.limited}× (backoff ${Math.round(thumbPace.waited / 1000)} s)`,
   );
 }
