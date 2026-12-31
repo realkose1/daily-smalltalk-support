@@ -3119,9 +3119,13 @@ async function judgeCovers(plans) {
       continue;
     }
     const { shown, missed } = await downloadShown(p.t.id, cands, budget);
+    // A file that is gone (Openverse still lists deleted ones) is not a cover.
+    const gone = (c) => missed.some((m) => m.c.url === c.url && /HTTP (404|410)/.test(m.why));
+    if (gone({ url: p.t.image })) delete p.t.image;
+    if (gone({ url: p.t.imageAttributed })) { delete p.t.imageAttributed; delete p.t.imageCredit; }
     // A pick the judge never saw can't be rated — but the candidates it does
     // see still decide (coverWithUnseen). Nothing seen at all → keep the picks.
-    const unseen = picks.filter((c) => !shown.some((s) => s.url === c.url));
+    const unseen = picks.filter((c) => !shown.some((s) => s.url === c.url) && !gone(c));
     const unseenWhy = unseen.map((c) => `${judgeLabel(c)}: ${missed.find((m) => m.c === c)?.why || 'not a candidate'}`).join('; ');
     if (!shown.length && unseen.length) {
       p.judge = { status: 'unjudged', why: `no candidate downloaded (${unseenWhy}) — pick kept` };

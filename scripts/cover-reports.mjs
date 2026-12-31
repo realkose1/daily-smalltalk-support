@@ -338,6 +338,9 @@ const SENSITIVE_PROVENANCE = [
   [/\bexecution(s)?\b|\bexecuted\b|death row|gallows|electric chair/i, 'execution'],
   [/\bprisons?\b|\bprisoners?\b|\bjails?\b|penitentiary|\binmates?\b|incarcerat|detention (center|centre|camp)|\bgulag/i, 'prison'],
   [/\bdisasters?\b|aftermath|wreckage|\brubble\b|earthquake|tsunami|(hurricane|typhoon|storm|tornado|flood|fire) damage|burned[- ]out|\barson\b|(traffic|car|road|train|plane|air) (accident|crash)|\bcar crash|crash site|refugee camp/i, 'disaster'],
+  // "award trophy" on Openverse brings up the adult industry's (2027-01-01).
+  [/\b(AVN|XBIZ|XRCO)\b/, 'adult'],
+  [/\bporn|\berotic|\bnud(e|es|ity|ist)\b|\bnaked\b|\btopless\b|adult (film|video|entertainment|industry)|\bfetish\b/i, 'adult'],
   [/world war|\bwar ?zone\b|battlefield|firearms?\b|handguns?\b|assault rifle/i, 'war / weapons'],
   [/sexual (harassment|assault|misconduct|abuse)|\bharass(ment|ed|ing)?\b|\bscandals?\b|public apology/i, 'scandal'],
   // Korean file names, descriptions and categories. Wikidata's P18 for 김윤석

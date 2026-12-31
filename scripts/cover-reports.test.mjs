@@ -565,6 +565,12 @@ test('provenance: 재판매 (resale) boilerplate is not a trial', () => {
   assert.ok(sensitiveProvenance('첫 재판에 출석하는 모습'));
 });
 
+test('provenance: adult-industry awards never illustrate an award story', () => {
+  assert.ok(sensitiveProvenance('AVN Award Trophy 2015'));
+  assert.ok(sensitiveProvenance('Trophy', 'adult film awards show'));
+  assert.equal(sensitiveProvenance('Award trophy on a stage', 'film awards'), null);
+});
+
 test('replayCards: archived cards without their covers, capped, bad parts skipped', () => {
   const dir = mkdtempSync(join(tmpdir(), 'replay-'));
   writeFileSync(join(dir, '2026-12-28.json'), JSON.stringify({ topics: [{ id: 'a', title: 'A', image: 'x' }, { id: 'b', title: 'B', imageAttributed: 'y', imageCredit: {} }] }));
