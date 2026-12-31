@@ -1277,7 +1277,7 @@ const topic = {
     // minItems/maxItems here (a 3/3 constraint 400'd the whole run on
     // 2026-07-12). "Exactly 3" lives in the description + slice(0,3) below.
     // The one place the image-query rules live (the prompt only points here).
-    imageQueries: { type: 'array', items: { type: 'string' }, description: 'EXACTLY 3 DIFFERENT concrete, photographable scenes for this topic\'s cover photo search, each 2-5 generic English words — a real object, food, weather phenomenon, or visible action/place a stock photographer could literally shoot. The KEY THING of the title — the noun a reader expects to see — must be visible in every one: a card about slippery stairs needs stairs that look slippery, not a building; a card about one appliance needs that appliance, not a room or a control panel. Vary the scene, not the key thing. For a plan, wish or look back at the year, shoot the act itself ("writing checklist notebook", "december calendar page", "friends toast dinner"), never a bare computer or keyboard (e.g. for sleeping in: "cat sleeping blanket", "unmade bed pillows", "alarm clock nightstand"). Never an abstract mood, time-of-day, or feeling. Good: "chicken soup bowl", "rainy street umbrella", "person relaxing sofa blanket". Bad (too abstract, will fail): "weekend afternoon", "cozy feeling". No Korean, no brand/proper nouns; Korean dishes and places in generic English (삼계탕 → "korean chicken soup bowl", 냉면 → "korean cold noodles bowl"), and for a dish make one of the 3 its romanised name alone ("samgyetang", "naengmyeon") — photos are filed under it, and a foreign look-alike dish is wrong. A brand or service whose name is also an ordinary word is never translated literally — 멜론 is a music app, not the fruit ("phone earphones music app"); likewise 애플, 당근, 배민, 쿠팡: shoot someone using the service. A domestic topic (Korean weather, 수능, 국내 여행, Korean food, local news) puts "korea", "seoul" or "korean" — the only proper nouns allowed — in at least 2 of the 3 ("snowy street seoul", "korean students exam hall"). For a news card, shoot the generic thing the story is about — a product launch → the product type itself ("smart glasses wearing", "red electric sports car road"), never the company, its logo or headquarters; a drama → "tv remote sofa living room"; a game → "gaming pc keyboard", "pc bang gaming room korea", never a console (PlayStation, Xbox, Switch) unless the story is about that console, never a retro console; sports → modern generic action ("baseball batter swing", "baseball stadium night crowd"), never a named event, a year or an old match; 축구 is always "soccer", never "football" (that finds American football): "soccer ball pitch", "soccer stadium crowd"; a sale at a Korean store or a product price → the product itself close up ("strawberries plastic container", "korean strawberries box"), never a market stall or a foreign shop; a home meal → "korean home dinner table", never a foreign kitchen; news about one person, idol, character or mascot → the scene of that news without other recognisable people (an award → "award trophy", "award ceremony stage"; a concert → "concert stage lights"; a match → the ball and pitch) or something they are actually shown with (the costume, a mascot plush); news about a named animal → its species ("giant panda bamboo"); a play or musical → "theater stage performance", "theater curtain seats", never the outside of a theatre; never the city, a landmark, a company building or a factory standing in for them; a company service or technology → the thing in use ("car autopilot steering wheel"), never its factory; a music record → "headphones listening music"; avoid showrooms, shops, expos and signage — they usually show another company logo; never a celebrity, athlete or any real person. Fill these on news cards with subjects too — they are the fallback when no photo of the subject is found.' },
+    imageQueries: { type: 'array', items: { type: 'string' }, description: 'EXACTLY 3 DIFFERENT concrete, photographable scenes for this topic\'s cover photo search, each 1-4 generic English words — a real object, food, weather phenomenon, or visible action/place a stock photographer could literally shoot. The KEY THING of the title — the noun a reader expects to see — must be visible in every one: a card about slippery stairs needs stairs that look slippery, not a building; a card about one appliance needs that appliance, not a room or a control panel. The search matches EVERY word against file names, so the first of the 3 is the bare key thing in 1-2 words ("washer dryer", "tteokguk", "giant panda", "theatre stage", "award trophy") and the others add one detail, never two. Vary the scene, not the key thing (e.g. for sleeping in: "cat sleeping blanket", "unmade bed pillows", "alarm clock nightstand"). For a plan, wish or look back at the year, shoot the act itself ("writing checklist notebook", "december calendar page", "friends toast dinner"), never a bare computer or keyboard. Never an abstract mood, time-of-day, or feeling. Good: "chicken soup bowl", "rainy street umbrella", "person relaxing sofa blanket". Bad (too abstract, will fail): "weekend afternoon", "cozy feeling". No Korean, no brand/proper nouns; Korean dishes and places in generic English (삼계탕 → "korean chicken soup bowl", 냉면 → "korean cold noodles bowl"), and for a dish make one of the 3 its romanised name alone ("samgyetang", "naengmyeon") — photos are filed under it, and a foreign look-alike dish is wrong. A brand or service whose name is also an ordinary word is never translated literally — 멜론 is a music app, not the fruit ("phone earphones music app"); likewise 애플, 당근, 배민, 쿠팡: shoot someone using the service. A domestic topic (Korean weather, 수능, 국내 여행, Korean food, local news) puts "korea", "seoul" or "korean" — the only proper nouns allowed — in at least 2 of the 3 ("snowy street seoul", "korean students exam hall"). For a news card, shoot the generic thing the story is about — a product launch → the product type itself ("smart glasses wearing", "red electric sports car road"), never the company, its logo or headquarters; a drama → "tv remote sofa living room"; a game → "gaming pc keyboard", "pc bang gaming room korea", never a console (PlayStation, Xbox, Switch) unless the story is about that console, never a retro console; sports → modern generic action ("baseball batter swing", "baseball stadium night crowd"), never a named event, a year or an old match; 축구 is always "soccer", never "football" (that finds American football): "soccer ball pitch", "soccer stadium crowd"; a sale at a Korean store or a product price → the product itself close up ("strawberries plastic container", "korean strawberries box"), never a market stall or a foreign shop; a home meal → "korean home dinner table", never a foreign kitchen; news about one person, idol, character or mascot → the scene of that news without other recognisable people (an award → "award trophy", "award ceremony stage"; a concert → "concert stage lights"; a match → the ball and pitch) or something they are actually shown with (the costume, a mascot plush); news about a named animal → its species ("giant panda bamboo"); a play or musical → "theater stage performance", "theater curtain seats", never the outside of a theatre; never the city, a landmark, a company building or a factory standing in for them; a company service or technology → the thing in use ("car autopilot steering wheel"), never its factory; a music record → "headphones listening music"; avoid showrooms, shops, expos and signage — they usually show another company logo; never a celebrity, athlete or any real person. Fill these on news cards with subjects too — they are the fallback when no photo of the subject is found.' },
   },
   required: ['id', 'cat', 'subtopic', 'label', 'color', 'title', 'desc', 'reason', 'special', 'news', 'src', 'media', 'subjects', 'questions', 'tips', 'imageQueries'],
 };
@@ -1788,12 +1788,21 @@ function creditName(raw) {
 // `free` = attribution-free (CC0 / public domain) → safe for every app version.
 // Anything else carries `credit` and may only be shown by app builds that
 // render a credit line (see `imageAttributed` below).
+// Without an API key Openverse allows 10 searches a day per address and 20
+// results a page (its response headers, 2027-01-01). page_size=30 answered 401
+// to EVERY search, silently, for an unknown time before that: the covers came
+// from Commons alone. After a refusal the rest of the run skips it.
+let openverseOff = false;
 async function searchOpenverse(query) {
+  if (openverseOff) return [];
   try {
-    // Pull a wider page (30) so pickVaried has more distinct candidates.
-    const url = `https://api.openverse.org/v1/images/?q=${encodeURIComponent(query)}&license=cc0,pdm,by,by-sa&page_size=30`;
+    const url = `https://api.openverse.org/v1/images/?q=${encodeURIComponent(query)}&license=cc0,pdm,by,by-sa&page_size=20`;
     const r = await fetch(url, { signal: AbortSignal.timeout(8000) });
-    if (!r.ok) { console.log(`openverse HTTP ${r.status} for "${query}"`); return []; }
+    if (!r.ok) {
+      console.log(`openverse HTTP ${r.status} for "${query}"${r.status === 429 || r.status === 401 ? ' — skipped for the rest of the run' : ''}`);
+      openverseOff ||= r.status === 429 || r.status === 401;
+      return [];
+    }
     const j = await r.json();
     const results = (j.results || []).filter((it) => (it.width ?? 0) >= 600 && (it.height ?? 0) >= 400 && it.url);
     const score = relevanceScorer(query);
@@ -2398,8 +2407,8 @@ for (const t of data.topics) {
   const soccer = isSoccerCard(t);
   const queries = (Array.isArray(t.imageQueries) ? t.imageQueries : []).filter(Boolean).slice(0, 3)
     .map((q) => (soccer ? soccerQuery(q) : q));
-  // Cascade: the model's own queries on Openverse, then on Commons, then the
-  // shuffled category fallback on both. Stop at the first query that yields
+  // Cascade: the model's first query on Openverse, then all three on Commons,
+  // then the shuffled category fallback on Commons. Stop at the first query that yields
   // candidates. Gradient only if the whole cascade misses.
   // Judge usability INSIDE the cascade. It used to break on the raw candidate
   // count and only drop artwork/museum scans afterwards, so a query that came
@@ -2415,14 +2424,14 @@ for (const t of data.topics) {
     return !why;
   });
   let usable = [];
-  for (const q of queries) { usable = usableOnly(await searchOpenverse(q)); if (usable.length) break; }
+  // One Openverse search per card: 10 a day is all there is (searchOpenverse).
+  for (const q of queries.slice(0, 1)) usable = usableOnly(await searchOpenverse(q));
   if (!usable.length) for (const q of queries) { usable = usableOnly(await searchCommons(q)); if (usable.length) break; }
   if (!usable.length && !skipFallback) {
     // At most three fallbacks per topic — a hard topic used to walk every
     // phrase on both sources and exhaust the rate budget for the topics after it.
     for (const q of shuffled(CAT_FALLBACK_QUERIES[t.cat] || ['lifestyle']).slice(0, 3)) {
-      usable = usableOnly(await searchOpenverse(q));
-      if (!usable.length) usable = usableOnly(await searchCommons(q));
+      usable = usableOnly(await searchCommons(q));
       if (usable.length) break;
     }
   }
@@ -2849,7 +2858,7 @@ const JUDGE_RULES =
   `Then rate EVERY numbered candidate of every card as good, ok, weak or wrong:\n` +
   `- good: the key thing itself is plainly visible — the named person, group, team, animal or product (at any event, in any year), the very dish, object, appliance, place or weather.\n` +
   `- ok: the key thing is there only generically, or the title has no single concrete thing (a plan, a mood, a question, a market move) and the photo shows exactly that activity or theme: a rainy street for a rain forecast; students or an exam hall for 수능; medicine or someone resting sick for a cold; any protest crowd for a protest story; a stock chart or trading screen for a stock story; a gaming PC, a PC방 or an esports stage for news about a video game; the same species for a named animal; for news about a person, the scene of that news with nobody recognisable (a trophy or award stage for an award, an empty stage for a concert, a ball on the pitch for a match).\n` +
-  `- weak: merely related, the key thing is NOT visible: a bus interior for a heatwave; a kitchen counter for a new rice cooker; an office chair for a new year's resolution; a concert hall's outside wall for a concert; the city, building, campus, park or company that is only the backdrop of the story, even when it is named in it; a product the title mentions when the title is about people. A weak photo ships only if nothing better is ever found, so do not call it ok to be kind.\n`
+  `- weak: merely related, the key thing is NOT visible: a bus interior for a heatwave; a kitchen counter for a new rice cooker; an office chair for a new year's resolution; a concert hall's outside wall for a concert; the city, building, campus, park or company that is only the backdrop of the story, even when it is named in it; a product the title mentions when the title is about people. A weak photo ships only if nothing better is ever found, so do not call it ok to be kind.\n` +
   `- wrong: only when it clearly does not belong:\n` +
   `  - the wrong sense of a word: melons for 멜론 (the music app), an apple for 애플 (Apple), carrots for 당근 (the second-hand app), a delivery bike for nothing about 배민;\n` +
   `  - an unrelated subject: a different person, brand, product or event than the story's, or a random object;\n` +
