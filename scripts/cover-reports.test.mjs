@@ -584,6 +584,6 @@ test('replayCards: archived cards without their covers, capped, bad parts skippe
 
 test('cover pool file: every entry is well-formed', () => {
   const pool = loadCoverPool();
-  assert.ok(pool.ok && pool.photos.length >= 48, pool.why);
+  assert.ok(pool.ok && pool.photos.length >= 83, pool.why);
   assert.equal(pool.dropped, 0);
 });
