@@ -1,321 +1,322 @@
 {
-  "date": "2026-12-31",
-  "dateLabel": "12월 31일 목요일",
-  "generatedAt": "2026-12-30T19:50:13.777Z",
+  "date": "2027-01-01",
+  "dateLabel": "1월 1일 금요일",
+  "generatedAt": "2026-12-31T19:50:09.756Z",
   "topics": [
     {
-      "id": "yearend-midnight",
+      "id": "newyear-tteokguk",
       "cat": "시즌",
-      "subtopic": "연말연시",
-      "label": "자정",
-      "color": "#1F2A5C",
-      "title": "올해 마지막 밤, 자정엔 뭘 하고 계실 것 같아요?",
-      "desc": "자정이 지나면 2027년이고, 첫날은 공휴일이에요.",
-      "reason": "오늘은 2026년의 마지막 날, 12월 31일이에요.",
+      "subtopic": "명절",
+      "label": "떡국",
+      "color": "#8C2F1B",
+      "title": "새해 첫 떡국, 댁에선 뭘 넣어 드세요?",
+      "desc": "만두, 소고기, 굴처럼 집집마다 넣는 게 달라요.",
+      "reason": "새해 첫날 공휴일이라 떡국이 상에 오르는 날이에요.",
       "special": true,
       "questions": [
-        "자정에 카운트다운 챙겨서 하는 편이세요?",
-        "기억에 남는 12월 31일 밤이 있으세요?",
-        "새해가 되면 제일 먼저 하는 일이 뭐예요?"
+        "떡국에 만두는 넣는 편이세요, 따로 드시는 편이세요?",
+        "어릴 때 새해 아침 밥상에서 기억나는 음식은 뭐예요?",
+        "직접 끓인다면 국물은 뭘로 내세요?"
       ],
       "tips": {
         "work": {
-          "opener": "드디어 올해 마지막 날이네요. 오늘 밤엔 어떻게 보내세요?",
-          "follow": "타종 행사는 화면으로 보시는 편이에요, 직접 가 보신 적 있어요?",
-          "caution": "약속이 없다는 답에 이유를 캐묻지 않아요."
+          "opener": "새해 복 많이 받으세요. 떡국은 어떻게 드셨어요?",
+          "follow": "저는 고명 얘기가 궁금하더라고요. 댁만의 재료가 있으세요?",
+          "caution": "떡국 먹었으니 몇 살이라는 나이 얘기는 피해요."
         },
         "friend": {
-          "opener": "오늘 자정에 뭐 하고 있을 것 같아?",
-          "follow": "제일 웃겼던 새해 카운트다운 기억 있어?",
-          "caution": "혼자 보낸다는 친구를 놀리지 않아요."
+          "opener": "새해 복! 너네 집 떡국엔 만두 들어가?",
+          "follow": "국물은 뭘로 내? 소고기야, 멸치야?",
+          "caution": "혼자 보낸 친구에게 왜 집에 안 갔냐고 묻지 않아요."
         },
         "date": {
-          "opener": "올해 마지막 밤은 어떻게 보내는 걸 좋아하세요?",
-          "follow": "북적이는 카운트다운이랑 조용한 집 중엔 어느 쪽이세요?",
-          "caution": "누구와 보내는지 집요하게 묻지 않아요."
+          "opener": "새해에 떡국 말고 꼭 챙겨 드시는 음식 있으세요?",
+          "follow": "만두를 좋아하시면 빚어 본 적도 있는지 여쭤볼게요.",
+          "caution": "결혼이나 가족 계획 질문으로 넘어가지 않아요."
         }
       },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg/1280px-Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "imageCredit": {
-        "author": "Basile Morin",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don,_Laos.jpg"
-      }
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Tteokguk.jpg"
     },
     {
-      "id": "mbc-awards-kimyeonkoung",
+      "id": "namgoongmin-kbs-award",
       "cat": "문화",
-      "subtopic": "예능",
-      "label": "대상",
-      "color": "#5B2A86",
-      "title": "김연경이 MBC 방송연예대상에서 대상을 받았대요",
-      "desc": "유재석은 무대에서 시청률 고민을 솔직하게 꺼냈대요.",
-      "reason": "올 한 해 예능을 결산하는 연말 시상식 철이에요.",
+      "subtopic": "드라마",
+      "label": "연기대상",
+      "color": "#4B1D5E",
+      "title": "남궁민이 지상파 3사 연기대상을 다 받았대요",
+      "desc": "KBS 대상은 장혁도 16년 만에 함께 받았대요.",
+      "reason": "사흘 연휴가 시작돼 수상작을 몰아 볼 시간이 있어요.",
       "questions": [
-        "올해 제일 재미있게 본 예능은 뭐예요?",
-        "연말 시상식은 챙겨 보시는 편이에요?",
-        "예능에서 다시 보고 싶은 운동선수 있으세요?"
+        "남궁민 배우 작품 중에 제일 재밌게 본 건 뭐예요?",
+        "장혁 하면 어떤 작품이나 장면이 먼저 떠오르세요?",
+        "연휴에 다시 정주행하고 싶은 드라마 있으세요?"
       ],
       "tips": {
         "work": {
-          "opener": "MBC 연예대상 대상이 김연경이래요. 보셨어요?",
-          "follow": "허경환 씨가 눈물 흘린 장면도 있었대요.",
-          "caution": "누가 받았어야 했는지 품평으로 흐르지 않게 해요."
+          "opener": "남궁민이 KBS 연기대상을 받아서 지상파 3사 대상을 다 채웠대요.",
+          "follow": "장혁도 16년 만에 대상을 함께 받았다더라고요.",
+          "caution": "누가 더 받을 만했는지 따지는 품평은 피해요."
         },
         "friend": {
-          "opener": "김연경이 MBC 연예대상 대상 받았대!",
-          "follow": "유재석은 시청률이 안 나와 울고 싶기도 했대.",
-          "caution": "출연자 사생활 얘기는 꺼내지 않아요."
+          "opener": "남궁민 지상파 3사 대상 다 받은 거 알아?",
+          "follow": "장혁도 같이 받았대. 16년 만이라던데.",
+          "caution": "배우 사생활 얘기로 넘어가지 않아요."
         },
         "date": {
-          "opener": "김연경 선수가 연예대상 대상을 받았대요. 예능 자주 보세요?",
-          "follow": "웃고 싶을 때 다시 틀어 보는 예능 있으세요?",
-          "caution": "상대가 좋아하는 프로를 깎아내리지 않아요."
+          "opener": "남궁민이 3사 대상을 다 받았대요. 좋아하는 작품 있으세요?",
+          "follow": "드라마는 몰아서 보는 편인지, 매주 챙겨 보는 편인지 여쭤볼게요.",
+          "caution": "상대가 안 본 작품의 결말은 말하지 않아요."
         }
       },
       "source": {
-        "title": "\"시청률 너무 안 나와 눈물 흘리고 싶기도\"…유재석, MBC 연예대상 무대서 꺼낸 솔직한 속내",
-        "outlet": "MHN스포츠",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ib2ozSGZwSnpTM0VPd3BKQjB3MFBiVlp5MVF1d3FXSWJtTEJLbnpNZE5pWUpueThwN1FENFdwcTB2ZlNKQmFvSklBLW1KMjhfRGM4RHpma19NT0dQcHM5ajBxdw?oc=5"
+        "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+        "outlet": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5"
       },
-      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Namkoong_Min_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "imageCredit": {
-        "author": "TV10",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Yeon-koung_in_December_2025.png"
+        "author": "Marie Claire Korea",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namkoong_Min_2025.png"
       }
     },
     {
-      "id": "lastday-snow",
+      "id": "cold-warmup",
       "cat": "날씨",
-      "subtopic": "눈",
-      "label": "눈비",
-      "color": "#2B4C6F",
-      "title": "올해 마지막 날, 전국에 눈비 소식이 있대요",
-      "desc": "밤부터는 강한 바람과 한파가 온다고 해요.",
-      "reason": "서울은 오늘 최고 1°, 최저 -8°예요.",
+      "subtopic": "추위",
+      "label": "영하",
+      "color": "#1D4E89",
+      "title": "꽁꽁 언 몸, 여러분은 뭘로 녹이세요?",
+      "desc": "서울은 낮 최고기온도 영하 6도에 머문대요.",
+      "reason": "오늘 서울 아침 기온이 영하 13도까지 떨어졌어요.",
       "questions": [
-        "눈 오는 날 저녁 약속은 반가운 편이세요?",
-        "올겨울 눈 중에 기억나는 장면이 있어요?",
-        "강풍 부는 밤에 집에서 뭐 하는 걸 좋아하세요?"
+        "추운 데 있다 들어오면 제일 먼저 뭐 하세요?",
+        "겨울마다 꺼내는 방한템은 뭐예요?",
+        "살면서 제일 추웠던 곳은 어디였어요?"
       ],
       "tips": {
         "work": {
-          "opener": "오늘 눈비 오고 밤부터 바람도 세진대요.",
-          "follow": "퇴근길은 뭐 타고 가세요? 평소보다 서두르셔야겠어요.",
-          "caution": "먼 귀갓길을 두고 겁주는 말은 하지 않아요."
+          "opener": "오늘은 낮에도 영하 6도래요. 저는 밖에 나가기가 겁나더라고요.",
+          "follow": "추위 막는 데 효과 본 물건 있으세요?",
+          "caution": "옷차림을 지적하듯 말하지 않아요."
         },
         "friend": {
-          "opener": "올해 마지막 날에 눈비 온대. 밖에 나갈 거야?",
-          "follow": "밤부터 강풍이라던데 약속 장소 실내로 잡았어?",
-          "caution": "약속 취소를 부추기지 않아요."
+          "opener": "오늘 진짜 춥다. 너 몸 뭘로 녹여?",
+          "follow": "전기장판파야, 뜨거운 샤워파야?",
+          "caution": "추위 타는 걸 유난이라고 놀리지 않아요."
         },
         "date": {
-          "opener": "올해 마지막 날에 눈 소식이 있네요. 눈 좋아하세요?",
-          "follow": "눈 오는 날 걷기랑 창밖 구경 중엔 어느 쪽이세요?",
-          "caution": "추운데 오래 걷자고 조르지 않아요."
+          "opener": "추운 날 들어가면 마음에 드는 따뜻한 장소 있으세요?",
+          "follow": "카페라면 어떤 음료를 고르시는지 이어서 물어볼게요.",
+          "caution": "춥다는 불평만 길게 이어 가지 않아요."
         }
       },
-      "source": {
-        "title": "날씨｜올해 마지막 날 전국 눈비…밤부터 강풍·한파",
-        "outlet": "OBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ReGpLYkIyc3RkcmJ5YlB3Q1JIZ19scktrTFlHODFyN2Ntb2UtWTJnY2dKZldGYmpaMC1UUkJpMkpDZTZabDRwdkF6LVB4Y0hnaEJrV2tXYlZTYk1HdzNGVkRLQnhZQTFkUlE?oc=5"
-      },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Snowy_Sainte-Famille_Street_in_Quebec_City.jpg/1280px-Snowy_Sainte-Famille_Street_in_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "id": "revisit-trip",
-      "cat": "여행",
-      "subtopic": "국내여행",
-      "label": "또 갈 곳",
-      "color": "#9A4D1C",
-      "title": "올해 다녀온 곳 중에 또 가고 싶은 데는 어디예요?",
-      "desc": "올해 여행 사진첩은 오늘 찍는 장면이 마지막 장이에요.",
-      "reason": "영하의 한겨울이라 따뜻한 날의 여행이 비교돼요.",
-      "questions": [
-        "올해 간 곳 중 풍경이 제일 좋았던 데는 어디예요?",
-        "다시 가면 꼭 또 먹고 싶은 음식이 있어요?",
-        "새해에 처음 가 보고 싶은 동네는 어디예요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "올해 다녀온 곳 중에 추천할 만한 데 있으세요?",
-          "follow": "거기는 어느 계절에 가는 게 좋았어요?",
-          "caution": "휴가를 며칠 썼는지 따지듯 묻지 않아요."
-        },
-        "friend": {
-          "opener": "올해 간 데 중에 또 가고 싶은 곳 어디야?",
-          "follow": "그때 찍은 사진 있으면 보여 줘!",
-          "caution": "내 여행 자랑으로 말을 가로채지 않아요."
-        },
-        "date": {
-          "opener": "올해 다녀온 곳 중에 기억에 남는 데가 있으세요?",
-          "follow": "여행 가면 많이 걷는 편이세요, 한곳에서 쉬는 편이세요?",
-          "caution": "누구와 갔는지는 캐묻지 않아요."
-        }
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Dead_Sea_beach_00.JPG/1280px-Dead_Sea_beach_00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://live.staticflickr.com/5207/5290251993_b9cd76aa0d_b.jpg",
       "imageCredit": {
-        "author": "لا روسا",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dead_Sea_beach_00.JPG"
+        "author": "BrentOzar",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/56756426@N00/5290251993"
       }
     },
     {
-      "id": "robot-girlgroup",
+      "id": "tesla-cybercab-review",
       "cat": "쇼핑",
       "subtopic": "신제품·테크",
-      "label": "로봇돌",
-      "color": "#0F5E63",
-      "title": "휴머노이드 로봇 걸그룹이 CES에서 데뷔한대요",
-      "desc": "로봇 걸그룹의 데뷔는 세계 최초라고 해요.",
-      "reason": "새해 CES를 앞두고 공개할 기술들이 먼저 알려지고 있어요.",
+      "label": "사이버캡",
+      "color": "#1F3A4D",
+      "title": "테슬라 사이버캡 구매 후기가 나왔대요",
+      "desc": "고속도로는 못 타고, 추우면 멈춘다는 내용이래요.",
+      "reason": "영하 10도 아래인 오늘이라 추위 얘기가 남 일 같지 않아요.",
       "questions": [
-        "로봇 걸그룹 무대가 열리면 보실 것 같아요?",
-        "집에 로봇이 생기면 뭘 제일 시키고 싶으세요?",
-        "새해에 나오면 좋겠는 기기가 있으세요?"
+        "운전 안 해도 되는 차가 생기면 이동 시간에 뭐 하고 싶으세요?",
+        "추운 날 차 때문에 고생한 적 있으세요?",
+        "자율주행차를 탄다면 제일 먼저 어디까지 가 보실래요?"
       ],
       "tips": {
         "work": {
-          "opener": "CES에서 로봇 걸그룹이 데뷔한대요. 신기하더라고요.",
-          "follow": "세계 최초라던데, 무대 영상 나오면 보실 것 같아요?",
-          "caution": "일자리 걱정 같은 무거운 논쟁으로 끌고 가지 않아요."
+          "opener": "테슬라 사이버캡 구매 후기가 나왔다던데, 고속도로는 못 탄대요.",
+          "follow": "추우면 멈춘다는 얘기도 있더라고요. 오늘 같은 날이면 좀 곤란하겠어요.",
+          "caution": "테슬라 주가나 투자 판단 얘기로 몰아가지 않아요."
         },
         "friend": {
-          "opener": "로봇 걸그룹이 데뷔한대. 상상이 돼?",
-          "follow": "너는 로봇 멤버한테도 최애 생길 것 같아?",
-          "caution": "아이돌 팬을 비꼬는 말은 하지 않아요."
+          "opener": "사이버캡 후기 봤어? 고속도로를 못 탄대.",
+          "follow": "반려동물 탑승도 허용할 예정이래. 지금은 장애인 보조동물만 되고.",
+          "caution": "친구가 타는 차를 깎아내리지 않아요."
         },
         "date": {
-          "opener": "로봇 걸그룹이 나온다던데, 저는 좀 신기하더라고요.",
-          "follow": "공연은 직접 가서 보는 걸 좋아하세요?",
-          "caution": "기술 설명을 길게 늘어놓지 않아요."
+          "opener": "운전 없이 가는 차가 있으면 타 보고 싶으세요?",
+          "follow": "사이버캡은 나중에 반려동물 탑승도 허용할 예정이래요.",
+          "caution": "차가 있는지, 얼마짜리인지는 묻지 않아요."
         }
       },
       "source": {
-        "title": "휴머노이드 로봇 걸그룹 CES 무대서 데뷔한다…세계 최초라는데",
-        "outlet": "매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45b0FtZlNobkR4dnh3Vkp0WGhNTnZLUVR5dVhXWjVFYVNBRU1MRjExVllEUDZPZnRpM3NaN0oyYk9RRWUxb2ptc2ZVRVJ6OEJpemc?oc=5"
+        "title": "\"고속도로 못 타고 추우면 멈춘다\"…테슬라 사이버캡 구매 후기 봤더니",
+        "outlet": "지디넷코리아",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yOVBpdXBHN3hDWGlhVzBwU3hKRkxfWkV0cXlfU25OaUs2MXYwR3pFcnc0b3UyaHZNQXdEYXNycTVLczdlVDdVRVN3c3FpTjhwLTJsUnB3?oc=5"
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Humanoid_robot_at_Science_Square_Tsukuba.jpg/1280px-Humanoid_robot_at_Science_Square_Tsukuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tesla_Cybercab_001.jpg/1280px-Tesla_Cybercab_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
-      "id": "newyear-spending",
-      "cat": "경제",
-      "subtopic": "소비습관",
-      "label": "지출",
-      "color": "#245C3A",
-      "title": "새해에 제일 먼저 줄여 보고 싶은 지출은 뭐예요?",
-      "desc": "소매판매는 두 달째 줄었다는 소식이에요.",
-      "reason": "12월 31일이라 올해 씀씀이가 오늘로 마감돼요.",
+      "id": "kimminsu-brace",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "멀티골",
+      "color": "#0F5132",
+      "title": "김민수가 4경기 연속 골을 넣었대요",
+      "desc": "이번엔 시즌 첫 멀티골까지 나왔대요.",
+      "reason": "금요일 공휴일부터 주말까지 경기 영상 볼 틈이 있어요.",
       "questions": [
-        "새해에도 이것만은 못 줄인다 하는 지출이 있어요?",
-        "가계부나 지출 앱 써 보신 적 있으세요?",
-        "돈 아끼는 데 효과 본 방법이 있어요?"
+        "해외 축구는 챙겨 보세요, 하이라이트만 보세요?",
+        "요즘 눈여겨보는 젊은 선수 있으세요?",
+        "올해 직접 가서 보고 싶은 경기가 있다면 뭐예요?"
       ],
       "tips": {
         "work": {
-          "opener": "새해엔 배달비를 줄일까 커피값을 줄일까, 뭐가 더 어려울까요?",
-          "follow": "지출 관리할 때 쓰시는 앱이나 방법 있으세요?",
-          "caution": "월급이나 자산 액수는 묻지 않아요."
+          "opener": "김민수 선수가 4경기 연속으로 골을 넣었대요.",
+          "follow": "이번엔 시즌 첫 멀티골이었다더라고요.",
+          "caution": "축구를 안 보는 분에게 긴 분석은 하지 않아요."
         },
         "friend": {
-          "opener": "새해에 제일 먼저 끊을 지출 뭐야?",
-          "follow": "구독 서비스 몇 개 쓰는지 세어 봤어?",
-          "caution": "친구의 소비를 낭비라고 몰지 않아요."
+          "opener": "김민수 4경기 연속 골이래. 봤어?",
+          "follow": "이번엔 멀티골이라던데, 하이라이트 같이 볼래?",
+          "caution": "친구가 응원하는 팀이나 선수를 깎아내리지 않아요."
         },
         "date": {
-          "opener": "새해에도 여기엔 돈 안 아낀다 하는 게 있으세요?",
-          "follow": "그건 어떻게 좋아하게 되셨어요?",
-          "caution": "저축액이나 빚 얘기는 꺼내지 않아요."
+          "opener": "운동 경기 보는 거 좋아하세요? 김민수 선수가 4경기 연속 골이래요.",
+          "follow": "직관 가 본 종목 중에 뭐가 제일 재밌었는지 여쭤볼게요.",
+          "caution": "규칙을 아는지 시험하듯 묻지 않아요."
         }
       },
       "source": {
-        "title": "소매판매 두 달째 감소...\"고물가·고금리, 소비심리 위축\"",
-        "outlet": "YTN",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yVEYxRjlnUHNZVndGcFcxVzBrdmdDdkZjM1kzTkIxbWRfOVdheFVGdlNfdmlDSGNlUDhNNDh5SzYtRzFjMlFTMW5xMUU4SDlOXzRieXVTNWZva09QSWc?oc=5"
+        "title": "넥스트 손흥민? 김민수, 시즌 첫 멀티골…4경기 연속 득점",
+        "outlet": "KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1feUtSazM4SnE4VUxEdUVDTFY4SG1UQWdtN2JQd0hkWk1GZkNfN2V5OEFtVlBjVTR1ekowUVJBYi0wYlBHel9vVGJ4c0ZEXzhDRzJpb2VXQnpoeUNWNGN6WWstZ0V1dw?oc=5"
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Shopping_Cart_Supermarket.jpg/1280px-Shopping_Cart_Supermarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "id": "emart-sale",
-      "cat": "음식",
-      "subtopic": "제철음식",
-      "label": "장보기",
-      "color": "#8A3B12",
-      "title": "이마트가 새해 첫 '고래잇 페스타'를 연대요",
-      "desc": "31일부터 사과 3kg 9,980원, 한우·대게는 반값이래요.",
-      "reason": "내일이 새해 첫날이라 상차림 장보기가 겹치는 날이에요.",
-      "questions": [
-        "겨울에 떨어지지 않게 사 두는 과일이 뭐예요?",
-        "새해 첫 끼로 꼭 먹는 음식이 있으세요?",
-        "반값이면 한우와 대게 중 뭘 담으실래요?"
-      ],
-      "tips": {
-        "work": {
-          "opener": "이마트가 새해 첫 할인 행사를 연대요. 사과가 3kg에 9,980원이래요.",
-          "follow": "찜갈비랑 감귤도 특가라던데, 연휴에 뭐 해 드세요?",
-          "caution": "장바구니 형편을 짐작하는 말은 피해요."
-        },
-        "friend": {
-          "opener": "이마트에서 한우랑 대게 반값 한대. 봤어?",
-          "follow": "새해 첫 끼 뭐 먹을 거야? 갈비찜 해?",
-          "caution": "요리 못한다고 놀리지 않아요."
-        },
-        "date": {
-          "opener": "마트에서 새해 할인을 시작한대요. 겨울 과일 뭐 좋아하세요?",
-          "follow": "귤은 앉은자리에서 몇 개까지 드세요?",
-          "caution": "가격 얘기만 길게 하지 않아요."
-        }
-      },
-      "source": {
-        "title": "이마트 새해 첫 고래잇 페스타, 31일부터 찜갈비·사과·감귤 장보기 특가 | is보험 토크",
-        "outlet": "이즈보험",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yMW4wQnZjYktIMzdFbnVDN2hKMlBocWFKYUJ3WldOZm5XSjdKODN0UGhFcGxuR2xIemFaS3k1MjgwaUJmX3dJNVZOa2JidmpXZzRYXzd2TFZsOGI0eXFfb3ZR?oc=5"
-      },
-      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/E-mart_Gwangju_branch_20190521_102824.jpg/1280px-E-mart_Gwangju_branch_20190521_102824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageAttributed": "https://live.staticflickr.com/3303/3299190035_36db6efe2f_b.jpg",
       "imageCredit": {
-        "author": "LERK",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:E-mart_Gwangju_branch_20190521_102824.jpg"
+        "author": "Paolo Camera",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/81265351@N00/3299190035"
       }
     },
     {
-      "id": "holiday-sleep",
-      "cat": "건강",
-      "subtopic": "수면",
-      "label": "늦잠",
-      "color": "#3D3566",
-      "title": "새해 첫날 아침, 몇 시까지 주무시고 싶으세요?",
-      "desc": "1월 1일은 공휴일이라 출근 알람을 쉬어도 돼요.",
-      "reason": "새해를 맞느라 오늘 밤 잠자리가 늦어질 수 있어요.",
+      "id": "inflation-2026",
+      "cat": "경제",
+      "subtopic": "물가",
+      "label": "물가",
+      "color": "#7A4A00",
+      "title": "지난해 물가가 2.7% 올랐대요, 뭐가 체감돼요?",
+      "desc": "상승 폭으로는 3년 만에 가장 컸대요.",
+      "reason": "1월 1일이라 올해 생활비 계획을 새로 짤 때예요.",
       "questions": [
-        "쉬는 날엔 알람 없이 몇 시쯤 일어나세요?",
-        "늦잠 자고 일어나면 제일 먼저 뭐 하세요?",
-        "잠이 안 올 때 쓰는 방법이 있어요?"
+        "지난해에 가격 보고 제일 놀란 건 뭐였어요?",
+        "올해 생활비에서 꼭 지키고 싶은 예산은 뭐예요?",
+        "값이 올라도 포기 못 하는 게 있으세요?"
       ],
       "tips": {
         "work": {
-          "opener": "내일은 알람 끄고 주무실 수 있겠네요. 늦잠파세요?",
-          "follow": "푹 자려고 챙기는 게 있으세요? 베개나 음악 같은 거요.",
-          "caution": "수면 습관을 고치라고 훈수 두지 않아요."
+          "opener": "지난해 소비자물가가 2.7% 올랐대요. 점심값에서 느껴지더라고요.",
+          "follow": "회사 근처에 가격 괜찮은 식당 아시는 데 있으세요?",
+          "caution": "연봉이나 월급 액수는 묻지 않아요."
         },
         "friend": {
-          "opener": "내일 몇 시에 일어날 거야?",
-          "follow": "너 늦잠 최고 기록이 몇 시야?",
-          "caution": "새해부터 게으르다고 놀리지 않아요."
+          "opener": "작년 물가 2.7% 올랐대. 3년 만에 제일 많이 오른 거래.",
+          "follow": "너는 뭐가 제일 비싸졌다고 느껴?",
+          "caution": "친구의 소비를 낭비라고 평가하지 않아요."
         },
         "date": {
-          "opener": "쉬는 날엔 아침형이세요, 늦잠형이세요?",
-          "follow": "느지막이 일어난 날엔 주로 뭘 드세요?",
-          "caution": "불면이나 건강 문제를 깊게 묻지 않아요."
+          "opener": "요즘 장 보거나 외식할 때 가격에 놀란 적 있으세요?",
+          "follow": "그래도 아끼지 않는 것 하나를 꼽는다면 뭔지 여쭤볼게요.",
+          "caution": "재산이나 빚 얘기는 꺼내지 않아요."
         }
       },
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Blue%2C_pink%2C_white%2C_purple_crochet_blanket_2.jpg/1280px-Blue%2C_pink%2C_white%2C_purple_crochet_blanket_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Banchan_in_a_traditional_market_2.jpg/1280px-Banchan_in_a_traditional_market_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "nyc-timessquare-countdown",
+      "cat": "일상",
+      "subtopic": "해외소식",
+      "label": "카운트",
+      "color": "#14235C",
+      "title": "타임스스퀘어 새해맞이가 100년 넘은 전통이래요",
+      "desc": "뉴욕은 이 행사에 연중 가장 큰 경비 작전을 편대요.",
+      "reason": "뉴욕은 시차 때문에 한국보다 14시간 늦게 새해를 맞아요.",
+      "questions": [
+        "새해맞이를 해외에서 한다면 어느 도시에서 해 보고 싶으세요?",
+        "사람 많은 카운트다운 현장, 좋아하는 편이세요?",
+        "지금까지 제일 기억에 남는 카운트다운은 언제였어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "뉴욕 타임스스퀘어 새해맞이가 100년 넘은 전통이래요.",
+          "follow": "연중 가장 큰 규모로 경비를 선다더라고요.",
+          "caution": "연말에 누구와 있었는지 캐묻지 않아요."
+        },
+        "friend": {
+          "opener": "타임스스퀘어 카운트다운이 100년도 넘었대. 신기하지 않아?",
+          "follow": "너는 그 인파 속에 서 볼 수 있어? 아니면 집에서 화면으로 볼래?",
+          "caution": "해외 못 가 봤냐는 식의 말은 피해요."
+        },
+        "date": {
+          "opener": "타임스스퀘어 새해맞이, 한 번쯤 직접 보고 싶으세요?",
+          "follow": "북적이는 축제와 조용한 새해 중 어느 쪽이 좋은지 여쭤볼게요.",
+          "caution": "지난 연애 때 보낸 새해는 묻지 않아요."
+        }
+      },
+      "source": {
+        "title": "1분의 카운트다운, 100년 넘은 전통! 뉴욕 타임스스퀘어의 새해맞이",
+        "outlet": "VOA 한국어 홈페이지",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDJsbWtxZGFPeXIzNWtUREkwdmFnV1RiLWpUaVgxWTlIRGM5NFl5WHgxNTRLVVM5NndkcC11V203dVNoeW5uckpiVEpteXJNLTVnTnBISXNOYU9HRmV2bGo0U2pVaHVfeS1mc1VSeFVzUGlJVVA3QVluQmFKV1NhTU43bjlRWDBabG1xSmdnTEJhWUhHcHNn0gGaAUFVX3lxTE5KN3VXMkdGUjV2M0ZsdlJTUzBMRmlZdDlrYl9oRW5PYWtyVS1rYXM5MkUxc0wzSFFIRlBEaGpJNmMxYWx1WnEtaHFRUEV2NzVTaERpUmRJNkwzMjRFSFdIV0JLUENrclFFUW9ta05iMGs5VzdpVGNWWTdkRzNwREJOamlReDg4bXpTcjkyY0pWbkNzWGtUZ3NfSFE?oc=5"
+      },
+      "imageAttributed": "https://live.staticflickr.com/3142/2873819659_4f98e6e5fb_b.jpg",
+      "imageCredit": {
+        "author": "joiseyshowaa",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/30201239@N00/2873819659"
+      }
+    },
+    {
+      "id": "newyear-exercise",
+      "cat": "건강",
+      "subtopic": "운동",
+      "label": "운동",
+      "color": "#2F5D3A",
+      "title": "올해 새로 도전해 보고 싶은 운동은 뭐예요?",
+      "desc": "오늘처럼 영하 10도 아래면 실내 종목이 반가워요.",
+      "reason": "한 해 운동 계획을 처음 적어 볼 수 있는 1월 1일이에요.",
+      "questions": [
+        "해 본 운동 중에 제일 오래 간 건 뭐예요?",
+        "실내와 야외 중에 어디서 움직이는 게 좋으세요?",
+        "장비부터 샀던 운동이 있다면 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "올해 해 보고 싶은 운동 있으세요?",
+          "follow": "회사 근처에서 할 만한 데를 아시는지 여쭤볼게요.",
+          "caution": "체중이나 몸매 얘기는 하지 않아요."
+        },
+        "friend": {
+          "opener": "올해 운동 뭐 하나 해 볼 거야?",
+          "follow": "같이 원데이 클래스 가 볼래? 뭐가 끌려?",
+          "caution": "작심삼일 아니냐고 놀리지 않아요."
+        },
+        "date": {
+          "opener": "몸 움직이는 것 중에 재밌게 해 본 거 있으세요?",
+          "follow": "산책 코스를 좋아하시면 자주 걷는 길을 물어볼게요.",
+          "caution": "다이어트를 권하는 것처럼 들리는 말은 피해요."
+        }
+      },
+      "imageAttributed": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Climber_prepares_for_rock_climbing_activity_at_indoor_climbing_gym.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "imageCredit": {
+        "author": "Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=190674871"
+      }
     }
   ]
 }
