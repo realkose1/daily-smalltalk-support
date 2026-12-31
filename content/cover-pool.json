@@ -1145,7 +1145,9 @@
         "미끄러",
         "낙상",
         "icy road",
-        "snowy sidewalk"
+        "snowy sidewalk",
+        "icy sidewalk",
+        "icy street"
       ],
       "desc": "Person clearing a slippery snow-covered pavement beside a wet road in Apgujeong, Seoul",
       "added": "2027-01-01"
@@ -1169,7 +1171,8 @@
         "빙판길",
         "함박눈",
         "heavy snow",
-        "snowy street"
+        "snowy street",
+        "snowy commute"
       ],
       "desc": "Pedestrian with an umbrella at a snow-covered Seoul crossing in heavy snow",
       "added": "2027-01-01"
@@ -1193,7 +1196,9 @@
         "대설",
         "눈 치우기",
         "snow removal",
-        "snowy road"
+        "snowy road",
+        "icy road",
+        "icy street"
       ],
       "desc": "Workers shovelling snow off an icy, slushy road in Eunpyeong, Seoul",
       "added": "2027-01-01"
