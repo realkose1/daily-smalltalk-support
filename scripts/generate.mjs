@@ -3050,7 +3050,7 @@ function judgeContent(cards, { rules, intro = '', answer }) {
   return content;
 }
 const JUDGE_ANSWER = (prefix, retry) =>
-  `\nAnswer with one entry for EVERY card: card = its id ("${prefix}1"…), good = the numbers of the photos rated good, best first; ok = the numbers rated ok, weak = the numbers rated weak, each best first; ` +
+  `\nAnswer with one entry for EVERY card: card = its id ("${prefix}1"…), good = the numbers of the photos rated good, best first (the first one ships, so do not just list them in number order: the clearest view of the key thing, and between equals the one that could be in Korea); ok = the numbers rated ok, weak = the numbers rated weak, each best first; ` +
   `every photo in no list counts as wrong (all [] when all are wrong); why = at most 12 English words on what decided it; ` +
   (retry ? `retry = [] or 1–2 search queries as described above.` : `retry = [] (there is no third search).`);
 
