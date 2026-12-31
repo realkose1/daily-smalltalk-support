@@ -13,7 +13,7 @@ import {
   rankByLevel, photoLevels, coverFromLevels, coverWithUnseen, slotCandidates, poolFallbacks, fallbackTags,
   coverSlotsOf, applyCoverSlots, cleanRetryQueries, interleave, retryTargets, mergeRetryCover,
   parseCoverPool, loadCoverPool, poolMatches,
-  isSoccerCard, soccerQuery, isGameCard, offTopicFor,
+  isSoccerCard, soccerQuery, isGameCard, offTopicFor, pickByRole, replayCards,
 } from './cover-reports.mjs';
 
 const EFTA_THUMB = 'https://upload.wikimedia.org/wikipedia/commons/a/a1/EFTA00000980_-_Wooden_closet_holds_several_winter_coats_hanging_on_hooks_with_folded_blankets_on_the_shelf_above.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled';
@@ -520,4 +520,64 @@ test('off-topic: console hardware on news about one game, unless the story is ab
   assert.match(offTopicFor({ title: 'GTA6가 첫날 매출 38억 달러', subtopic: '게임' }, { name: 'Magnavox-Odyssey-Console-Set.jpg' }), /console/);
   assert.equal(offTopicFor({ title: '닌텐도 스위치2 판매량', subtopic: '게임' }, { name: 'Nintendo Switch 2.jpg' }), '');
   assert.equal(offTopicFor(hela, { name: 'Informatique gaming pc.jpg' }), '');
+});
+
+test('weak photos: lose to every good / ok one, send the card to round 2, still beat no photo', () => {
+  const { photos } = parseCoverPool(SAMPLE_POOL);
+  const [poolFree] = photos;
+  const [a1, f1] = [C(1, false), C(2, true)];
+  const shown = [a1, f1, poolFree];
+  assert.deepEqual(photoLevels(3, { good: [], ok: [3], weak: [1, 3] }), ['weak', 'wrong', 'ok']);
+  assert.deepEqual(rankByLevel(shown, { good: [], ok: [3], weak: [1, 2] }).map((x) => x.n), [3, 1, 2], 'an ok pool photo beats a weak fresh one');
+  assert.deepEqual(coverFromLevels(shown, { good: [], ok: [], weak: [1] }), { image: null, attributed: a1, level: 'weak' });
+
+  const verdict = {};
+  const targets = retryTargets([
+    { id: 'ok', verdict, hasCover: true, retry: ['a'] },
+    { id: 'weak', verdict, hasCover: true, weak: true, retry: ['b'] },
+    { id: 'bare', verdict, hasCover: false, retry: ['c'] },
+    { id: 'poster', poster: true, verdict, hasCover: true, weak: true, retry: ['d'] },
+  ], { searchMax: 1 });
+  assert.deepEqual(targets.map((c) => [c.id, c.search]), [['bare', true], ['weak', false]], 'cards without a photo search first');
+
+  const before = { image: null, attributed: a1 };
+  assert.equal(mergeRetryCover(before, coverFromLevels([f1], { weak: [1] })).changed, false, 'weak does not replace weak');
+  assert.deepEqual(mergeRetryCover(before, coverFromLevels([f1], { ok: [1] })), { image: f1, attributed: null, changed: true });
+  assert.equal(mergeRetryCover({ image: null, attributed: null }, coverFromLevels([f1], { weak: [1] })).changed, true, 'but fills an empty card');
+});
+
+test('pickByRole: the one same-named person with that occupation, else nobody', () => {
+  const items = [
+    { id: 1, desc: 'South Korean speed skater' }, { id: 2, desc: '대한민국의 조정 선수' },
+    { id: 3, desc: '대한민국의 희극인' }, { id: 4, desc: 'South Korean actress (1972-)' },
+  ];
+  assert.equal(pickByRole(items, '코미디언').id, 3);
+  assert.equal(pickByRole(items, '배우').id, 4);
+  assert.equal(pickByRole(items.slice(0, 2), '코미디언'), null, 'none of them');
+  assert.equal(pickByRole([...items, { id: 5, desc: '대한민국의 개그우먼' }], '개그우먼'), null, 'two comedians: still ambiguous');
+  assert.equal(pickByRole(items, ''), null);
+  assert.equal(pickByRole(items, '유튜버'), null, 'an occupation we cannot check');
+  assert.equal(pickByRole([{ desc: '대한민국의 야구 선수' }, { desc: '대한민국의 축구 선수' }], '야구 선수').desc, '대한민국의 야구 선수');
+});
+
+test('provenance: 재판매 (resale) boilerplate is not a trial', () => {
+  assert.equal(sensitiveProvenance('Kim Seol-hyun in 2026.jpg', '사진을 게시하고 재판매, 부분 복제, 변조'), null);
+  assert.ok(sensitiveProvenance('첫 재판에 출석하는 모습'));
+});
+
+test('replayCards: archived cards without their covers, capped, bad parts skipped', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'replay-'));
+  writeFileSync(join(dir, '2026-12-28.json'), JSON.stringify({ topics: [{ id: 'a', title: 'A', image: 'x' }, { id: 'b', title: 'B', imageAttributed: 'y', imageCredit: {} }] }));
+  assert.deepEqual(replayCards('2026-12-28:1,0,9 2026-01-01:0 junk', dir), [
+    { id: '2026-12-28#1', title: 'B', replay: { image: null, imageAttributed: 'y' } },
+    { id: '2026-12-28#0', title: 'A', replay: { image: 'x', imageAttributed: null } },
+  ]);
+  assert.equal(replayCards('2026-12-28:0,1', dir, 1).length, 1);
+  assert.deepEqual(replayCards(''), []);
+});
+
+test('cover pool file: every entry is well-formed', () => {
+  const pool = loadCoverPool();
+  assert.ok(pool.ok && pool.photos.length >= 48, pool.why);
+  assert.equal(pool.dropped, 0);
 });

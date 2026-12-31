@@ -345,11 +345,13 @@ const SENSITIVE_PROVENANCE = [
   // still from a public apology over harassment remarks — and every pattern
   // above is English (2026-11-15). Plain substrings: \b means nothing next to
   // Hangul. 사과 only in its apology sense (사과 과수원, 사과나무 = the fruit);
-  // 법정 not as 法定 (법정 공휴일); 경찰 / 사고 only as an investigation or an
+  // 법정 not as 法定 (법정 공휴일); 재판 not inside 재판매 — news agencies' "재판매
+// 금지" boilerplate in the description had been rejecting ordinary photos of
+// 김설현, 송혜교 and 이강인 (2026-12); 경찰 / 사고 only as an investigation or an
   // accident scene (a police car, 사고방식 stay allowed).
   [/성희롱|성추행|성폭[력행]|성범죄|성착취|불법\s?촬영/, '성범죄·성희롱'],
   [/(공개|대국민|공식)\s?사과|사과\s?(문|기자회견|발언|성명|영상)|사과(하는|했|드리|드립|합니다|의 뜻)|사죄|논란|해명|물의|구설|학폭|학교\s?폭력|갑질|음주\s?운전|마약|도박/, '논란·사과'],
-  [/사건|사고\s?현장|교통\s?사고|(열차|항공|선박|추락|붕괴|폭발)\s?사고|피해자|희생자|유족|폭행|살인|살해|흉기|범죄|피의자|용의자|혐의|체포|구속|기소|재판|법정(?!\s?(공휴일|기념일|휴일|단위|최저|최고))|검찰|경찰\s?(조사|수사|출석|소환)|압수\s?수색|교도소|수감/, '사건·수사·재판'],
+  [/사건|사고\s?현장|교통\s?사고|(열차|항공|선박|추락|붕괴|폭발)\s?사고|피해자|희생자|유족|폭행|살인|살해|흉기|범죄|피의자|용의자|혐의|체포|구속|기소|재판(?!매)|법정(?!\s?(공휴일|기념일|휴일|단위|최저|최고))|검찰|경찰\s?(조사|수사|출석|소환)|압수\s?수색|교도소|수감/, '사건·수사·재판'],
   [/사망|별세|시신|빈소|장례|추모|영결식|참사|재난|화재|붕괴|실종|테러|폭격|전쟁/, '사망·재난'],
 ];
 
@@ -425,23 +427,28 @@ export function judgeCandidates(picks, pool, { max = 4, freeOnly = false, recent
   return out;
 }
 
-// The judge rates every candidate good / ok / wrong (since 2026-11-18; the
-// yes/no "fits" bar left 2–4 of 8 cards a day on the gradient, rejecting a
-// BTS photo for a BTS award story and a campus gate for 수능). Its answer lists
-// the 1-based photo numbers it rates `good` and `ok`, best first within each;
-// every other photo is wrong. A number in both lists counts as good; numbers
-// out of range or repeated are ignored.
+// The judge rates every candidate good / ok / weak / wrong. Its answer lists
+// the 1-based photo numbers it rates `good`, `ok` and `weak`, best first within
+// each; every other photo is wrong. A number in several lists counts at the
+// highest; numbers out of range or repeated are ignored.
+// `weak` (2027-01) = merely related, the title's key thing is not in the photo:
+// a subway car for 빙판, a studio microphone for an award. Until then those were
+// "ok", and an ok photo ended the search — 6 of the 9 covers readers reported in
+// 2026-12 shipped that way without a second look. A weak photo loses to every
+// good / ok one and sends the card to round 2 (retryTargets), but it still beats
+// no photo at all (the owner's bar: only a clearly wrong one does not).
 // → the photos that may ship, best first: { c, level, n }[]
 //   good, fresh search result     (whatever the judge said, a fresh photo
 //   good, hand-vetted pool photo   beats a pool photo of the same level: the
 //   ok,   fresh search result      pool is the safety net, and letting it win
 //   ok,   pool photo               every tie would put the same few pool photos
 //   good, category fallback        in the deck every day)
-//   ok,   category fallback       — the last resort: a generic pool photo for
-//                                   the card's category (see poolFallbacks)
-export const LEVELS = ['good', 'ok', 'wrong'];
+//   ok,   category fallback       — a generic pool photo for the card's
+//                                   category (see poolFallbacks)
+//   weak, in the same order       — the last resort
+export const LEVELS = ['good', 'ok', 'weak', 'wrong'];
 export function rankByLevel(shown, levels) {
-  const { good = [], ok = [] } = levels || {};
+  const { good = [], ok = [], weak = [] } = levels || {};
   const list = Array.isArray(shown) ? shown : [];
   const seen = new Set();
   const take = (nums, level) => {
@@ -455,13 +462,15 @@ export function rankByLevel(shown, levels) {
   };
   const g = take(good, 'good');
   const o = take(ok, 'ok');
+  const w = take(weak, 'weak');
   const fresh = (x) => !x.c.pool && !x.c.fallback;
   const pool = (x) => x.c.pool && !x.c.fallback;
   const fb = (x) => !!x.c.fallback;
-  return [...g.filter(fresh), ...g.filter(pool), ...o.filter(fresh), ...o.filter(pool), ...g.filter(fb), ...o.filter(fb)];
+  return [...g.filter(fresh), ...g.filter(pool), ...o.filter(fresh), ...o.filter(pool), ...g.filter(fb), ...o.filter(fb),
+    ...w.filter(fresh), ...w.filter(pool), ...w.filter(fb)];
 }
 
-// Per photo, in shown order: 'good' | 'ok' | 'wrong' — for the log.
+// Per photo, in shown order: 'good' | 'ok' | 'weak' | 'wrong' — for the log.
 export function photoLevels(count, levels) {
   const level = new Map();
   for (const x of rankByLevel(Array.from({ length: count }, () => ({})), levels)) level.set(x.n, x.level);
@@ -474,7 +483,7 @@ export function photoLevels(count, levels) {
 //   attributed — the best photo when it needs a credit, or null: when the best
 //                is free, `image` carries it. Untouched (undefined) on a poster
 //                card, whose attributed slot is the poster.
-//   level      — the level of the card's main cover ('good' | 'ok'), or null
+//   level      — the level of the card's main cover ('good' | 'ok' | 'weak'), or null
 export function coverFromLevels(shown, levels, { poster = false } = {}) {
   const ranked = rankByLevel(shown, levels);
   const image = ranked.find((x) => x.c.free)?.c || null;
@@ -606,20 +615,21 @@ export function interleave(...lists) {
 }
 
 // Which round-1 cards get a second look: only cards with NO good or ok photo
-// (no photo at all after round 1 — the app would draw its gradient) and
+// (nothing at all, or `weak`: the title's key thing is not in the photo) and
 // something to try: retry queries, a matching pool photo or a category
 // fallback. Poster cards (the poster is the cover) and cards the judge never
 // answered for are left alone. All of them get round 2's pool photos and
 // fallbacks; only the first `searchMax` may spend Commons searches (each up to
-// RETRY_MAX_QUERIES searches + a few thumbnails). Input order is kept.
-// `cards`: [{ poster, verdict, hasCover, retry, poolCount, fallbackCount, … }]
+// RETRY_MAX_QUERIES searches + a few thumbnails): cards without any photo
+// first, then the weak ones. Input order is kept within each.
+// `cards`: [{ poster, verdict, hasCover, weak, retry, poolCount, fallbackCount, … }]
 // → [{ …card, search: boolean }]
 export const RETRY_MAX_CARDS = 4;
 export function retryTargets(cards, { searchMax = RETRY_MAX_CARDS } = {}) {
   const out = [];
   let searches = 0;
-  for (const c of cards || []) {
-    if (!c || c.poster || !c.verdict || c.hasCover) continue;
+  const open = (cards || []).filter((c) => c && !c.poster && c.verdict && (!c.hasCover || c.weak));
+  for (const c of [...open.filter((x) => !x.hasCover), ...open.filter((x) => x.hasCover)]) {
     const queries = Array.isArray(c.retry) ? c.retry.length : 0;
     if (!queries && !(c.poolCount > 0) && !(c.fallbackCount > 0)) continue;
     const search = queries > 0 && searches < searchMax;
@@ -631,7 +641,7 @@ export function retryTargets(cards, { searchMax = RETRY_MAX_CARDS } = {}) {
 
 // Round 2's verdict on top of round 1's slots (both from coverSlotsOf /
 // coverFromLevels). Round 2 only ever adds: nothing good or ok → round 1
-// stands. Something good or ok
+// stands (a weak photo only fills a card that has none). Something good or ok
 // → it becomes the main cover; when that photo needs a credit and round 2 had
 // no attribution-free fit, older builds keep round 1's `image`.
 // → { image, attributed, changed }
@@ -639,7 +649,32 @@ export function mergeRetryCover(before, pick) {
   const image = before?.image || null;
   const attributed = before?.attributed || null;
   if (!pick?.attributed && !pick?.image) return { image, attributed, changed: false };
+  if (pick.level === 'weak' && (image || attributed)) return { image, attributed, changed: false };
   return { image: pick.image || image, attributed: pick.attributed || null, changed: true };
+}
+
+// --- same-named people: which 김영희? ----------------------------------------
+// The model names a person's occupation (`role`, "코미디언") next to the name.
+// Wikidata has several people for most Korean names, and the generator used to
+// give up on all of them (김영희, 김도영, 정수빈, 김유정 … 2026-12). `items` =
+// the items named exactly that: [{ desc }], desc = their Korean + English
+// descriptions. → the ONE item whose description says that occupation, or null:
+// none or several → still ambiguous, never a guess (a different person's photo
+// is worse than none).
+const ROLE_WORDS = [
+  [/코미디언|희극인|개그맨|개그우먼/, /코미디언|희극인|개그맨|개그우먼|comedian/i],
+  [/야구/, /야구|baseball/i], [/축구/, /축구|footballer|soccer/i], [/농구/, /농구|basketball/i], [/배구/, /배구|volleyball/i],
+  [/배드민턴/, /배드민턴|badminton/i], [/골프|골퍼/, /골프|골퍼|golfer/i], [/탁구/, /탁구|table tennis/i], [/테니스/, /(?<!table )tennis|테니스/i],
+  [/가수|아이돌|래퍼/, /가수|아이돌|래퍼|singer|rapper|idol/i], [/배우|탤런트/, /배우|탤런트|\bactor|actress/i],
+  [/방송인|MC|아나운서/i, /방송인|아나운서|television (presenter|personality|host)|announcer/i], [/감독/, /감독|director|manager|coach/i],
+];
+export function pickByRole(items, role) {
+  const r = String(role ?? '').normalize('NFC').trim();
+  if (!r) return null;
+  const wants = ROLE_WORDS.filter(([say]) => say.test(r)).map(([, see]) => see);
+  if (!wants.length) return null;
+  const hits = (items || []).filter((x) => wants.every((re) => re.test(String(x?.desc ?? ''))));
+  return hits.length === 1 ? hits[0] : null;
 }
 
 // --- hand-vetted cover pool: content/cover-pool.json ------------------------
@@ -650,7 +685,7 @@ export function mergeRetryCover(before, pick) {
 // sourceUrl } or null when `free`, `tags` Korean and English words.
 // A pool photo is never a cover on its own: when its tags appear on a card, the
 // best 1–2 go in front of the cover judge on reserved slots (slotCandidates,
-// both rounds), and only a good / ok rating ships one — behind any fresh search
+// both rounds), and only a rating above wrong ships one — behind any fresh search
 // result of the same level (rankByLevel). As a last resort, a card that has
 // nothing after round 1 is also offered generic pool photos for its category
 // (poolFallbacks). Pre-vetted, so no licence / provenance / size checks; still
@@ -882,4 +917,23 @@ export function judgeStatus(before, after) {
   if (!main(after)) return 'rejected';
   if (main(after) === main(before)) return after?.image ? 'kept (old-build photo changed)' : 'kept (old-build photo dropped)';
   return 'changed';
+}
+
+// REPLAY="2026-12-28:1,3 2026-12-27:0" → those archived cards (0-based position)
+// without their covers, id "<date>#<n>", at most 8 (one deck). What shipped
+// stays in `replay` for the comparison. Unknown dates / positions are skipped.
+export function replayCards(spec, archiveDir = 'content/archive', max = 8) {
+  const out = [];
+  for (const part of String(spec ?? '').trim().split(/\s+/)) {
+    const m = part.match(/^(\d{4}-\d{2}-\d{2}):(\d+(?:,\d+)*)$/);
+    if (!m) continue;
+    let topics = [];
+    try { topics = JSON.parse(readFileSync(join(archiveDir, `${m[1]}.json`), 'utf8')).topics || []; } catch {}
+    for (const n of m[2].split(',').map(Number)) {
+      if (!topics[n] || out.length >= max) continue;
+      const { image, imageAttributed, imageCredit, imageKind, imageReplaced, source, ...t } = topics[n];
+      out.push({ ...t, id: `${m[1]}#${n}`, replay: { image: image || null, imageAttributed: imageAttributed || null } });
+    }
+  }
+  return out;
 }
