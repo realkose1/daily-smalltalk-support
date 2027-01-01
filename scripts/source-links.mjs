@@ -43,16 +43,136 @@ export function storySource(story) {
   return url && title && outlet ? { title, outlet, url } : null;
 }
 
+// Words too generic to identify a story on their own. generate.mjs's keyWords
+// skips them; here they are the source of "topical" evidence for a number match.
+export const GENERIC_WORDS = new Set(
+  ('공개 출시 발표 신형 신제품 차세대 국내 한국 세계 최초 최대 최고 최악 역대 올해 내년 오늘 어제 내일 이번 ' +
+   '감독 선수 경기 시즌 승리 우승 결승 전망 이유 시장 가격 판매 예약 시작 공식 정식 기술 제품 ' +
+   '서비스 투자 개최 성공 주가 하락 상승 급등 급락 반등 확대 강화 가속 본격 추진 연속 만에 나는 있는 없는 ' +
+   '하는 위한 대한 통해 관련 이후 앞둔 앞두고 직후 개막 프로야구 프로축구 프로농구 프로배구 1위 드라마 영화 예능 ' +
+   '음악 앨범 콘서트 공연 시청률 예매율 흥행 스마트폰 노트북 자동차 전기차 신차 코스피 금리 물가 주식 증시 경제 ai pc').split(' '),
+);
+
+// Of those, the ones that still say WHAT a card is about (물가 inside
+// 소비자물가, 금리, 코스피, 영화 …) — not time words, verbs of change or words
+// so common they sit in a dozen stories (시장, 경기, 서비스).
+const NOT_TOPICAL = new Set(
+  ('공개 출시 발표 신형 신제품 차세대 국내 한국 세계 최초 최대 최고 최악 역대 올해 내년 오늘 어제 내일 이번 ' +
+   '감독 선수 경기 시즌 전망 이유 시장 가격 판매 예약 시작 공식 정식 기술 제품 서비스 투자 개최 성공 ' +
+   '하락 상승 급등 급락 반등 확대 강화 가속 본격 추진 연속 만에 나는 있는 없는 하는 위한 대한 통해 관련 ' +
+   '이후 앞둔 앞두고 직후 개막 1위 경제 ai pc').split(' '),
+);
+// Occasions everything is "about" on the day (new year's, Christmas): no topic.
+const OCCASION = new Set('성탄절 크리스마스 새해 연말 연초 연휴 명절 설연휴 추석 설날 주말 휴일 올겨울 겨울철 한파 폭설 강추위 날씨'.split(' '));
+const TOPICAL_GENERIC = [...GENERIC_WORDS].filter((w) => !NOT_TOPICAL.has(w));
+
+const PARTICLE = /(에서|에게|으로|부터|까지|에도|에선|이라|라는|은|는|이|가|을|를|의|에|도|와|과|로|만)$/;
+
+// Distinctive numbers of a text, each WITH its unit, normalised (spaces,
+// thousands commas, ㎞→km, 퍼센트→%, trailing zeros; ↑ ↓ are not part of them).
+// Strong: a percentage, a magnitude (조 억 만), a measure (km kg 원 달러 도 …),
+// or "N년/개월/주/일 만에" (도 = temperature is kept only to catch conflicts). Weak and ignored: dates, ages, plain counts (1위,
+// 2027년, 20대, 3명, 5개) — they repeat across unrelated stories.
+// → Map(key → unit), e.g. { '2.7%' → '%', '3년만에' → '년만에' }.
+const MANEUN = /(\d+)(년|개월|주|일|시간)만에/g;
+const STRONG = /(\d[\d,]*(?:\.\d+)?)(퍼센트포인트|%p|퍼센트|%|조|억|만(?!에)|km|㎞|kg|㎏|톤|cm|㎝|mm|㎜|㎡|℃|°c|도(?!움)|원(?![칙래인장조료내서])|달러|gb|tb|mb|kwh|mah|인치)(?![a-z])/g;
+const UNIT_ALIAS = { '㎞': 'km', '㎏': 'kg', '㎝': 'cm', '㎜': 'mm', '퍼센트': '%', '퍼센트포인트': '%p', '℃': '도', '°c': '도' };
+export function numberFacts(...texts) {
+  const out = new Map();
+  for (const raw of texts.flat()) {
+    const t = String(raw ?? '').toLowerCase().replace(/\s+/g, '');
+    for (const m of t.matchAll(MANEUN)) out.set(`${Number(m[1])}${m[2]}만에`, `${m[2]}만에`);
+    // a number glued to a longer one ("12.7", "1,2") is not ours: check the char before
+    for (const m of t.matchAll(STRONG)) {
+      if (/\d[.,]?$/.test(t.slice(Math.max(0, m.index - 2), m.index))) continue;
+      const unit = UNIT_ALIAS[m[2]] ?? m[2];
+      const n = Number(m[1].replace(/,/g, ''));
+      if (Number.isFinite(n)) out.set(`${n}${unit}`, unit);
+    }
+  }
+  return out;
+}
+
+// Which way a text says something moved. A headline "2.7%↑" and a card that
+// says it fell are about different facts, whatever numbers they share.
+const UP = /↑|▲|올랐|오른다|오르|올라|올려|상승|증가|늘었|늘어|급등|뛰었|치솟|인상|웃돌/;
+const DOWN = /↓|▼|내렸|내린다|내려|하락|감소|줄었|줄어|급락|떨어|인하|낮아|밑돌/;
+export function directionOf(text) {
+  const t = String(text ?? '');
+  return { up: UP.test(t), down: DOWN.test(t) };
+}
+
+// Evidence that `text` (lowercase, no spaces) is about headline `n` although
+// headlineScore found too few key words — a generic subject like 물가 leaves
+// none ("지난해 물가가 2.7% 올랐대요" under "올해 소비자물가 2.7%↑…3년 만에 최대 폭").
+// Accepted only when distinctive numbers carry it: two distinct strong numbers,
+// or one (not a round figure like 1000만) plus a shared topical word (a non-generic headline term of 3+ characters, or a
+// generic subject word such as 물가 found in both). Never when the card gives a
+// different number for a unit the headline also counts in (2.9% vs 2.7%), or
+// the opposite direction. The headline's '같은 소식' details may supply numbers.
+// → { ok, shared: [numbers], topics: [words], points, conflict? }
+const ROUND = /^[1-9]0+(?=\D)/; // 10 20 100 1000 … followed by its unit
+export function numberSupport(n, text) {
+  const t = String(text ?? '').toLowerCase().replace(/\s+/g, '');
+  const head = numberFacts(n?.title);
+  const allowed = new Map([...head, ...numberFacts(n?.details || [])]);
+  const card = numberFacts(t);
+  // Temperatures ("영하 20도") repeat across every cold-weather story: they
+  // never count as support, only as a conflict when they differ.
+  const shared = [...card].filter(([k, u]) => allowed.has(k) && u !== '도').map(([k]) => k);
+  const res = { ok: false, shared, topics: [], points: 0 };
+  for (const unit of new Set(card.values())) {
+    const a = [...allowed].filter(([, u]) => u === unit).map(([k]) => k);
+    const c = [...card].filter(([, u]) => u === unit).map(([k]) => k);
+    if (a.length && !c.some((k) => allowed.has(k))) return { ...res, conflict: `card says ${c.join('/')}, headline ${a.join('/')}` };
+  }
+  const hd = directionOf(n?.title);
+  const cd = directionOf(t);
+  if ((hd.up && !hd.down && cd.down) || (hd.down && !hd.up && cd.up)) return { ...res, conflict: 'opposite direction' };
+  const title = String(n?.title ?? '').toLowerCase().replace(/\[[^\]]*\]/g, ' ');
+  const topics = new Set();
+  for (let w of title.match(/[가-힣a-z0-9]+/g) || []) {
+    if (w.length > 2) w = w.replace(PARTICLE, '');
+    // 2-character words (영하, 전국, 서울, 한파) sit in a dozen stories a day
+    if (w.length < 3 || /^\d+/.test(w) || GENERIC_WORDS.has(w) || OCCASION.has(w)) continue;
+    if (t.includes(w)) topics.add(w);
+  }
+  const tight = title.replace(/\s+/g, '');
+  for (const w of TOPICAL_GENERIC) if (w.length >= 2 && tight.includes(w) && t.includes(w)) topics.add(w);
+  res.topics = [...topics];
+  // A round figure (10%, 100억, 1000만 원) recurs in unrelated stories of the
+  // same company or sector: it counts half.
+  const weight = shared.reduce((sum, k) => sum + (ROUND.test(k) ? 0.5 : 1), 0);
+  res.points = weight + res.topics.length;
+  res.ok = weight >= 2 || (weight >= 1 && res.topics.length >= 1);
+  return res;
+}
+
 // Does the card's text really carry the headline `n`? `score(n, text)` is
 // generate.mjs's headlineScore (null = no match). Beyond matching at all, the
 // claimed headline must not lose clearly to another one: a card about story B
 // that the model numbered as story A would otherwise pass on a couple of
-// shared words.
+// shared words. When the words do not match (null) the headline the model
+// itself picked may still pass on distinctive shared numbers (numberSupport) —
+// but then no other headline may match at all or be supported as well.
 export function verifyPick(text, candidates, idx, score, { margin = 1.5 } = {}) {
   const n = candidates[idx - 1];
   if (!n) return { ok: false, why: `number ${idx} is not in the brief` };
   const mine = score(n, text);
-  if (mine == null) return { ok: false, why: `card text does not carry headline #${idx} "${n.title}"` };
+  if (mine == null) {
+    const sup = numberSupport(n, text);
+    const fail = (extra) => ({ ok: false, why: `card text does not carry headline #${idx} "${n.title}"${extra ? ` (${extra})` : ''}` });
+    if (!sup.ok) return fail(sup.conflict);
+    for (let i = 0; i < candidates.length; i++) {
+      if (i === idx - 1) continue;
+      const o = candidates[i];
+      const s = score(o, text);
+      if (s != null) return { ok: false, why: `card matches headline #${i + 1} "${o.title}" (${s}); #${idx} only by numbers` };
+      const os = numberSupport(o, text);
+      if (os.ok && os.points >= sup.points) return { ok: false, why: `numbers fit headline #${i + 1} "${o.title}" as well as #${idx}` };
+    }
+    return { ok: true, n, via: `numbers ${[...sup.shared, ...sup.topics].join(', ')}` };
+  }
   let better = null;
   candidates.forEach((o, i) => {
     if (i === idx - 1) return;
@@ -102,7 +222,7 @@ export function resolveSource(card, { candidates, score, text, marketNames }) {
     const v = verifyPick(text, candidates, idx, score);
     if (!v.ok) return { why: `no source — ${v.why}` };
     const source = storySource(v.n);
-    return source ? { source, why: `${source.outlet} ${source.title}` } : { why: `no source — headline #${idx} has no usable link/outlet` };
+    return source ? { source, why: `${source.outlet} ${source.title}${v.via ? ` (${v.via})` : ''}` } : { why: `no source — headline #${idx} has no usable link/outlet` };
   }
   const m = marketSource(card, marketNames);
   if (m.source) return { source: m.source, why: `${m.source.outlet} ${m.source.title} (market)` };

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   decodeXmlEntities, cleanLink, storySource, verifyPick, marketNamesIn, marketSource,
-  resolveSource, sanitizeSource, MARKET_SOURCES,
+  resolveSource, sanitizeSource, MARKET_SOURCES, numberFacts, numberSupport, directionOf,
 } from './source-links.mjs';
 
 // A stand-in for headlineScore: words of the headline found in the text.
@@ -87,4 +87,87 @@ test('sanitizeSource keeps exactly title/outlet/url over https', () => {
   assert.equal(sanitizeSource({ title: 'a', outlet: 'b', url: 'http://x.com' }), undefined);
   assert.equal(sanitizeSource({ title: '', outlet: 'b', url: 'https://x.com' }), undefined);
   assert.equal(sanitizeSource(null), undefined);
+});
+
+// --- a picked headline may pass on distinctive shared numbers ---------------
+const norm = (s) => s.toLowerCase().replace(/\s+/g, '');
+const INFL = { title: '올해 소비자물가 2.7%↑…3년 만에 최대 폭', words: ['소비자물가'], source: '연합뉴스', link: 'https://n.example/infl' };
+const CARD = norm('지난해 물가가 2.7% 올랐대요, 뭐가 체감돼요? 상승 폭으로는 3년 만에 가장 컸대요.');
+
+test('numberFacts: numbers keep their unit, spacing/commas/arrows normalised; weak ones are ignored', () => {
+  assert.deepEqual([...numberFacts('소비자물가 2.7%↑…3년 만에 최대 폭').keys()].sort(), ['2.7%', '3년만에']);
+  assert.deepEqual([...numberFacts('1,130 ㎞ 떨어진 76 억 원, 2.70퍼센트').keys()].sort(), ['1130km', '2.7%', '76억']);
+  assert.equal(numberFacts('2027년 1위 20대 3명 5개 8월 4일').size, 0, 'dates, ranks, ages and plain counts are weak');
+  assert.equal(numberFacts('2026 MBC 연예대상').size, 0, '2026mb is not 2026 megabytes');
+  assert.equal(numberFacts('12.7%').has('2.7%'), false, 'a number glued to a longer one is not ours');
+});
+
+test('directionOf', () => {
+  assert.deepEqual(directionOf('2.7%↑'), { up: true, down: false });
+  assert.deepEqual(directionOf('물가가 내렸대요'), { up: false, down: true });
+  assert.deepEqual(directionOf('오른쪽 길'), { up: false, down: false });
+});
+
+test('the 2027-01-01 물가 card passes on 2.7% + 3년 만에 + 물가', () => {
+  const v = verifyPick(CARD, [A, INFL, B], 2, score);
+  assert.equal(v.ok, true);
+  assert.match(v.via, /2\.7%/);
+  const r = resolveSource({ src: 2 }, { candidates: [A, INFL, B], score, text: CARD, marketNames: [] });
+  assert.equal(r.source.url, INFL.link);
+  assert.match(r.why, /numbers/);
+});
+
+test('number support: one number alone is not enough', () => {
+  assert.equal(verifyPick(norm('올해 2.7% 올랐대요'), [INFL], 1, score).ok, false, 'a lone number, no shared word');
+  assert.equal(verifyPick(norm('이자가 2.7% 붙는 적금이래요'), [INFL], 1, score).ok, false, 'same figure, another subject');
+  assert.equal(verifyPick(norm('물가가 올랐대요'), [INFL], 1, score).ok, false, 'topic word without a number');
+  assert.equal(verifyPick(norm('물가가 2.7% 올랐대요'), [INFL], 1, score).ok, true, 'one number + 물가 (inside 소비자물가)');
+});
+
+test('number support: weak numbers never count (dates, ranks, ages, counts)', () => {
+  const h = { title: '2027년 1위 20대 3명 5개 8월 4일 소비자물가', words: ['소비자물가'] };
+  assert.equal(verifyPick(norm('2027년 1위 20대 3명 5개 8월 4일 이야기'), [h], 1, score).ok, false);
+  assert.equal(verifyPick(norm('2027년 물가 1위 20대 3명'), [h], 1, score).ok, false, 'weak numbers + topic word is still nothing');
+});
+
+test('number support: a different number or the opposite direction for the same thing fails', () => {
+  assert.equal(verifyPick(norm('지난해 물가가 2.9% 올랐대요, 3년 만에 가장 컸대요'), [INFL], 1, score).ok, false, '2.9% vs 2.7%');
+  assert.match(verifyPick(norm('지난해 물가가 2.9% 올랐대요, 3년 만에 가장 컸대요'), [INFL], 1, score).why, /2\.9%/);
+  assert.equal(verifyPick(norm('지난해 물가가 2.7% 내렸대요, 3년 만에 가장 컸대요'), [INFL], 1, score).ok, false, 'fell vs rose');
+  assert.equal(verifyPick(norm('물가가 2.7% 올랐대요, 5년 만에 처음이래요'), [INFL], 1, score).ok, false, '5년 만에 vs 3년 만에');
+  assert.equal(numberSupport(INFL, norm('물가 2.7% 올랐대요')).conflict, undefined);
+});
+
+test('number support: another headline that matches or fits as well rejects the pick', () => {
+  const other = { title: '서울 물가 2.7% 올라 3년 만에 최대', words: ['서울', '물가'] };
+  // the same two numbers and 물가 fit both → ambiguous, no link
+  assert.equal(verifyPick(CARD, [INFL, other], 1, score).ok, false);
+  // a headline the words clearly match beats the numbers
+  const words = { title: '물가 체감 상승 폭', words: ['물가', '체감', '상승'] };
+  const r = verifyPick(CARD, [INFL, words], 1, score);
+  assert.equal(r.ok, false);
+  assert.match(r.why, /#2/);
+  // an unrelated headline elsewhere in the brief does not matter
+  assert.equal(verifyPick(CARD, [INFL, A, B], 1, score).ok, true);
+});
+
+test('number support: only the headline the model picked is relaxed', () => {
+  // the card is fine for #2, but the model said #1 (a different story): no
+  assert.equal(verifyPick(CARD, [A, INFL], 1, score).ok, false);
+});
+
+test('number support: round figures count half, temperatures not at all; 2-char and occasion words are no topic', () => {
+  const donate = { title: '고래사어묵 해운대구에 성금 1천만 원 기탁', details: ['고래사어묵 1000만 원 후원'], words: ['x1', 'x2'] };
+  assert.equal(verifyPick(norm('고래사어묵 부산진구에 1000만 원 후원'), [donate], 1, score).ok, false, '1000만 + brand is not enough');
+  const cold = { title: '올겨울 최강 한파…서울 영하 13도', words: ['x1', 'x2'] };
+  assert.equal(verifyPick(norm('새해 첫날 한파에 체감 영하 13도래요'), [cold], 1, score).ok, false, 'temperature + 한파');
+  const snow = { title: '성탄절 호남 30cm 폭설', words: ['x1', 'x2'] };
+  assert.equal(verifyPick(norm('성탄절에 충청에도 30cm 눈이 온대요'), [snow], 1, score).ok, false);
+  const big = { title: '삼성전자, 76억 원 규모 공급 계약', words: ['x1', 'x2'] };
+  assert.equal(verifyPick(norm('삼성전자가 76억 원짜리 계약을 땄대요'), [big], 1, score).ok, true, 'a non-round figure + the company name');
+});
+
+test('number support: details may supply the number', () => {
+  const h = { title: '강풍 예보 새해 첫날 눈보라', details: ['새해 첫날 시속 126㎞ 눈보라 예고'], words: ['x1', 'x2'] };
+  assert.equal(verifyPick(norm('새해 첫날 눈보라가 시속 126km래요'), [h], 1, score).ok, true, '126km + 눈보라');
 });

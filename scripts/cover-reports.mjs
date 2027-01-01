@@ -441,14 +441,21 @@ export function judgeCandidates(picks, pool, { max = 4, freeOnly = false, recent
 // good / ok one and sends the card to round 2 (retryTargets), but it still beats
 // no photo at all (the owner's bar: only a clearly wrong one does not).
 // → the photos that may ship, best first: { c, level, n }[]
-//   good, fresh search result     (whatever the judge said, a fresh photo
-//   good, hand-vetted pool photo   beats a pool photo of the same level: the
-//   ok,   fresh search result      pool is the safety net, and letting it win
-//   ok,   pool photo               every tie would put the same few pool photos
-//   good, category fallback        in the deck every day)
-//   ok,   category fallback       — a generic pool photo for the card's
-//                                   category (see poolFallbacks)
-//   weak, in the same order       — the last resort
+// Order: good, then ok, then the category fallbacks (good, ok: a generic pool
+// photo for the card's category, see poolFallbacks), then weak. Inside one level,
+// in the judge's own order:
+//   1. a photo of the named subject (`c.subject`) — always first;
+//   2. a hand-vetted pool photo the judge LISTED ABOVE every other fresh photo
+//      of that level — the judge prefers it — unless the same file was shown in
+//      the last 14 days (`c.poolRepeat`);
+//   3. fresh search results;  4. the remaining pool photos.
+// Until 2027-01 a fresh photo beat a pool photo of the same level whatever the
+// judge said (so the same few pool photos would not fill the deck): a beer
+// bottle on a beach beat the Korean pool photo the judge preferred (송년회
+// 2026-12-18; a US house over the Korean one for 영하 14도 2026-12-26). The
+// numbers run search results first, pool photos last, so a judge with no
+// preference lists fresh first and the fresh photo still wins. A pool photo
+// never beats a better level.
 export const LEVELS = ['good', 'ok', 'weak', 'wrong'];
 export function rankByLevel(shown, levels) {
   const { good = [], ok = [], weak = [] } = levels || {};
@@ -469,8 +476,16 @@ export function rankByLevel(shown, levels) {
   const fresh = (x) => !x.c.pool && !x.c.fallback;
   const pool = (x) => x.c.pool && !x.c.fallback;
   const fb = (x) => !!x.c.fallback;
-  return [...g.filter(fresh), ...g.filter(pool), ...o.filter(fresh), ...o.filter(pool), ...g.filter(fb), ...o.filter(fb),
-    ...w.filter(fresh), ...w.filter(pool), ...w.filter(fb)];
+  // One level, in the judge's order: named-subject photos first, then the pool
+  // photos it listed above every other fresh photo (unless repeated), the fresh
+  // photos, the rest of the pool.
+  const level = (items) => {
+    const firstFresh = items.findIndex((x) => fresh(x) && !x.c.subject);
+    const won = (x) => pool(x) && !x.c.poolRepeat && firstFresh >= 0 && items.indexOf(x) < firstFresh;
+    return [...items.filter((x) => fresh(x) && x.c.subject), ...items.filter(won),
+      ...items.filter((x) => fresh(x) && !x.c.subject), ...items.filter((x) => pool(x) && !won(x))];
+  };
+  return [...level(g), ...level(o), ...g.filter(fb), ...o.filter(fb), ...level(w), ...w.filter(fb)];
 }
 
 // Per photo, in shown order: 'good' | 'ok' | 'weak' | 'wrong' — for the log.

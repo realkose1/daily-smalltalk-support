@@ -391,19 +391,23 @@ test('retryTargets: only cards with no good / ok photo and something to try; sea
   assert.deepEqual(retryTargets(null), []);
 });
 
-test('rankByLevel: good before ok; fresh search before pool within a level; category fallbacks last', () => {
+test('rankByLevel: good before ok; within a level the judge order decides fresh vs pool; category fallbacks last', () => {
   const { photos } = parseCoverPool(SAMPLE_POOL);
   const [poolFree, poolPaid, poolGoguma] = photos;
   const fbFree = { ...poolGoguma, fallback: true };
   const [a1, f1] = [C(1, false), C(2, true)];
   const shown = [f1, a1, poolFree, poolPaid, fbFree];
   const order = (levels) => rankByLevel(shown, levels).map((x) => `${x.n}:${x.level}`);
-  assert.deepEqual(order({ good: [3, 1], ok: [] }), ['1:good', '3:good'], 'judge put the pool photo first; fresh wins the tie');
+  assert.deepEqual(order({ good: [3, 1], ok: [] }), ['3:good', '1:good'], 'judge put the pool photo first: it wins the tie');
+  assert.deepEqual(order({ good: [1, 3], ok: [] }), ['1:good', '3:good'], 'judge listed the fresh photo first: fresh wins');
   assert.deepEqual(order({ good: [5, 4], ok: [2, 3] }), ['4:good', '2:ok', '3:ok', '5:good'], 'a good pool photo beats ok search; a good fallback comes last');
-  assert.deepEqual(order({ good: [], ok: [5, 4, 2] }), ['2:ok', '4:ok', '5:ok']);
+  assert.deepEqual(order({ good: [], ok: [5, 4, 2] }), ['4:ok', '2:ok', '5:ok'], 'the pool photo the judge listed above the fresh one leads; the fallback stays last');
+  assert.deepEqual(order({ good: [], ok: [5, 2, 4] }), ['2:ok', '4:ok', '5:ok']);
   // The slots, through coverFromLevels.
-  assert.deepEqual(coverFromLevels(shown, { good: [3, 1], ok: [] }), { image: f1, attributed: null, level: 'good' });
-  assert.deepEqual(coverFromLevels(shown, { good: [], ok: [4, 2] }), { image: null, attributed: a1, level: 'ok' });
+  assert.deepEqual(coverFromLevels(shown, { good: [3, 1], ok: [] }), { image: poolFree, attributed: null, level: 'good' });
+  assert.deepEqual(coverFromLevels(shown, { good: [1, 3], ok: [] }), { image: f1, attributed: null, level: 'good' });
+  assert.deepEqual(coverFromLevels(shown, { good: [], ok: [2, 4] }), { image: null, attributed: a1, level: 'ok' });
+  assert.deepEqual(coverFromLevels(shown, { good: [], ok: [4, 2] }), { image: null, attributed: poolPaid, level: 'ok' }, 'judge listed the pool photo first');
   assert.deepEqual(coverFromLevels(shown, { good: [3], ok: [] }), { image: poolFree, attributed: null, level: 'good' }, 'free pool photo → image');
   assert.deepEqual(coverFromLevels(shown, { good: [4], ok: [] }), { image: null, attributed: poolPaid, level: 'good' }, 'non-free pool photo → attributed');
   assert.deepEqual(coverFromLevels(shown, { good: [], ok: [5] }), { image: fbFree, attributed: null, level: 'ok' }, 'the last resort ships when it is all there is');
@@ -586,4 +590,35 @@ test('cover pool file: every entry is well-formed', () => {
   const pool = loadCoverPool();
   assert.ok(pool.ok && pool.photos.length >= 83, pool.why);
   assert.equal(pool.dropped, 0);
+});
+
+test('rankByLevel: the judge may lift a pool photo over fresh ones — within its level, not over a subject, not when repeated', () => {
+  const { photos } = parseCoverPool(SAMPLE_POOL);
+  const [p1, p2] = photos;
+  const [f1, f2, f3] = [C(1, true), C(2, true), C(3, false)];
+  const order = (shown, levels) => rankByLevel(shown, levels).map((x) => `${x.n}:${x.level}`);
+  // 송년회: two fresh photos (1, 2) and a Korean pool photo (3), the judge lists 3 first.
+  assert.deepEqual(order([f1, f2, p1], { good: [3, 1, 2], ok: [] }), ['3:good', '1:good', '2:good']);
+  // Listed after any fresh photo = no preference (the numbering puts pool last): fresh first.
+  assert.deepEqual(order([f1, f2, p1], { good: [1, 3, 2], ok: [] }), ['1:good', '2:good', '3:good']);
+  assert.deepEqual(order([f1, f2, p1], { good: [1, 2, 3], ok: [] }), ['1:good', '2:good', '3:good']);
+  // A better level always wins: an ok pool photo listed first does not beat a good fresh one.
+  assert.deepEqual(order([f1, f2, p1], { good: [1], ok: [3, 2] }), ['1:good', '3:ok', '2:ok']);
+  // …and a good pool photo still beats an ok fresh one, as before.
+  assert.deepEqual(order([f1, p1], { good: [2], ok: [1] }), ['2:good', '1:ok']);
+  // Named-subject photos keep priority: the pool photo goes behind the subject, ahead of other fresh ones.
+  const subj = { ...f1, subject: true };
+  assert.deepEqual(order([subj, f2, p1], { good: [3, 1, 2], ok: [] }), ['1:good', '3:good', '2:good']);
+  assert.deepEqual(order([subj, f2, p1], { good: [3, 2, 1], ok: [] }), ['1:good', '3:good', '2:good']);
+  // Shown in the last 14 days: no tie-win, it goes back behind the fresh photos.
+  const again = { ...p1, poolRepeat: true };
+  assert.deepEqual(order([f1, f2, again], { good: [3, 1, 2], ok: [] }), ['1:good', '2:good', '3:good']);
+  // Two pool photos: only those listed above the first fresh one are lifted.
+  assert.deepEqual(order([f1, p1, p2], { good: [2, 1, 3], ok: [] }), ['2:good', '1:good', '3:good']);
+  // Weak photos follow the same rule, category fallbacks stay last in their level.
+  const fb = { ...p2, fallback: true };
+  assert.deepEqual(order([f1, p1, fb], { good: [], ok: [], weak: [2, 1, 3] }), ['2:weak', '1:weak', '3:weak']);
+  assert.deepEqual(order([f1, fb, p1], { good: [2, 3, 1], ok: [] }), ['3:good', '1:good', '2:good'], 'a fallback is never lifted');
+  // Through the slots.
+  assert.deepEqual(coverFromLevels([f1, f2, p1], { good: [3, 1, 2], ok: [] }), { image: p1, attributed: null, level: 'good' });
 });

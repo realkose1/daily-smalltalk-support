@@ -84,7 +84,7 @@ import {
   isClosedDay, yahooMetaClose, yahooCandles, naverIndexCloses, naverDerivedPrevCloses,
   koreanCalendar, pickKoreanPair, btcQuote, fxQuote,
 } from './market-freshness.mjs';
-import { cleanLink, marketNamesIn, resolveSource, sanitizeSource } from './source-links.mjs';
+import { GENERIC_WORDS, cleanLink, marketNamesIn, resolveSource, sanitizeSource } from './source-links.mjs';
 
 const MODEL = 'claude-sonnet-5-6'; // reliable "exactly 5 + concise"; bump to opus for max quality
 
@@ -462,13 +462,6 @@ function shingles(title) {
   return out;
 }
 const PARTICLE = /(에서|에게|으로|부터|까지|에도|에선|이라|라는|은|는|이|가|을|를|의|에|도|와|과|로|만)$/;
-const GENERIC_WORDS = new Set(
-  ('공개 출시 발표 신형 신제품 차세대 국내 한국 세계 최초 최대 최고 최악 역대 올해 내년 오늘 어제 내일 이번 ' +
-   '감독 선수 배우 가수 경기 시즌 승리 우승 결승 전망 이유 시장 가격 판매 예약 시작 공식 정식 기술 제품 ' +
-   '서비스 투자 개최 성공 주가 하락 상승 급등 급락 반등 확대 강화 가속 본격 추진 연속 만에 나는 있는 없는 ' +
-   '하는 위한 대한 통해 관련 이후 앞둔 앞두고 직후 개막 프로야구 프로축구 프로농구 프로배구 1위 드라마 영화 예능 ' +
-   '음악 앨범 콘서트 공연 시청률 예매율 흥행 스마트폰 노트북 자동차 전기차 신차 코스피 금리 물가 주식 증시 경제 ai pc').split(' '),
-);
 function keyWords(title) {
   const out = new Set();
   for (let w of title.toLowerCase().replace(/\[[^\]]*\]/g, ' ').match(/[가-힣a-z0-9]+/g) || []) {
@@ -1728,6 +1721,11 @@ function getRecentImages(days = 7) {
   }
 }
 const recentImages = REPLAY ? new Set() : getRecentImages(); // a replayed card's own week is in the archive
+// Pool photos shown in the last 14 decks (file keys). A pool photo is never
+// OFFERED within the 7 days of recentImages; between day 8 and 14 it may still
+// be offered and ship on its level, but it cannot win a tie against a fresh photo
+// by the judge's preference alone (rankByLevel, `poolRepeat`).
+const poolRepeatKeys = REPLAY ? new Set() : new Set([...getRecentImages(14)].map(coverFileKey).filter(Boolean));
 
 // Pick with variety: drop images shown in the last few days, then choose
 // RANDOMLY among the top-scored candidates instead of always the single best —
@@ -3014,13 +3012,18 @@ function levelsText(levels) {
 }
 // Download a card's candidates (≤ the shared image budget); failures are
 // logged. → { shown, missed: [{ c, why }] }
-async function downloadShown(id, cands, budget) {
+// What rankByLevel needs to know about a shown candidate.
+const coverFlags = (c, p) => ({
+  ...(p?.subj && c.url === p.subj.url ? { subject: true } : {}),
+  ...(c.pool && !c.fallback && poolRepeatKeys.has(coverFileKey(c.url)) ? { poolRepeat: true } : {}),
+});
+async function downloadShown(id, cands, budget, p = null) {
   const shown = [];
   const missed = [];
   for (const c of cands) {
     if (budget.left <= 0) { missed.push({ c, why: 'image cap' }); continue; }
     const img = await judgeThumb(c);
-    if (img.data) { shown.push({ ...c, img }); budget.left--; continue; }
+    if (img.data) { shown.push({ ...c, img, ...coverFlags(c, p) }); budget.left--; continue; }
     missed.push({ c, why: img.why });
     console.log(`judge: '${id}' could not download ${judgeLabel(c)}${c.pool ? ' (pool)' : ''} — ${img.why}`);
   }
@@ -3050,7 +3053,7 @@ function judgeContent(cards, { rules, intro = '', answer }) {
   return content;
 }
 const JUDGE_ANSWER = (prefix, retry) =>
-  `\nAnswer with one entry for EVERY card: card = its id ("${prefix}1"…), good = the numbers of the photos rated good, best first (the first one ships, so do not just list them in number order: the clearest view of the key thing, and between equals the one that could be in Korea); ok = the numbers rated ok, weak = the numbers rated weak, each best first; ` +
+  `\nAnswer with one entry for EVERY card: card = its id ("${prefix}1"…), good = the numbers of the photos rated good, best first (the first one ships, so do not just list them in number order: the clearest view of the key thing, and between equals the one that could be in Korea; a "library photo" ships ahead of a search photo of the same rating only if you list it first, so list it first when it fits the card better); ok = the numbers rated ok, weak = the numbers rated weak, each best first; ` +
   `every photo in no list counts as wrong (all [] when all are wrong); why = at most 12 English words on what decided it; ` +
   (retry ? `retry = [] or 1–2 search queries as described above.` : `retry = [] (there is no third search).`);
 
@@ -3118,7 +3121,7 @@ async function judgeCovers(plans) {
       else cards.push({ p, id: `C${cards.length + 1}`, poster, shown: [], note: '(no candidate photo was found for this card: good and ok are [] — write retry)' });
       continue;
     }
-    const { shown, missed } = await downloadShown(p.t.id, cands, budget);
+    const { shown, missed } = await downloadShown(p.t.id, cands, budget, p);
     // A file that is gone (Openverse still lists deleted ones) is not a cover.
     const gone = (c) => missed.some((m) => m.c.url === c.url && /HTTP (404|410)/.test(m.why));
     if (gone({ url: p.t.image })) delete p.t.image;
@@ -3153,6 +3156,9 @@ async function judgeCovers(plans) {
     const pick = coverWithUnseen(c.shown, v, c.unseen, { poster: c.poster });
     applyCoverSlots(t, pick, { poster: c.poster });
     const status = judgeStatus(before, { image: t.image, attributed: t.imageAttributed });
+    const top = rankByLevel(c.shown, v)[0];
+    const lifted = top?.c.pool && !top.c.fallback && rankByLevel(c.shown, v).some((x) => x.level === top.level && !x.c.pool && !x.c.fallback);
+    if (lifted) console.log(`judge: '${t.id}' pool photo ${judgeLabel(top.c)} preferred over a fresh ${top.level} photo`);
     const note = c.unseen?.length
       ? (pick.keptUnseen ? `unseen pick kept, nothing else good/ok (${c.unseenWhy}); ` : `pick not downloaded (${c.unseenWhy}), judged the rest; `)
       : '';
@@ -3216,7 +3222,7 @@ async function retryCovers(r1) {
     const main = slotCandidates({ search: fresh, pool, max: JUDGE_MAX_CANDS, reserve: JUDGE_POOL_SLOTS });
     const fallbacks = fallbacksFor(c, new Set([...exclude, ...main.map((x) => coverFileKey(x.url))]));
     if (has) console.log(`pool: '${c.p.t.id}' round 2 ← ${poolOffered(main.filter((x) => x.pool))}; fallback ← ${fallbacks.length ? poolOffered(fallbacks) : 'none for this category'}`);
-    const { shown } = await downloadShown(c.p.t.id, [...main, ...fallbacks], budget);
+    const { shown } = await downloadShown(c.p.t.id, [...main, ...fallbacks], budget, c.p);
     for (const x of [...main, ...fallbacks]) claimed.add(coverFileKey(x.url));
     const n = (f) => shown.filter(f).length;
     c.p.judge2 = {
