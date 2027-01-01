@@ -2,10 +2,11 @@
 
 Readers' "cover doesn't match the topic" reports from the app (last 180 days), one row per reported cover, newest first (max 50). Rewritten by scripts/generate.mjs on every run — don't edit by hand. Every file listed here is blocklisted: the generator never picks it again.
 
-Updated 2026-12-31T19:50:09.756Z. 32 reported cover(s).
+Updated 2027-01-01T19:50:30.493Z. 33 reported cover(s).
 
 | date | topic | file | reporters | notes |
 |---|---|---|---|---|
+| 2027-01-01 | 김민수가 4경기 연속 골을 넣었대요 | [https://live.staticflickr.com/3303/3299190035_36db6efe2f_b.jpg](https://live.staticflickr.com/3303/3299190035_36db6efe2f_b.jpg) | 1 | — |
 | 2026-12-28 | 삼성전자가 냉난방에 온수까지 되는 기기를 냈대요 | [Temperature control device showing room temperature in Celsius at 23 degrees dur](https://commons.wikimedia.org/wiki/File:Temperature_control_device_showing_room_temperature_in_Celsius_at_23_degrees_during_evening_time.jpg) | 1 | — |
 | 2026-12-28 | 눈 온 출근길, 빙판에서 아찔했던 적 있으세요? | [Seoul Metro Line 2 train interior 13 Jan 2024.jpg](https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_interior_13_Jan_2024.jpg) | 1 | — |
 | 2026-12-28 | 해 넘기기 전에 꼭 끝내고 싶은 일이 뭐예요? | [HP laptop keyboard.jpg](https://commons.wikimedia.org/wiki/File:HP_laptop_keyboard.jpg) | 1 | — |

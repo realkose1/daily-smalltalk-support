@@ -1,0 +1,335 @@
+{
+  "date": "2027-01-02",
+  "dateLabel": "1월 2일 토요일",
+  "generatedAt": "2027-01-01T19:50:30.493Z",
+  "topics": [
+    {
+      "id": "sojisub-award",
+      "cat": "문화",
+      "subtopic": "드라마",
+      "label": "김부장",
+      "color": "#4A1F5C",
+      "title": "소지섭이 '김부장'으로 SBS 연기대상을 받았대요",
+      "desc": "윤경호도 '김부장'으로 우수연기상을 받았대요.",
+      "reason": "연말 시상식이 지나고 맞는 새해 첫 주말이에요.",
+      "questions": [
+        "'김부장' 보셨어요? 어떤 장면이 기억에 남아요?",
+        "소지섭 작품 중에 제일 재밌게 본 건 뭐예요?",
+        "주말에 몰아 볼 드라마 하나만 추천해 주실래요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "소지섭이 '김부장'으로 SBS 연기대상 받았대요. 보셨어요?",
+          "follow": "수상 소감이 \"정말 받고 싶었습니다\"였대요. 솔직해서 눈에 띄더라고요.",
+          "caution": "안 본 분도 있으니 결말이나 반전은 말하지 마세요."
+        },
+        "friend": {
+          "opener": "소지섭 '김부장'으로 연기대상 받았대. 너 그거 봤어?",
+          "follow": "윤경호도 우수연기상 받았대. 둘 중에 누가 더 기억나?",
+          "caution": "다른 배우와 비교해 깎아내리는 말은 피하세요."
+        },
+        "date": {
+          "opener": "소지섭 씨가 '김부장'으로 연기대상 받았대요. 드라마 자주 보세요?",
+          "follow": "몰아 보는 편인지, 매주 챙겨 보는 편인지 물어보세요.",
+          "caution": "배우의 외모나 사생활 품평은 하지 마세요."
+        }
+      },
+      "source": {
+        "title": "‘김부장’ 소지섭, SBS 연기대상…“정말 받고 싶었습니다”",
+        "outlet": "문화일보",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BZHp3aWRDOEpGQXVNc2FlaVBrNTR2OENLZl81bWRnbzVETy05Q3JHSTZzbGRWcWYtbkhEcWpmXzIzbmZ3cDFiLXNDX3RRZmtY?oc=5"
+      },
+      "imageAttributed": "https://image.tmdb.org/t/p/original/eKJNWq4akdrviR9qEF6xPhzKQU.jpg",
+      "imageCredit": {
+        "author": "TMDB",
+        "license": "포스터",
+        "text": "포스터: TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/296206"
+      },
+      "imageKind": "poster"
+    },
+    {
+      "id": "athletes-newyear",
+      "cat": "취미",
+      "subtopic": "스포츠",
+      "label": "선수촌",
+      "color": "#B03A1A",
+      "title": "국가대표들이 새해 새벽부터 달렸다던데요",
+      "desc": "선수촌의 새해 목표는 LA 올림픽이래요.",
+      "reason": "LA 올림픽이 내년으로 다가온 새해예요.",
+      "questions": [
+        "올림픽 때 꼭 챙겨 보는 종목이 뭐예요?",
+        "새벽 운동, 해 보신 적 있으세요?",
+        "기억에 남는 올림픽 경기 장면 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "국가대표 선수들은 새해 새벽부터 달렸대요. 대단하더라고요.",
+          "follow": "내년 LA 올림픽에서 챙겨 볼 종목 있으세요?",
+          "caution": "새해 운동 결심을 지켰는지 따져 묻지 마세요."
+        },
+        "friend": {
+          "opener": "선수촌은 새해 새벽부터 뛰었대. 난 이불 속이었는데 넌?",
+          "follow": "올림픽 하면 밤새서라도 볼 경기 있어?",
+          "caution": "친구의 체력이나 몸매를 놀리지 마세요."
+        },
+        "date": {
+          "opener": "국가대표들은 새해 새벽부터 훈련했대요. 스포츠 보는 거 좋아하세요?",
+          "follow": "직접 하는 운동과 구경하는 운동 중 어느 쪽인지 물어보세요.",
+          "caution": "특정 선수나 팀을 깎아내리지 마세요."
+        }
+      },
+      "source": {
+        "title": "'붉은 양의 해' 새벽 부터 달린다…LA 올림픽 향해 달리는 국가대표 선수촌",
+        "outlet": "TV조선뉴스",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hUXQ4b2wyUHJLc1pYNGNEWklycTFzOWhZNXZNejk0ZFFBWjNWMzRhcmZYaGlzZEM2V2gzcTh0NTNYLTBQbDVHMDZWOElyamVMWWMxVEF6OC1nZUpBWG9SNDgzc3V6RHpsdGMwSW1qRTQ5clFLN29kMkZDaVlPc1U?oc=5"
+      },
+      "image": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxNDMxMC1pbWFnZS1rd3lzZ3Y0Ni5qcGc.jpg"
+    },
+    {
+      "id": "one-trip-2027",
+      "cat": "여행",
+      "subtopic": "해외여행",
+      "label": "여행",
+      "color": "#0F6674",
+      "title": "올해 여행을 딱 한 번 간다면 어디로 가실래요?",
+      "desc": "새 달력 열두 장에 휴가 날짜는 아직 비어 있어요.",
+      "reason": "1월 초는 한 해 휴가를 처음 그려 보는 때예요.",
+      "questions": [
+        "따뜻한 곳과 눈 많은 곳 중에 어디가 끌려요?",
+        "여행 가면 꼭 하는 일이 있으세요?",
+        "지금까지 제일 기억에 남는 여행지는 어디예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "올해 여행 한 번만 간다면 어디 가고 싶으세요?",
+          "follow": "거기서 꼭 먹어 보고 싶은 음식이 있는지 물어보세요.",
+          "caution": "휴가를 언제 며칠 쓸 건지 캐묻지 마세요."
+        },
+        "friend": {
+          "opener": "올해 딱 한 번만 여행 가면 어디 갈래?",
+          "follow": "계획 짜는 쪽이야, 따라가는 쪽이야?",
+          "caution": "돈이나 시간이 안 되는 친구를 몰아붙이지 마세요."
+        },
+        "date": {
+          "opener": "올해 꼭 가 보고 싶은 여행지 있으세요?",
+          "follow": "바다파인지 도시파인지 물어보고 기억에 남는 여행을 들어 보세요.",
+          "caution": "가 본 나라 수를 자랑하듯 말하지 마세요."
+        }
+      },
+      "imageAttributed": "https://live.staticflickr.com/65535/49606325072_9f2d95f84e_b.jpg",
+      "imageCredit": {
+        "author": "homegets.com",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/141436406@N04/49606325072"
+      }
+    },
+    {
+      "id": "west-coast-snow",
+      "cat": "날씨",
+      "subtopic": "눈",
+      "label": "폭설",
+      "color": "#1F4E79",
+      "title": "서울은 연휴 내내 영하권, 서해안엔 큰 눈이래요",
+      "desc": "서울은 영하 12도, 서해안은 15cm 눈 소식이에요.",
+      "reason": "토요일 약속에 나갈지 말지 고민되는 추위예요.",
+      "questions": [
+        "이런 한파 주말엔 나가는 편이에요, 집에 있는 편이에요?",
+        "눈 때문에 일정이 꼬였던 경험 있으세요?",
+        "추운 날 집에서 제일 자주 하는 건 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "서울이 연휴 내내 영하권이래요. 주말에 어디 나가셨어요?",
+          "follow": "서해안엔 눈이 15cm까지 온다던데, 그쪽에 가족이나 지인 계세요?",
+          "caution": "눈길 사고 같은 무거운 얘기로 넘어가지 마세요."
+        },
+        "friend": {
+          "opener": "서울 영하 12도래. 오늘 밖에 나갈 거야?",
+          "follow": "집에 있으면 뭐 시켜 먹을지부터 정하자.",
+          "caution": "춥다는 불평만 길게 이어가지 마세요."
+        },
+        "date": {
+          "opener": "연휴 내내 영하권이라네요. 추위 많이 타세요?",
+          "follow": "눈 오는 날 좋아하는지, 창밖으로 보는 쪽인지 물어보세요.",
+          "caution": "옷차림이 얇다며 지적하지 마세요."
+        }
+      },
+      "source": {
+        "title": "서해안 많은 눈에 한파…서울 연휴 내내 영하권",
+        "outlet": "KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xcUowQndITjdpRWdTTmo3bEp6N2dXSTZ3d0VrdU5lSXVuM2lHUXprNWhwaW1OQWZGWXVaaDZ3c3NDbEFWSjJQMnZQY1NRTld2X1pETFhQT0hPeEk?oc=5"
+      },
+      "imageAttributed": "https://live.staticflickr.com/8059/8245907865_9646099ae8_b.jpg",
+      "imageCredit": {
+        "author": "KOREA.NET - Official page of the Republic of Korea",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/42438955@N05/8245907865"
+      }
+    },
+    {
+      "id": "savings-goal",
+      "cat": "경제",
+      "subtopic": "월급·저축",
+      "label": "저축",
+      "color": "#1E5B3A",
+      "title": "올해 이만큼은 모으겠다, 정해 둔 목표 있으세요?",
+      "desc": "새해 가계부는 이제 첫 장이에요.",
+      "reason": "월요일이면 새해 첫 출근 주가 시작돼요.",
+      "questions": [
+        "돈을 모아서 제일 하고 싶은 게 뭐예요?",
+        "해 봤던 저축 방법 중에 오래간 건 뭐였어요?",
+        "가계부는 쓰는 편이에요, 안 쓰는 편이에요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "새해라 적금 하나 들까 하는 얘기가 나오던데, 저축 목표 세우세요?",
+          "follow": "자동이체처럼 효과 본 방법이 있는지 물어보세요.",
+          "caution": "월급이나 모은 액수는 묻지 마세요."
+        },
+        "friend": {
+          "opener": "올해 돈 모아서 뭐 할 거야? 정한 거 있어?",
+          "follow": "여행이면 어디, 물건이면 뭔지 구체적으로 물어보세요.",
+          "caution": "친구의 소비를 낭비라고 평가하지 마세요."
+        },
+        "date": {
+          "opener": "새해에 꼭 돈 모아서 해 보고 싶은 거 있으세요?",
+          "follow": "그걸 왜 해 보고 싶은지 이야기를 들어 보세요.",
+          "caution": "연봉, 자산, 빚 얘기는 꺼내지 마세요."
+        }
+      },
+      "imageAttributed": "https://live.staticflickr.com/7159/6793819699_23933ea007_b.jpg",
+      "imageCredit": {
+        "author": "401(K) 2013",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/68751915@N05/6793819699"
+      }
+    },
+    {
+      "id": "tesla-price",
+      "cat": "쇼핑",
+      "subtopic": "신제품·테크",
+      "label": "테슬라",
+      "color": "#8B1E2D",
+      "title": "테슬라가 모델3·Y 값을 최대 170만원 올렸대요",
+      "desc": "기본형 가격은 그대로 뒀다고 해요.",
+      "reason": "새해 들어 차 바꿀 계획을 세우는 분도 있을 때예요.",
+      "questions": [
+        "다음 차를 고른다면 전기차도 후보에 있으세요?",
+        "사려고 미루다가 가격이 오른 물건 있었어요?",
+        "차를 고를 때 제일 먼저 보는 건 뭐예요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "테슬라 모델3랑 모델Y 가격이 올랐대요. 최대 170만원이라던데요.",
+          "follow": "기본형은 동결이래요. 전기차 타 보신 적 있으세요?",
+          "caution": "동료의 차값이나 형편을 묻지 마세요."
+        },
+        "friend": {
+          "opener": "테슬라 값 올랐대. 너 전기차 생각해 본 적 있어?",
+          "follow": "기본형은 그대로라던데, 너라면 어떤 걸 고를래?",
+          "caution": "먼저 산 사람 앞에서 손해니 이득이니 따지지 마세요."
+        },
+        "date": {
+          "opener": "테슬라 가격이 올랐다고 하더라고요. 운전 좋아하세요?",
+          "follow": "차가 생기면 제일 먼저 가 보고 싶은 곳을 물어보세요.",
+          "caution": "차종으로 사람을 판단하는 듯한 말은 피하세요."
+        }
+      },
+      "source": {
+        "title": "테슬라, 모델3·모델Y 가격 최대 170만원 인상…기본형은 동결",
+        "outlet": "국제신문",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQnJJQzdzZGV3X0VsQ3EtZ1Z1N3VScU4ySURTT1lqZzhqcWZYdFhKc3g0VHJfOVhKVEYyLUhUaG1aLUpXVUZFY1RUWUJ6VXl4THdmTVVJTTZmVXA2VGFNWjlwdWpSaU8yazhBLWVhZi1odkFRUjVqdDNJTmc2NHFCbWRpcldEVHhqeUlMVGV3?oc=5"
+      },
+      "imageAttributed": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tesla_Model_Y_%28Facelift%29_%E2%80%93_f_05052026.jpg/1280px-Tesla_Model_Y_%28Facelift%29_%E2%80%93_f_05052026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageCredit": {
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_(Facelift)_%E2%80%93_f_05052026.jpg"
+      }
+    },
+    {
+      "id": "meet-more-friends",
+      "cat": "관계",
+      "subtopic": "친구",
+      "label": "친구",
+      "color": "#7A2E4D",
+      "title": "올해는 더 자주 보고 싶은 사람, 떠오르세요?",
+      "desc": "새해 인사 끝에 '곧 보자'가 붙곤 하는 때예요.",
+      "reason": "연휴 주말이라 밀린 답장을 보낼 틈이 있어요.",
+      "questions": [
+        "오랜만에 만나도 어색하지 않은 친구 있으세요?",
+        "친구를 만나면 주로 뭐 하고 노세요?",
+        "최근에 반가웠던 연락이 있었어요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "새해 인사하다 보면 '곧 보자'가 꼭 나오더라고요. 약속 잡으셨어요?",
+          "follow": "오랜 친구들과 만나면 주로 가는 곳이 있는지 물어보세요.",
+          "caution": "누구를 왜 안 만나는지 캐묻지 마세요."
+        },
+        "friend": {
+          "opener": "우리 올해는 '언제 한번' 말고 날짜를 정해 볼까?",
+          "follow": "만나면 뭐 할지 하나씩 골라 보자고 하세요.",
+          "caution": "그동안 연락이 뜸했던 걸 따지지 마세요."
+        },
+        "date": {
+          "opener": "오래 알고 지낸 친구분들이랑은 주로 뭐 하며 노세요?",
+          "follow": "친구들이 자신을 어떤 사람이라고 하는지 물어보세요.",
+          "caution": "친구의 성별이나 지난 연애를 캐묻지 마세요."
+        }
+      },
+      "imageAttributed": "https://live.staticflickr.com/3527/3745346323_a6e94ba368_b.jpg",
+      "imageCredit": {
+        "author": "max_trudo",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/36932129@N07/3745346323"
+      },
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sunrise_at_ocean.JPG/1280px-Sunrise_at_ocean.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "tangerine",
+      "cat": "음식",
+      "subtopic": "제철음식",
+      "label": "귤",
+      "color": "#C45A00",
+      "title": "귤은 한번 까기 시작하면 몇 개까지 드세요?",
+      "desc": "붕어빵과 함께 한겨울 간식 자리를 지키는 과일이에요.",
+      "reason": "추운 연휴라 이불 속에서 귤 까먹기 좋은 주말이에요.",
+      "questions": [
+        "귤 하얀 실은 떼고 드세요, 그냥 드세요?",
+        "겨울 간식 하나만 고르면 뭐예요?",
+        "귤 맛있게 고르는 본인만의 방법 있으세요?"
+      ],
+      "tips": {
+        "work": {
+          "opener": "귤 드실 때 하얀 실 떼세요, 그냥 드세요?",
+          "follow": "붕어빵 파는 곳 중에 근처에 아는 데 있는지 물어보세요.",
+          "caution": "먹는 양으로 농담하지 마세요."
+        },
+        "friend": {
+          "opener": "너 귤 앉은자리에서 몇 개까지 먹어 봤어?",
+          "follow": "귤이랑 붕어빵 중에 하나만 남긴다면 뭐 고를래?",
+          "caution": "살찐다는 말은 빼세요."
+        },
+        "date": {
+          "opener": "겨울 간식 중에 제일 좋아하는 게 뭐예요?",
+          "follow": "붕어빵은 팥인지 슈크림인지 취향을 물어보세요.",
+          "caution": "상대 취향이 이상하다고 단정하지 마세요."
+        }
+      },
+      "imageAttributed": "https://live.staticflickr.com/7031/6545431997_2fb5fe6fde_b.jpg",
+      "imageCredit": {
+        "author": "neil conway",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/30934989@N06/6545431997"
+      }
+    }
+  ]
+}
